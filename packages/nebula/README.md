@@ -349,7 +349,6 @@ import { Cmd, type Result } from '@celestial-tui/nebula';
 | `Cmd.attempt(task, toMsg)` | Async task with `Result<T, E>` error handling |
 | `Cmd.fetch(url, options, toMsg)` | Fetch URL, deliver JSON as `Result<T, Error>` |
 | `Cmd.map(cmd, fn)` | Transform a command's message type |
-| `Cmd.sendToAgent(agentId, message, toMsg?)` | Send message to MCP agent |
 | `Cmd.toMachine(registry, machineId, event)` | Send event to Phase state machine |
 | `Cmd.custom(tag, payload, toMsg?)` | Custom command (handler in `AppOptions.commandHandlers`) |
 | `Cmd.announce(message, priority?, toMsg?)` | Screen reader announcement |
@@ -396,7 +395,6 @@ import { Sub } from '@celestial-tui/nebula';
 | `Sub.layout(ids, toMsg)` | Computed layout rects from previous frame |
 | `Sub.paste(toMsg)` | Bracketed paste events |
 | `Sub.animationFrame(toMsg)` | 60fps frames, callback receives `FrameInfo` |
-| `Sub.agent(config)` | MCP agent connection |
 | `Sub.phase(config)` | Phase state machine |
 | `Sub.stream(config)` | External event source (streams, sockets, file watchers) |
 | `Sub.map(sub, fn)` | Transform message type |
@@ -1552,76 +1550,6 @@ interface CrashRecoveryOptions {
 
 interface CrashRecoveryGuard {
   uninstall(): void;
-}
-```
-
-### Agent / MCP Types
-
-```typescript
-type AgentEvent =
-  | { readonly type: 'agent:connecting'; readonly agentId: string }
-  | { readonly type: 'agent:connected'; readonly agentId: string; readonly serverInfo: McpServerInfo }
-  | { readonly type: 'agent:disconnected'; readonly agentId: string; readonly reason?: string }
-  | { readonly type: 'agent:error'; readonly agentId: string; readonly error: Error }
-  | { readonly type: 'agent:thinking'; readonly agentId: string; readonly text: string }
-  | { readonly type: 'agent:tool-call'; readonly agentId: string; readonly toolCall: ToolCall }
-  | { readonly type: 'agent:tool-result'; readonly agentId: string; readonly toolCallId: string; readonly result: string; readonly isError: boolean }
-  | { readonly type: 'agent:response'; readonly agentId: string; readonly content: string; readonly done: boolean }
-  | { readonly type: 'agent:token-usage'; readonly agentId: string; readonly usage: TokenUsage }
-  | { readonly type: 'agent:tools-available'; readonly agentId: string; readonly tools: readonly McpToolInfo[] };
-
-interface AgentMessage {
-  readonly role: 'user' | 'tool';
-  readonly content: string;
-  readonly toolCallId?: string;
-}
-
-type TransportConfig =
-  | { readonly kind: 'stdio'; readonly command: string; readonly args?: readonly string[]; readonly cwd?: string; readonly env?: Record<string, string> }
-  | { readonly kind: 'sse'; readonly url: string; readonly headers?: Record<string, string> }
-  | { readonly kind: 'websocket'; readonly url: string; readonly auth?: string; readonly reconnect?: boolean; readonly reconnectInterval?: number };
-
-interface RetryPolicy {
-  readonly maxAttempts: number;
-  readonly baseDelayMs: number;
-  readonly maxDelayMs: number;
-  readonly backoffFactor: number;
-}
-
-interface McpServerInfo {
-  readonly name: string;
-  readonly version: string;
-  readonly protocolVersion: string;
-  readonly capabilities: Record<string, unknown>;
-}
-
-interface McpToolInfo {
-  readonly name: string;
-  readonly description: string;
-  readonly inputSchema: boolean | Record<string, unknown>;
-}
-
-interface AgentSubConfig<M> {
-  readonly id: string;
-  readonly transport: TransportConfig;
-  readonly toMsg: (event: AgentEvent) => M;
-  readonly retryPolicy?: RetryPolicy;
-}
-
-interface ToolCall {
-  readonly id: string;
-  readonly name: string;
-  readonly args: Record<string, unknown>;
-  readonly result?: string;
-  readonly status: 'pending' | 'running' | 'done' | 'error';
-  readonly duration?: number;
-}
-
-interface TokenUsage {
-  readonly prompt: number;
-  readonly completion: number;
-  readonly total: number;
-  readonly limit: number;
 }
 ```
 

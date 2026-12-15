@@ -15,11 +15,9 @@ import './bug-regressions/14-bug-2-7-event-hover-plannode-should-use-child-dimen
 import './bug-regressions/15-bug-2-8-rendertext-should-handle-cjk-wide-characters-correct.suite.js';
 import './bug-regressions/16-bug-2-9-selector-cacheddeps-cachedresult-should-be-typed-as-.suite.js';
 import './bug-regressions/17-bug-n1-render-should-reset-isrendering-on-throw.suite.js';
-import './bug-regressions/18-bug-n2-mcpclient-connect-should-guard-against-re-connect.suite.js';
 import './bug-regressions/19-bug-n3-computed-possiblydirty-should-re-evaluate-when-signal.suite.js';
 import './bug-regressions/20-bug-n4-planscroll-should-not-double-render-component-childre.suite.js';
 import './bug-regressions/21-bug-n5-devplugin-should-close-watchers-on-process-exit.suite.js';
 import './bug-regressions/22-bug-n6-flush-should-prevent-re-entrant-execution.suite.js';
 import './bug-regressions/23-bug-n7-rendertext-should-skip-zero-width-characters.suite.js';
-import './bug-regressions/24-bug-n8-mcp-connect-should-disconnect-transport-on-initialize.suite.js';
 import './bug-regressions/25-render-budget-tracer-uses-local-variable-not-undefined-opts.suite.js';

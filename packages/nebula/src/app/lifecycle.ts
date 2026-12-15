@@ -179,13 +179,6 @@ export function installLifecycle<Model, M>(ctx: RuntimeContext<Model, M>): void 
     ctx.idleSubs = [];
 
     try {
-      ctx.connectionManager.stopAll();
-    } catch (error: unknown) {
-      reportCleanupError('Agent', error);
-    }
-    ctx.activeAgentIds.clear();
-    ctx.agentFingerprints.clear();
-    try {
       ctx.lensBridge?.close();
     } catch (error: unknown) {
       reportCleanupError('Lens bridge', error);

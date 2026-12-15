@@ -34,8 +34,6 @@ export function applySubMap<M>(sub: Sub<unknown>, fn: (a: unknown) => M): Sub<M>
       return Sub.layout(kind.ids, (rects) => fn(kind.toMsg(rects)));
     case 'paste':
       return Sub.paste((text) => fn(kind.toMsg(text)));
-    case 'agent':
-      return Sub.agent({ id: kind.id, transport: kind.transport, toMsg: (e) => fn(kind.toMsg(e)), retryPolicy: kind.retryPolicy });
     case 'animationFrame':
       return Sub.animationFrame((info) => fn(kind.toMsg(info)));
     case 'phase':

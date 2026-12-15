@@ -1,15 +1,7 @@
-import type { AgentEvent, RetryPolicy, TransportConfig } from '../agent-types.js';
 import type { MachineRegistry } from '../machine-registry.js';
 import { type StreamSource, type Sub, subKind } from '../types.js';
 import type { RuntimeContext } from './runtime-context.js';
 import { walkSubscriptionLeaves } from './subscription-walk.js';
-
-export interface AgentSub {
-  id: string;
-  transport: TransportConfig;
-  handle: (event: AgentEvent) => void;
-  retryPolicy?: RetryPolicy;
-}
 
 export interface PhaseSub {
   id: string;
@@ -111,27 +103,6 @@ export function collectIdleSubs<Model, M>(ctx: RuntimeContext<Model, M>, sub: Su
         fire: () => {
           try {
             emit(kind.msg);
-          } catch (error: unknown) {
-            ctx.notifyRenderError(error);
-          }
-        },
-      });
-    }
-  });
-  return result;
-}
-
-export function collectAgentSubs<Model, M>(ctx: RuntimeContext<Model, M>, sub: Sub<M>): AgentSub[] {
-  const result: AgentSub[] = [];
-  walkSubscriptionLeaves(ctx, sub, 'subscriptions', (kind, emit) => {
-    if (kind.kind === 'agent') {
-      result.push({
-        id: kind.id,
-        transport: kind.transport,
-        retryPolicy: kind.retryPolicy,
-        handle: (event) => {
-          try {
-            emit(kind.toMsg(event));
           } catch (error: unknown) {
             ctx.notifyRenderError(error);
           }
