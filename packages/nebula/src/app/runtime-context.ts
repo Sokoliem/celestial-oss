@@ -30,6 +30,10 @@ export interface RuntimeContext<Model, M> {
   inlineMode: boolean;
   inlineHeight: number;
   crashGuard: CrashRecoveryGuard | null;
+  /** Printed lines waiting for the screen (fullscreen mode, or while suspended). */
+  printQueue: string[];
+  /** Restores console methods replaced by `patchConsole`, or null when not patched. */
+  restoreConsole: (() => void) | null;
   running: boolean;
   appAbortController: AbortController;
   suspended: boolean;
@@ -112,6 +116,9 @@ export interface RuntimeContext<Model, M> {
   dispatch: (msg: M) => void;
   executeCmd: (cmd: Cmd<M>) => void;
   render: () => void;
+  print: (text: string) => void;
+  takeQueuedPrintOutput: () => string;
+  patchConsole: () => void;
   scheduleRender: () => void;
   cancelScheduledRender: () => void;
   resetCompositorState: () => void;
@@ -198,6 +205,8 @@ export function createRuntimeContext<Model, M>(initialConfig: AppConfig<Model, M
     inlineMode: !!inlineOpt,
     inlineHeight: inlineOpt === true ? 10 : typeof inlineOpt === 'object' ? inlineOpt.height : 0,
     crashGuard: null,
+    printQueue: [],
+    restoreConsole: null,
     running: true,
     appAbortController: new AbortController(),
     suspended: false,
@@ -280,6 +289,9 @@ export function createRuntimeContext<Model, M>(initialConfig: AppConfig<Model, M
     dispatch: () => notInstalled('dispatch'),
     executeCmd: () => notInstalled('executeCmd'),
     render: () => notInstalled('render'),
+    print: () => notInstalled('print'),
+    takeQueuedPrintOutput: () => notInstalled('takeQueuedPrintOutput'),
+    patchConsole: () => notInstalled('patchConsole'),
     scheduleRender: () => notInstalled('scheduleRender'),
     cancelScheduledRender: () => notInstalled('cancelScheduledRender'),
     resetCompositorState: () => notInstalled('resetCompositorState'),

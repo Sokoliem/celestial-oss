@@ -155,6 +155,9 @@ remain usable directly when you need APIs the facade does not re-export.
 
 - `inline: true | { height }` — render within existing terminal content
   (no alternate screen), for CLI tools that preserve scrollback.
+- `Cmd.print(text)` / `handle.print(text)` — write lines above the live region
+  in inline mode (kept and written after exit in fullscreen mode).
+- `patchConsole: true` — route `console.*` through `print` while the app runs.
 - `terminal` — inject a backend; the basis of headless testing
   (see `@celestial-tui/test`).
 - `onRenderError` / `onRenderRecovery` — observe and recover from view errors;

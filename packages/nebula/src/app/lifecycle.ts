@@ -237,6 +237,13 @@ export function installLifecycle<Model, M>(ctx: RuntimeContext<Model, M>): void 
     } catch (error: unknown) {
       reportCleanupError('Terminal session', error);
     }
+    if (ctx.restoreConsole) {
+      try {
+        ctx.restoreConsole();
+      } catch (error: unknown) {
+        reportCleanupError('Console restore', error);
+      }
+    }
     try {
       ctx.uninstallSuspendResumeHandlers();
     } catch (error: unknown) {

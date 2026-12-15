@@ -203,6 +203,18 @@ export const Cmd = {
     return mkCmd({ kind: 'throttle', ms, cmd, key });
   },
 
+  /**
+   * Print text above the app, like Ink's `<Static>` or Bubble Tea's `Println`.
+   * In inline mode the lines are written straight away above the live region,
+   * which keeps redrawing below them; they stay in scrollback after exit. In
+   * fullscreen mode they are kept and written to the normal screen when the app
+   * suspends or exits. SGR colour and safe OSC 8 links are kept; other control
+   * sequences are escaped.
+   */
+  print<M>(text: string): Cmd<M> {
+    return mkCmd({ kind: 'custom', tag: 'terminal.print', payload: { text } });
+  },
+
   /** A command that tells the runtime to quit the application. */
   quit<M>(): Cmd<M> {
     return mkCmd({ kind: 'quit' });

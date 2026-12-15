@@ -79,18 +79,20 @@ export function installTerminalSession<Model, M>(ctx: RuntimeContext<Model, M>):
     if (failed) throw firstError;
   };
 
-  ctx.enterTerminalSession = (initial: boolean): void => {
+  ctx.enterTerminalSession = (_initial: boolean): void => {
     if (ctx.terminalSessionActive) return;
     ctx.terminal.enterRawMode();
     ctx.terminalSessionActive = true;
     try {
       if (ctx.inlineMode) {
-        if (initial) {
-          ctx.terminal.write('\n'.repeat(ctx.inlineHeight));
-          ctx.terminal.write(`\x1b[${ctx.inlineHeight}A`);
-        } else {
-          ctx.terminal.write(`\x1b[${ctx.inlineHeight}A`);
-        }
+        // Lines printed while the region was away go above it first. Suspend
+        // erased the region and left the cursor at its top, so a resume reserves
+        // fresh space from wherever the cursor is now, below anything the shell
+        // or a child process wrote in the meantime.
+        const queued = ctx.takeQueuedPrintOutput();
+        if (queued) ctx.terminal.write(queued);
+        ctx.terminal.write('\n'.repeat(ctx.inlineHeight));
+        ctx.terminal.write(`\x1b[${ctx.inlineHeight}A`);
         ctx.terminal.write('\x1b7');
         ctx.terminal.write(ansi.cursorHide);
       } else {
@@ -167,14 +169,28 @@ export function installTerminalSession<Model, M>(ctx: RuntimeContext<Model, M>):
       attempt(detachTerminalModes);
 
       if (ctx.inlineMode) {
-        attempt(() => ctx.terminal.write(`\x1b[${ctx.inlineHeight}B`));
+        if (final) {
+          // Leave the last frame in scrollback and put the cursor on the line below it.
+          const down = ctx.inlineHeight - 1;
+          attempt(() => ctx.terminal.write(`\x1b8${down > 0 ? `\x1b[${down}B` : ''}\r\n`));
+        } else {
+          // Suspend: erase the region so nothing stale is left behind; resume redraws it.
+          attempt(() => ctx.terminal.write('\x1b8\x1b[J'));
+        }
         attempt(() => ctx.terminal.write(ansi.cursorShow));
         if (final) {
-          attempt(() => ctx.terminal.write('\n'));
+          attempt(() => {
+            const queued = ctx.takeQueuedPrintOutput();
+            if (queued) ctx.terminal.write(queued);
+          });
         }
       } else {
         attempt(() => ctx.terminal.write(ansi.cursorShow));
         attempt(() => ctx.terminal.write(ansi.altScreenExit));
+        attempt(() => {
+          const queued = ctx.takeQueuedPrintOutput();
+          if (queued) ctx.terminal.write(queued);
+        });
       }
     } finally {
       try {

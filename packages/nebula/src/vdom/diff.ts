@@ -86,46 +86,66 @@ export function extractRawBlobs(updates: CellUpdate[]): Array<{ row: number; col
   return updates.filter((u): u is { kind: 'raw-blob'; row: number; col: number; blob: string } => u.kind === 'raw-blob');
 }
 
+export interface RenderUpdatesOptions {
+  /**
+   * How cells are positioned.
+   *
+   * - `'absolute'` (default) — cursor-position (CUP) to screen coordinates. Used by
+   *   fullscreen mode, where the grid owns the whole alternate screen.
+   * - `'relative'` — the cursor starts at the top-left cell of the grid (row 0, col 0)
+   *   wherever that is on screen, and moves with relative up/down plus column-absolute
+   *   sequences. Used by inline mode, where the region sits below existing output.
+   */
+  origin?: 'absolute' | 'relative';
+}
+
 /** Render cell updates as ANSI escape sequences */
-export function renderUpdates(updates: CellUpdate[]): string {
+export function renderUpdates(updates: CellUpdate[], options: RenderUpdatesOptions = {}): string {
   if (updates.length === 0) return '';
 
+  const relative = options.origin === 'relative';
   let output = '';
   let activeStyle = '';
   let activeHref: string | undefined;
+  let cursorRow = 0;
 
   for (const update of updates) {
-    if (update.kind === 'raw-blob') {
+    if (update.kind === 'raw-blob') continue;
+    // Always position cursor explicitly for correct Unicode rendering
+    if (relative) {
+      if (update.row > cursorRow) output += `\x1b[${update.row - cursorRow}B`;
+      else if (update.row < cursorRow) output += `\x1b[${cursorRow - update.row}A`;
+      cursorRow = update.row;
+      output += `\x1b[${update.col + 1}G`;
     } else {
-      // Always position cursor explicitly for correct Unicode rendering
       output += `\x1b[${update.row + 1};${update.col + 1}H`;
-
-      // Only emit style changes when style differs from the active one —
-      // avoids excessive \x1b[0m resets between braille/Unicode chars
-      // which can cause rendering issues on some terminals.
-      const newStyle = styleToAnsi(update.style);
-      if (newStyle !== activeStyle) {
-        if (activeStyle) output += '\x1b[0m';
-        output += newStyle;
-        activeStyle = newStyle;
-      }
-
-      // Handle OSC 8 hyperlink state transitions
-      const href = update.href ? sanitizeHyperlink(update.href) : undefined;
-      if (href !== activeHref) {
-        if (activeHref) {
-          // Close previous hyperlink
-          output += '\x1b]8;;\x1b\\';
-        }
-        if (href) {
-          // Open new hyperlink
-          output += `\x1b]8;;${href}\x1b\\`;
-        }
-        activeHref = href;
-      }
-
-      output += sanitizeTerminalText(update.char, { allowHyperlinks: false, allowSgr: false });
     }
+
+    // Only emit style changes when style differs from the active one —
+    // avoids excessive \x1b[0m resets between braille/Unicode chars
+    // which can cause rendering issues on some terminals.
+    const newStyle = styleToAnsi(update.style);
+    if (newStyle !== activeStyle) {
+      if (activeStyle) output += '\x1b[0m';
+      output += newStyle;
+      activeStyle = newStyle;
+    }
+
+    // Handle OSC 8 hyperlink state transitions
+    const href = update.href ? sanitizeHyperlink(update.href) : undefined;
+    if (href !== activeHref) {
+      if (activeHref) {
+        // Close previous hyperlink
+        output += '\x1b]8;;\x1b\\';
+      }
+      if (href) {
+        // Open new hyperlink
+        output += `\x1b]8;;${href}\x1b\\`;
+      }
+      activeHref = href;
+    }
+
+    output += sanitizeTerminalText(update.char, { allowHyperlinks: false, allowSgr: false });
   }
 
   // Close any active hyperlink

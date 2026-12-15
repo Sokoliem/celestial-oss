@@ -86,6 +86,14 @@ export function installCommands<Model, M>(ctx: RuntimeContext<Model, M>): void {
           }
           ctx.accessibilityRuntime.announce(message, priority === 'assertive' ? 'assertive' : 'polite');
         };
+      case 'terminal.print':
+        return async (payload: unknown) => {
+          const text = (payload as { text?: unknown } | null | undefined)?.text;
+          if (typeof text !== 'string') {
+            throw new Error('terminal.print requires payload { text: string }');
+          }
+          ctx.print(text);
+        };
       case 'clipboard.copy':
         return async (payload: unknown) => {
           const text = (payload as { text?: unknown } | null | undefined)?.text;

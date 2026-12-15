@@ -115,6 +115,7 @@ interface AppOptions {
   crashLogPath?: string;
   disableCrashRecovery?: boolean;
   inline?: boolean | { height: number };
+  patchConsole?: boolean;
   commandHandlers?: Record<string, (payload: unknown) => Promise<unknown>>;
   accessibility?: AccessibilitySink;
   renderTracer?: RenderTracer;
@@ -146,6 +147,30 @@ const handle = app(config, options);
 handle.stop();
 handle.suspend();
 handle.resume();
+handle.print('deploy finished'); // same as returning Cmd.print from update
+```
+
+### Printing above the app
+
+`Cmd.print(text)` writes lines that stay in the terminal's scrollback, like
+Ink's `<Static>` or Bubble Tea's `Println`.
+
+- **Inline mode:** the lines appear straight away above the live region, which
+  keeps redrawing below them. The last frame stays on screen after exit.
+- **Fullscreen mode:** the lines are kept (up to 10,000) and written to the
+  normal screen when the app suspends or exits.
+
+Colour (SGR) and safe OSC 8 links are kept; cursor movement and other control
+sequences are escaped, so printed text can never move into the live region.
+
+Set `patchConsole: true` to send `console.log`, `info`, `warn`, `error` and
+`debug` through the same path while the app runs. Console methods are restored
+on shutdown.
+
+```typescript
+const handle = app(config, { inline: { height: 3 }, patchConsole: true });
+// in update: return [model, Cmd.print(`built ${pkg} in ${ms}ms`)];
+console.log('also lands above the live region');
 ```
 
 ## Signals
@@ -343,6 +368,7 @@ import { Cmd, type Result } from '@celestial-tui/nebula';
 |--------|-------------|
 | `Cmd.none()` | No-op command |
 | `Cmd.quit()` | Exit the application |
+| `Cmd.print(text)` | Print lines above the app (inline) or after exit (fullscreen) |
 | `Cmd.batch(...cmds)` | Run commands concurrently |
 | `Cmd.sequence(...cmds)` | Run commands in order |
 | `Cmd.perform(task, toMsg)` | Async task, result mapped to message |

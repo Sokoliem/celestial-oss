@@ -128,9 +128,7 @@ export function installRender<Model, M>(ctx: RuntimeContext<Model, M>): void {
           }),
         );
       }
-      shadedGrid = traced('interactionFeedback', () =>
-        applyAutomaticHoverFeedback(shadedGrid, targetHitRegions, ctx.lastHoveredId),
-      );
+      shadedGrid = traced('interactionFeedback', () => applyAutomaticHoverFeedback(shadedGrid, targetHitRegions, ctx.lastHoveredId));
 
       if (isStaleRender()) {
         interruptRender();
@@ -155,9 +153,13 @@ export function installRender<Model, M>(ctx: RuntimeContext<Model, M>): void {
         }
         const updates = diff(previous, shadedGrid);
         if (updates.length > 0 || !ctx.prevGrid) {
-          ctx.terminal.write(renderUpdates(updates));
+          // Inline mode starts each frame at the region's saved top-left cell (DECRC
+          // above) and positions relative to it; fullscreen owns the whole screen.
+          ctx.terminal.write(renderUpdates(updates, { origin: ctx.inlineMode ? 'relative' : 'absolute' }));
           for (const blob of extractRawBlobs(updates)) {
-            ctx.terminal.write(`\x1b[${blob.row + 1};${blob.col + 1}H`);
+            ctx.terminal.write(
+              ctx.inlineMode ? `\x1b8${blob.row > 0 ? `\x1b[${blob.row}B` : ''}\x1b[${blob.col + 1}G` : `\x1b[${blob.row + 1};${blob.col + 1}H`,
+            );
             ctx.terminal.write(blob.blob);
           }
         }

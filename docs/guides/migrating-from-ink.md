@@ -60,7 +60,8 @@ app<Model, Msg>({
 | `<Text bold color="cyan">` | `<Text bold color={color.brightCyan}>` | Colors are typed values, not strings — themes and capability fallbacks apply automatically. |
 | `<Spacer>` | `flex` grow/shrink in Gravity | |
 | `useFocus` / `useFocusManager` | `focus(id, child)` nodes, `Sub.focus`, focus groups | Focus is discoverable state, not a hook. |
-| `<Static>` (append-only output) | `app(config, { inline: true \| { height } })` | Inline mode renders without the alternate screen and preserves scrollback. |
+| `<Static>` (append-only output) | `Cmd.print(text)` in `app(config, { inline: true \| { height } })` | Inline mode renders without the alternate screen; printed lines go above the live region and stay in scrollback. |
+| `patchConsole` render option | `patchConsole: true` app option | `console.*` output is printed above the live region instead of corrupting the frame. |
 | Ink + Clack/Inquirer prompts | `inlinePrompt.text/select/confirm` | Promise-based, Elm-implemented, `PromptCancelledError` on Esc/Ctrl+C. |
 
 ## The two deliberate differences
