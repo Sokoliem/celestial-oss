@@ -290,23 +290,6 @@ export function installCommands<Model, M>(ctx: RuntimeContext<Model, M>): void {
         return await runCmd(kind.cmd, options);
       }
 
-      case 'sendToAgent': {
-        try {
-          await ctx.connectionManager.send(kind.agentId, kind.message);
-          if (options.signal.aborted) throw abortError();
-          if (!kind.toMsg) return { ok: true, value: undefined };
-          const message = kind.toMsg({ ok: true, value: undefined });
-          emitMessage(message, options);
-          return message;
-        } catch (error: unknown) {
-          if (options.signal.aborted) throw error;
-          if (!kind.toMsg) return { ok: false, error: toError(error) };
-          const message = kind.toMsg({ ok: false, error: toError(error) });
-          emitMessage(message, options);
-          return message;
-        }
-      }
-
       case 'phase-send': {
         const entry = kind.registry.get(kind.machineId);
         if (entry?.running) entry.send(kind.event);

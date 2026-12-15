@@ -1,4 +1,3 @@
-import type { AgentMessage } from '../agent-types.js';
 import type { MachineRegistry } from '../machine-registry.js';
 import type { TaskDescriptor } from '../tasks.js';
 import type { Result } from './core.js';
@@ -13,7 +12,6 @@ export type CmdKind<M> =
   | { kind: 'debounce'; ms: number; cmd: Cmd<M>; key: string }
   | { kind: 'throttle'; ms: number; cmd: Cmd<M>; key: string }
   | { kind: 'quit' }
-  | { kind: 'sendToAgent'; agentId: string; message: AgentMessage; toMsg?: (result: Result<void, Error>) => M }
   | { kind: 'phase-send'; registry: MachineRegistry; machineId: string; event: unknown }
   | { kind: 'custom'; tag: string; payload: unknown; toMsg?: (result: Result<unknown, unknown>) => M }
   | { kind: 'taskStart'; task: TaskDescriptor<M> }
@@ -180,17 +178,12 @@ export const Cmd = {
   },
 
   /** Wrap an async task with explicit onSuccess and onError callbacks. */
-  async<T, M>(
-    task: (signal: AbortSignal) => Promise<T>,
-    options: { onSuccess: (value: T) => M; onError: (error: Error) => M },
-  ): Cmd<M> {
+  async<T, M>(task: (signal: AbortSignal) => Promise<T>, options: { onSuccess: (value: T) => M; onError: (error: Error) => M }): Cmd<M> {
     return mkCmd({
       kind: 'attempt',
       task: task as (signal: AbortSignal) => Promise<unknown>,
       toMsg: (res: Result<unknown, unknown>) =>
-        res.ok
-          ? options.onSuccess(res.value as T)
-          : options.onError(res.error instanceof Error ? res.error : new Error(String(res.error))),
+        res.ok ? options.onSuccess(res.value as T) : options.onError(res.error instanceof Error ? res.error : new Error(String(res.error))),
     });
   },
 
@@ -213,11 +206,6 @@ export const Cmd = {
   /** A command that tells the runtime to quit the application. */
   quit<M>(): Cmd<M> {
     return mkCmd({ kind: 'quit' });
-  },
-
-  /** Send a message to a connected MCP agent. Requires a matching Sub.agent with the same ID. */
-  sendToAgent<M>(agentId: string, message: AgentMessage, toMsg?: (result: Result<void, Error>) => M): Cmd<M> {
-    return mkCmd({ kind: 'sendToAgent', agentId, message, toMsg });
   },
 
   /** Send an event to a running Phase machine. Requires a matching Sub.phase with the same ID. */

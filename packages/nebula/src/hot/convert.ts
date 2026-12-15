@@ -39,8 +39,6 @@ export function convertSub(raw: any): Sub<any> {
       return Sub.layout(raw.ids, raw.toMsg);
     case 'paste':
       return Sub.paste(raw.toMsg);
-    case 'agent':
-      return Sub.agent({ id: raw.id, transport: raw.transport, toMsg: raw.toMsg, retryPolicy: raw.retryPolicy });
     case 'animationFrame':
       return Sub.animationFrame(raw.toMsg);
     case 'phase':

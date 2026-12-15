@@ -1,42 +1,13 @@
-import type { ConnectionManager } from '../agent-runtime.js';
-import type { AgentEvent } from '../agent-types.js';
 import { BRACKETED_PASTE_DISABLE, BRACKETED_PASTE_ENABLE } from '../clipboard.js';
 import { MOUSE_DISABLE, MOUSE_ENABLE } from '../mouse.js';
 import { type FrameInfo, type Sub, subKind } from '../types.js';
 import { WINDOW_FOCUS_DISABLE, WINDOW_FOCUS_ENABLE } from './constants.js';
 import type { RuntimeContext } from './runtime-context.js';
 import { serializeTimerSubs } from './sub-map.js';
-import {
-  type AgentSub,
-  collectAgentSubs,
-  collectIdleSubs,
-  collectPhaseSubs,
-  collectStreamSubs,
-  hasMouseSub,
-  hasPasteSub,
-  hasResizeSub,
-  hasWindowFocusSub,
-} from './subscription-queries.js';
+import { collectIdleSubs, collectPhaseSubs, collectStreamSubs, hasMouseSub, hasPasteSub, hasResizeSub, hasWindowFocusSub } from './subscription-queries.js';
 import { collectSubscriptionCombinatorKeys, walkSubscriptionLeaves } from './subscription-walk.js';
 
-function sortedRecord(record: Record<string, string> | undefined): Array<[string, string]> {
-  return record ? Object.entries(record).sort(([left], [right]) => left.localeCompare(right)) : [];
-}
-
-function agentFingerprint(sub: AgentSub): string {
-  const transport = sub.transport;
-  const transportValue =
-    transport.kind === 'stdio'
-      ? ['stdio', transport.command, transport.args ?? [], transport.cwd ?? null, sortedRecord(transport.env)]
-      : transport.kind === 'sse'
-        ? ['sse', transport.url, sortedRecord(transport.headers)]
-        : ['websocket', transport.url, transport.auth ?? null, transport.reconnect ?? null, transport.reconnectInterval ?? null];
-  const retry = sub.retryPolicy;
-  return JSON.stringify([transportValue, retry ? [retry.maxAttempts, retry.baseDelayMs, retry.maxDelayMs, retry.backoffFactor] : null]);
-}
-
 export function installSubscriptions<Model, M>(ctx: RuntimeContext<Model, M>): void {
-  const agentConnections = ctx.connectionManager as unknown as ConnectionManager<AgentEvent>;
   ctx.hasPasteSub = (sub) => hasPasteSub(ctx, sub);
   ctx.hasMouseSub = (sub) => hasMouseSub(ctx, sub);
   ctx.hasResizeSub = (sub) => hasResizeSub(ctx, sub);
@@ -59,39 +30,6 @@ export function installSubscriptions<Model, M>(ctx: RuntimeContext<Model, M>): v
       }
     });
     return result;
-  }
-
-  function reconcileAgentSubs(subs: Sub<M>): void {
-    const current = new Map(collectAgentSubs(ctx, subs).map((sub) => [sub.id, sub]));
-    const currentIds = new Set(current.keys());
-
-    for (const id of [...ctx.activeAgentIds]) {
-      if (!currentIds.has(id)) {
-        agentConnections.stop(id);
-        ctx.activeAgentIds.delete(id);
-        ctx.agentFingerprints.delete(id);
-      }
-    }
-
-    for (const agentSub of current.values()) {
-      const fingerprint = agentFingerprint(agentSub);
-      if (ctx.activeAgentIds.has(agentSub.id) && ctx.agentFingerprints.get(agentSub.id) !== fingerprint) {
-        agentConnections.stop(agentSub.id);
-        ctx.activeAgentIds.delete(agentSub.id);
-      }
-      if (!ctx.activeAgentIds.has(agentSub.id)) {
-        try {
-          agentConnections.start(agentSub.id, agentSub.transport, (event) => event, agentSub.handle, agentSub.retryPolicy);
-          ctx.activeAgentIds.add(agentSub.id);
-          ctx.agentFingerprints.set(agentSub.id, fingerprint);
-        } catch (error: unknown) {
-          ctx.agentFingerprints.delete(agentSub.id);
-          ctx.notifyRenderError(error);
-        }
-      } else {
-        agentConnections.update(agentSub.id, (event) => event, agentSub.handle);
-      }
-    }
   }
 
   ctx.detachActivePhase = (id: string, removeRegistryEntry: boolean): void => {
@@ -278,7 +216,6 @@ export function installSubscriptions<Model, M>(ctx: RuntimeContext<Model, M>): v
       ctx.prevTimerKey = timerKey;
     }
 
-    reconcileAgentSubs(subs);
     reconcilePhaseSubs(subs);
     reconcileStreamSubs(subs);
 
@@ -334,7 +271,6 @@ export function installSubscriptions<Model, M>(ctx: RuntimeContext<Model, M>): v
       case 'windowFocus':
       case 'layout':
       case 'paste':
-      case 'agent':
       case 'stream':
         break;
       case 'batch':

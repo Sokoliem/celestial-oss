@@ -1,4 +1,3 @@
-import type { AgentEvent, RetryPolicy, TransportConfig } from '../agent-types.js';
 import type { MachineRegistry } from '../machine-registry.js';
 import type { KeyEvent } from '../terminal.js';
 import type { LayoutRects, StreamSource } from './core.js';
@@ -19,7 +18,6 @@ export type SubKind<M> =
   | { kind: 'windowFocus'; toMsg: (focused: boolean) => M }
   | { kind: 'layout'; ids: string[]; toMsg: (rects: LayoutRects) => M }
   | { kind: 'paste'; toMsg: (text: string) => M }
-  | { kind: 'agent'; id: string; transport: TransportConfig; toMsg: (event: AgentEvent) => M; retryPolicy?: RetryPolicy }
   | { kind: 'animationFrame'; toMsg: (info: FrameInfo) => M }
   | {
       kind: 'phase';
@@ -136,11 +134,6 @@ export const Sub = {
   /** Subscribe to 60fps animation frames. All subscribers share one timer. */
   animationFrame<M>(toMsg: (info: FrameInfo) => M): Sub<M> {
     return mkSub({ kind: 'animationFrame', toMsg });
-  },
-
-  /** Subscribe to an MCP-compatible AI agent. The runtime manages the connection lifecycle. */
-  agent<M>(config: { id: string; transport: TransportConfig; toMsg: (event: AgentEvent) => M; retryPolicy?: RetryPolicy }): Sub<M> {
-    return mkSub({ kind: 'agent', ...config });
   },
 
   /** Subscribe to a Phase state machine. */

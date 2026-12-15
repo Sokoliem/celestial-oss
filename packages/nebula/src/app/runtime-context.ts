@@ -1,6 +1,4 @@
 import { type AccessibilityRuntime, createAccessibilityRuntime } from '../a11y.js';
-import { type ConnectionManager, createConnectionManager } from '../agent-runtime.js';
-import type { AgentEvent, RetryPolicy, TransportConfig } from '../agent-types.js';
 import type { buildAutomationSnapshot, LensBridgeClient } from '../automation.js';
 import { createLensBridgeClientFromEnv } from '../automation.js';
 import type { Compositor } from '../compositor.js';
@@ -9,8 +7,8 @@ import type { CrashRecoveryGuard } from '../crash-recovery.js';
 import { createFocusState, type FocusNodeInfo, type FocusState } from '../focus.js';
 import type { HitRegionInfo } from '../hit-regions.js';
 import type { MachineRegistry, MachineRegistryEntry } from '../machine-registry.js';
-import type { PointerCursor } from '../pointer-cursor.js';
 import { classifyMessagePriority, type RenderCause } from '../message-priority.js';
+import type { PointerCursor } from '../pointer-cursor.js';
 import type { RenderTracer } from '../profiler.js';
 import { createRenderWatchdog, type RenderWatchdog } from '../render-watchdog.js';
 import { createScheduler, type Priority, type Scheduler } from '../scheduler.js';
@@ -86,9 +84,6 @@ export interface RuntimeContext<Model, M> {
   accessibilityRuntime: AccessibilityRuntime;
   lensBridge: LensBridgeClient | null;
   renderTracer: RenderTracer | null;
-  connectionManager: ConnectionManager<M>;
-  activeAgentIds: Set<string>;
-  agentFingerprints: Map<string, string>;
   runningTasks: Map<string, Set<RunningTaskEntry>>;
   scheduler: Scheduler | null;
   classifyMsg: (msg: unknown) => Priority;
@@ -257,9 +252,6 @@ export function createRuntimeContext<Model, M>(initialConfig: AppConfig<Model, M
     accessibilityRuntime: createAccessibilityRuntime(options?.accessibility),
     lensBridge: createLensBridgeClientFromEnv(),
     renderTracer: options?.renderTracer ?? null,
-    connectionManager: createConnectionManager<M>(),
-    activeAgentIds: new Set(),
-    agentFingerprints: new Map(),
     runningTasks: new Map(),
     scheduler,
     classifyMsg: options?.classifyMessage ?? classifyMessagePriority,
@@ -340,5 +332,3 @@ export function createRuntimeContext<Model, M>(initialConfig: AppConfig<Model, M
 
   return ctx;
 }
-
-export type { AgentEvent, RetryPolicy, TransportConfig };

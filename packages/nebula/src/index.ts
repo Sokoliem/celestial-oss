@@ -39,17 +39,6 @@ export type {
   ResolvedAction,
 } from './actions.js';
 export { applyAction, createActionRegistry, getAction, getAvailableActions, invokeAction, isActionRegistry, resolveAction } from './actions.js';
-export type {
-  AgentEvent,
-  AgentMessage,
-  AgentSubConfig,
-  McpServerInfo,
-  McpToolInfo,
-  RetryPolicy,
-  TokenUsage,
-  ToolCall,
-  TransportConfig,
-} from './agent-types.js';
 export {
   type AppConfig,
   type AppHandle,
@@ -59,14 +48,6 @@ export {
   type ReplaceConfigOptions,
   type SchedulerConfig,
 } from './app.js';
-export {
-  encodePointerCursor,
-  isPointerCursor,
-  normalizePointerCursor,
-  POINTER_CURSORS,
-  supportsPointerCursorOsc22,
-} from './pointer-cursor.js';
-export type { PointerCursor } from './pointer-cursor.js';
 export type {
   AutomationA11yAuditResult,
   AutomationA11yRuleName,
@@ -178,6 +159,47 @@ export {
   text,
   truncatedText,
 } from './elements.js';
+export type { ErrorBoundaryOptions, ErrorInfo, RecoveryStrategy } from './error-boundary.js';
+// ─── Error Boundary ─────────────────────────────────────────────────────────
+export {
+  errorBoundary,
+  simpleErrorBoundary,
+} from './error-boundary.js';
+export type { FocusNodeInfo, FocusState } from './focus.js';
+export {
+  applyFocusToTree,
+  collectFocusNodes,
+  createFocusState,
+  focusById,
+  focusNext,
+  focusPrev,
+  popFocusGroup,
+  pushFocusGroup,
+} from './focus.js';
+export { glassShader } from './glass-shader.js';
+export type { HitRegionInfo } from './hit-regions.js';
+export { collectHitRegions } from './hit-regions.js';
+export { buildMigrate, type HotPlugin, type HotPluginOptions, hotPlugin, isProperCmd, wrapRawConfig } from './hot.js';
+export { applyAutomaticHoverFeedback, usesAutomaticHoverFeedback } from './interaction-feedback.js';
+export type {
+  BadgeProps as JsxBadgeProps,
+  BaseProps as JsxBaseProps,
+  BoxProps,
+  ButtonProps as JsxButtonProps,
+  CardProps as JsxCardProps,
+  Child as JsxChild,
+  ColumnProps as JsxColumnProps,
+  ComponentFunction,
+  DividerProps as JsxDividerProps,
+  FocusProps as JsxFocusProps,
+  JSX,
+  ProgressBarProps as JsxProgressBarProps,
+  RowProps as JsxRowProps,
+  ScrollProps as JsxScrollProps,
+  SpinnerProps as JsxSpinnerProps,
+  TextInputProps as JsxTextInputProps,
+  TextProps as JsxTextProps,
+} from './jsx/index.js';
 // ─── JSX / TSX Layer ────────────────────────────────────────────────────────
 export {
   Badge as JsxBadge,
@@ -201,47 +223,6 @@ export {
   Text as JsxText,
   TextInput as JsxTextInput,
 } from './jsx/index.js';
-export type {
-  BadgeProps as JsxBadgeProps,
-  BaseProps as JsxBaseProps,
-  BoxProps,
-  ButtonProps as JsxButtonProps,
-  CardProps as JsxCardProps,
-  Child as JsxChild,
-  ColumnProps as JsxColumnProps,
-  ComponentFunction,
-  DividerProps as JsxDividerProps,
-  FocusProps as JsxFocusProps,
-  JSX,
-  ProgressBarProps as JsxProgressBarProps,
-  RowProps as JsxRowProps,
-  ScrollProps as JsxScrollProps,
-  SpinnerProps as JsxSpinnerProps,
-  TextInputProps as JsxTextInputProps,
-  TextProps as JsxTextProps,
-} from './jsx/index.js';
-export type { ErrorBoundaryOptions, ErrorInfo, RecoveryStrategy } from './error-boundary.js';
-// ─── Error Boundary ─────────────────────────────────────────────────────────
-export {
-  errorBoundary,
-  simpleErrorBoundary,
-} from './error-boundary.js';
-export type { FocusNodeInfo, FocusState } from './focus.js';
-export {
-  applyFocusToTree,
-  collectFocusNodes,
-  createFocusState,
-  focusById,
-  focusNext,
-  focusPrev,
-  popFocusGroup,
-  pushFocusGroup,
-} from './focus.js';
-export { glassShader } from './glass-shader.js';
-export type { HitRegionInfo } from './hit-regions.js';
-export { collectHitRegions } from './hit-regions.js';
-export { applyAutomaticHoverFeedback, usesAutomaticHoverFeedback } from './interaction-feedback.js';
-export { buildMigrate, type HotPlugin, type HotPluginOptions, hotPlugin, isProperCmd, wrapRawConfig } from './hot.js';
 export type {
   Keybinding,
   KeybindingLayer,
@@ -306,6 +287,14 @@ export {
   serializeForStorage,
 } from './persistence.js';
 export { type ConfigSwapInfo, createPlugin, getAttachedPlugins, loggerPlugin, PLUGINS_SYMBOL, type Plugin, withPlugins } from './plugin.js';
+export type { PointerCursor } from './pointer-cursor.js';
+export {
+  encodePointerCursor,
+  isPointerCursor,
+  normalizePointerCursor,
+  POINTER_CURSORS,
+  supportsPointerCursorOsc22,
+} from './pointer-cursor.js';
 export type {
   FrameProfile,
   Profiler,
