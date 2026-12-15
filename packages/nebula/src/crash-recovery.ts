@@ -10,6 +10,10 @@
  * - Unhandled promise rejections
  * - SIGINT (Ctrl+C)
  * - SIGTERM
+ * - `process.exit()` called directly while the app is running (the `exit`
+ *   event backstop). Hot-reload restarts (`devPlugin`) exit with code 75
+ *   this way, and before this backstop they left the parent terminal in
+ *   SGR mouse-tracking mode.
  *
  * The crash handler is registered automatically when `app()` is called
  * and unregistered on normal shutdown.
@@ -166,12 +170,22 @@ export function installCrashRecovery(options: CrashRecoveryOptions): CrashRecove
     process.exit(143); // 128 + SIGTERM(15)
   }
 
+  /**
+   * Backstop for any `process.exit()` that runs while the app is live and
+   * bypasses the normal shutdown path. The `exit` event fires synchronously,
+   * so the restore write must stay synchronous (it is).
+   */
+  function onExit(): void {
+    restoreTerminal();
+  }
+
   // --- Register handlers ---
 
   process.on('uncaughtException', onUncaughtException);
   process.on('unhandledRejection', onUnhandledRejection);
   process.on('SIGINT', onSigint);
   process.on('SIGTERM', onSigterm);
+  process.on('exit', onExit);
 
   // --- Guard ---
 
@@ -181,6 +195,7 @@ export function installCrashRecovery(options: CrashRecoveryOptions): CrashRecove
       process.removeListener('unhandledRejection', onUnhandledRejection);
       process.removeListener('SIGINT', onSigint);
       process.removeListener('SIGTERM', onSigterm);
+      process.removeListener('exit', onExit);
     },
   };
 }
