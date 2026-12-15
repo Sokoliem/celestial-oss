@@ -35,6 +35,8 @@
     "demos:test": "turbo run test --filter=@celestial-tui/demo-task-console --filter=@celestial-tui/demo-api-inspector --filter=@celestial-tui/demo-horizon-workbench --filter=@celestial-tui/demo-showcase",
     "demos:test:pty": "pnpm --filter @celestial-tui/demo-task-console test:pty && pnpm --filter @celestial-tui/demo-api-inspector test:pty && pnpm --filter @celestial-tui/demo-horizon-workbench test:pty && pnpm --filter @celestial-tui/demo-showcase test:pty",
     "preview:pack:check": "node scripts/check-preview-packages.mjs",
+    "bench": "pnpm --filter @celestial-tui/nebula bench",
+    "bench:check": "pnpm --filter @celestial-tui/nebula bench:check",
     "bundle:sea": "node scripts/bundle-sea.mjs",
     "bundle:bun": "node scripts/bundle-bun.mjs",
     "record": "pnpm tsx scripts/record-demo.mjs",
