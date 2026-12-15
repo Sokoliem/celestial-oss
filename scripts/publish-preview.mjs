@@ -67,11 +67,22 @@ if (!confirm) {
   process.exit(0);
 }
 
-if (!process.env.NODE_AUTH_TOKEN && !process.env.NPM_TOKEN) {
-  throw new Error('Publishing requires NODE_AUTH_TOKEN or NPM_TOKEN.');
+// CI passes a token through NODE_AUTH_TOKEN or NPM_TOKEN; a local release
+// uses the session from `npm login`. Either way, confirm npm knows who is
+// publishing before anything else happens.
+const whoami = capture('npm', ['whoami', '--registry', 'https://registry.npmjs.org']);
+if (whoami.status !== 0) {
+  const hasToken = Boolean(process.env.NODE_AUTH_TOKEN || process.env.NPM_TOKEN);
+  throw new Error(
+    hasToken
+      ? `npm rejected the token in NODE_AUTH_TOKEN/NPM_TOKEN.\n${(whoami.stderr ?? '').trim()}`
+      : 'Not signed in to npm. Run `npm login` first (local release), or set NPM_TOKEN (CI).',
+  );
 }
-
-run('npm', ['whoami', '--registry', 'https://registry.npmjs.org']);
+console.log(`Publishing as npm user ${(whoami.stdout ?? '').trim()}.`);
+if (provenance && !process.env.GITHUB_ACTIONS) {
+  throw new Error('--provenance only works from GitHub Actions. Leave it off for a local release.');
+}
 
 // Check the complete release set before publishing the first tarball. This
 // converts duplicate versions and registry outages into an all-or-nothing

@@ -4,7 +4,7 @@ This guide takes you from zero to a working Celestial app and points at the
 next thing to read at each step. If you haven't installed anything yet:
 
 ```bash
-npm create celestial@latest my-app
+npm create celestial@preview my-app
 cd my-app && pnpm install && pnpm dev
 ```
 

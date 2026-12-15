@@ -40,7 +40,7 @@ What Celestial does that we haven't found elsewhere in one package:
 The fastest on-ramp is the scaffolder — four templates, from a minimal counter to an agent-style assistant:
 
 ```bash
-npm create celestial@latest my-app
+npm create celestial@preview my-app
 cd my-app
 pnpm install
 pnpm dev
@@ -166,7 +166,7 @@ All four demos import only the supported preview packages. They use bundled/loca
 
 `@celestial-tui/core` provides both a concise golden path and explicit subpaths such as `@celestial-tui/core/nebula` and `@celestial-tui/core/corona`. The six implementation packages remain usable for consumers who need their full APIs.
 
-Tooling publishes alongside the framework packages: `create-celestial` (project scaffolder, `npm create celestial@latest`), the TSX layer (`jsxImportSource: "@celestial-tui/core"`), the plugin-wired DevTools inspector (F12/Ctrl+D), and Node SEA / Bun single-binary bundlers (`pnpm bundle:sea`, `pnpm bundle:bun`) for shipping apps as standalone executables. The interactive documentation site lives at [sokoliem.github.io/celestial-oss](https://sokoliem.github.io/celestial-oss/) with framework-rendered component previews.
+Tooling publishes alongside the framework packages: `create-celestial` (project scaffolder, `npm create celestial@preview`), the TSX layer (`jsxImportSource: "@celestial-tui/core"`), the plugin-wired DevTools inspector (F12/Ctrl+D), and Node SEA / Bun single-binary bundlers (`pnpm bundle:sea`, `pnpm bundle:bun`) for shipping apps as standalone executables. The interactive documentation site lives at [sokoliem.github.io/celestial-oss](https://sokoliem.github.io/celestial-oss/) with framework-rendered component previews.
 
 Guides: [Getting started](docs/guides/getting-started.md) · [Migrating from Ink](docs/guides/migrating-from-ink.md) · [Platform support](docs/guides/platform-support.md) · [Performance](docs/guides/performance.md) · [Troubleshooting](docs/guides/troubleshooting.md)
 
