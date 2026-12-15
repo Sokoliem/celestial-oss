@@ -1,5 +1,5 @@
-import type { Style, ThemeInput } from '@celestial/core/corona';
-import { semanticStyles, type SemanticStyles } from '@celestial/ui';
+import type { Style, ThemeInput } from '@celestial-tui/core/corona';
+import { semanticStyles, type SemanticStyles } from '@celestial-tui/ui';
 
 let current: SemanticStyles = semanticStyles();
 

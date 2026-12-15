@@ -6,15 +6,15 @@ Celestial's earlier donor codebase is larger than this focused public repository
 
 The following packages may be published:
 
-- Foundation: `@celestial/atlas`, `@celestial/corona`, `@celestial/aurora`, `@celestial/rosetta`
-- Runtime: `@celestial/nebula`, `@celestial/gravity`, `@celestial/nexus`
-- Recommended facade: `@celestial/core`
-- Navigation: `@celestial/compass`
-- Curated components: `@celestial/ui`
-- Workflows: `@celestial/orbit`
-- Rich rendering: `@celestial/spectrum`, `@celestial/mirage`, `@celestial/nova`, `@celestial/stellar`, `@celestial/pulsar`
-- Testing: `@celestial/test`
-- Conditional beta: `@celestial/horizon`
+- Foundation: `@celestial-tui/atlas`, `@celestial-tui/corona`, `@celestial-tui/aurora`, `@celestial-tui/rosetta`
+- Runtime: `@celestial-tui/nebula`, `@celestial-tui/gravity`, `@celestial-tui/nexus`
+- Recommended facade: `@celestial-tui/core`
+- Navigation: `@celestial-tui/compass`
+- Curated components: `@celestial-tui/ui`
+- Workflows: `@celestial-tui/orbit`
+- Rich rendering: `@celestial-tui/spectrum`, `@celestial-tui/mirage`, `@celestial-tui/nova`, `@celestial-tui/stellar`, `@celestial-tui/pulsar`
+- Testing: `@celestial-tui/test`
+- Conditional beta: `@celestial-tui/horizon`
 - Tooling: `create-celestial` (repo-native project scaffolder; recorded in the donor ledger with `origin: "native"` because it never passed through the donor)
 
 The machine-readable allowlist is [`scripts/preview-packages.mjs`](../scripts/preview-packages.mjs). CI and release automation fail if any other workspace becomes publishable.
@@ -23,12 +23,12 @@ The machine-readable allowlist is [`scripts/preview-packages.mjs`](../scripts/pr
 
 Four private workspaces demonstrate the supported packages without widening the publish boundary:
 
-- `examples/task-console` uses `@celestial/core` and `@celestial/ui` with bundled Node worker fixtures.
-- `examples/api-inspector` uses `@celestial/core` and `@celestial/ui` with an ephemeral loopback HTTP server.
-- `examples/horizon-workbench` adds the `@celestial/horizon` beta surface for window and workspace management.
+- `examples/task-console` uses `@celestial-tui/core` and `@celestial-tui/ui` with bundled Node worker fixtures.
+- `examples/api-inspector` uses `@celestial-tui/core` and `@celestial-tui/ui` with an ephemeral loopback HTTP server.
+- `examples/horizon-workbench` adds the `@celestial-tui/horizon` beta surface for window and workspace management.
 - `examples/celestial-showcase` combines the entire focused preview into an adaptive, mouse-first Flight Deck with nine labs, five of them paged, a machine-checked 18-package/52-builder ledger, deterministic painted interaction audits, Compass navigation, explicit Nebula config-loading and diagnostic receipts, Rosetta locale and bidi receipts, deep Orbit and rich-rendering instruments, target-specific right-click menus, and Horizon windows with deterministic layer focus, shelf, snap, tile, and session behavior.
 
-The boundary checker validates both their manifests and source imports. `@celestial/test` and `@celestial/test/pty` are permitted only in test files. Other applications and examples are outside this repository's scope.
+The boundary checker validates both their manifests and source imports. `@celestial-tui/test` and `@celestial-tui/test/pty` are permitted only in test files. Other applications and examples are outside this repository's scope.
 
 ## Stability labels
 
@@ -37,7 +37,7 @@ The boundary checker validates both their manifests and source imports. `@celest
 
 ## UI boundary
 
-`@celestial/ui` exposes 52 component builders. Its public barrel is the contract; files elsewhere in `packages/constellation/src` are not deep-import APIs. The selected interaction-heavy components are exercised through both mouse and keyboard paths in the headless harness. Modals and contextual surfaces must reflow at supported widths, expose a visible close affordance, and respond to Escape. Public keyboard-help, context-menu, controlled notification-center, and inline-prompt app-factory composition helpers are not included in the builder count; the full runtime export surface is verified against the showcase ledger by exact set equality.
+`@celestial-tui/ui` exposes 52 component builders. Its public barrel is the contract; files elsewhere in `packages/constellation/src` are not deep-import APIs. The selected interaction-heavy components are exercised through both mouse and keyboard paths in the headless harness. Modals and contextual surfaces must reflow at supported widths, expose a visible close affordance, and respond to Escape. Public keyboard-help, context-menu, controlled notification-center, and inline-prompt app-factory composition helpers are not included in the builder count; the full runtime export surface is verified against the showcase ledger by exact set equality.
 
 Every Nebula automation snapshot audits the exact clipped mouse regions and
 painted cells for labels, safe IDs and handler tags, handler/affordance
@@ -60,7 +60,7 @@ The rendering packages remain public only while they meet these conditions:
 
 Horizon may be published only when all of these conditions are true:
 
-1. Its only Celestial runtime dependency is `@celestial/core`.
+1. Its only Celestial runtime dependency is `@celestial-tui/core`.
 2. Its emitted JavaScript and declarations contain no imports from unpublished Celestial packages.
 3. Build, typecheck, unit, mouse, persistence, and public-API tests pass.
 4. PTY embedding, Lens automation, and advanced transition integrations remain outside the public root.

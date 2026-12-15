@@ -19,7 +19,7 @@
  * to animate.
  */
 
-import { spring as createSpring } from '@celestial/aurora';
+import { spring as createSpring } from '@celestial-tui/aurora';
 import { inlineToPlainText, slugify } from './parser/anchors.js';
 import type { Token } from './types.js';
 

@@ -5,7 +5,7 @@
  * used across the queries, assertions, and screen modules.
  */
 
-import type { Announcement, AriaAttrs, AriaRole, StyleAttrs, VNode } from '@celestial/core/nebula';
+import type { Announcement, AriaAttrs, AriaRole, StyleAttrs, VNode } from '@celestial-tui/core/nebula';
 
 // ── Query Result ────────────────────────────────────────────────────────
 

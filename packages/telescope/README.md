@@ -1,11 +1,11 @@
-# `@celestial/test`
+# `@celestial-tui/test`
 
 Deterministic headless and real-terminal testing for Celestial applications.
 
 ## Headless applications
 
 ```ts
-import { createScreen, createTestApp } from '@celestial/test';
+import { createScreen, createTestApp } from '@celestial-tui/test';
 
 const handle = createTestApp(myApp, { cols: 80, rows: 24 });
 const screen = createScreen(handle);
@@ -47,15 +47,15 @@ await screen.waitForText('Ready', {
 });
 ```
 
-Import `@celestial/test/vitest` to install the optional Vitest matchers.
+Import `@celestial-tui/test/vitest` to install the optional Vitest matchers.
 
 ## PTY scenarios
 
-The optional `@celestial/test/pty` entry runs a built application in a real
+The optional `@celestial-tui/test/pty` entry runs a built application in a real
 pseudoterminal and requires the `node-pty` peer dependency.
 
 ```ts
-import { createPtyHarness } from '@celestial/test/pty';
+import { createPtyHarness } from '@celestial-tui/test/pty';
 
 const pty = await createPtyHarness({
   command: process.execPath,

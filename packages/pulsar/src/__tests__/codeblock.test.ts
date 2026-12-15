@@ -1,4 +1,4 @@
-import { measureTextWidth } from '@celestial/rosetta';
+import { measureTextWidth } from '@celestial-tui/rosetta';
 import { describe, expect, it } from 'vitest';
 import { findInteractiveNodes } from '../interactions.js';
 import { parseCodeBlockInfoString } from '../parser/codeblock-meta.js';

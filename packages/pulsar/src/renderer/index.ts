@@ -6,8 +6,8 @@
  * bidi/RTL text via rosetta, and all GFM extension tokens.
  */
 
-import { hyperlink } from '@celestial/nexus';
-import { detectDirection, reorderBidi, toBidiVisual, truncateText } from '@celestial/rosetta';
+import { hyperlink } from '@celestial-tui/nexus';
+import { detectDirection, reorderBidi, toBidiVisual, truncateText } from '@celestial-tui/rosetta';
 import { highlight } from '../highlight.js';
 import { renderImage } from '../image-render.js';
 import { createRenderContext, type RenderContext, withIndent } from '../internal/context.js';

@@ -1,4 +1,4 @@
-import { reduceMotion as detectReducedMotion } from '@celestial/corona';
+import { reduceMotion as detectReducedMotion } from '@celestial-tui/corona';
 
 /** Accessibility controls shared by Nova's transition controllers. */
 export interface MotionPreference {

@@ -1,4 +1,4 @@
-import { detectReducedMotion } from '@celestial/atlas';
+import { detectReducedMotion } from '@celestial-tui/atlas';
 import { type Color, color, colorToHex, isColorLike } from './color.js';
 import { type CVDType, simulateColorBlindness } from './cvd.js';
 import { type DomainTokenContract, resolveDomainTokens } from './domain-tokens.js';

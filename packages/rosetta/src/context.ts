@@ -1,5 +1,5 @@
 /**
- * @celestial/rosetta — Locale context for i18n-aware TUI applications.
+ * @celestial-tui/rosetta — Locale context for i18n-aware TUI applications.
  *
  * Creates a unified context object that bundles direction detection,
  * message translation, number/date formatting, and bidi reordering

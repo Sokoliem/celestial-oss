@@ -1,13 +1,13 @@
-# @celestial/nexus
+# @celestial-tui/nexus
 
 Terminal interaction primitives: mouse tracking, hit testing, drag-and-drop, sortable lists, gesture recognition, text selection, hover intent, spatial navigation, resize handles, scroll physics, pointer cursors, hyperlinks, clipboard, terminal-focus reporting, kitty keyboard, synchronized output, cursor shape, window title, bell, external-drop parsing, and capability detection.
 
 ## Who this package is for
 
-`@celestial/nexus` ships **two kinds of primitives**, surfacing to two distinct audiences:
+`@celestial-tui/nexus` ships **two kinds of primitives**, surfacing to two distinct audiences:
 
 - **Stateless emitters / parsers** (this is most of the package). Cross-platform, browser-safe, never spawn anything, and importable from the root barrel without paying for `node:child_process`.
-- **Node-only IO primitives** behind the `@celestial/nexus/native` subpath: `writeClipboard` / `readClipboard` (parallel OSC 52 + native shell-out), `openUrl`, and the `detectClipboardTools` / `isSshSession` probes. These shell out to OS tools (`pbcopy`, `clip`, `wl-copy`, `xclip`, `xsel`, `open`, `xdg-open`, `start`, `wslview`, `powershell`). Browser / rift consumers should not import this subpath; review your threat model before using inside a sandboxed context.
+- **Node-only IO primitives** behind the `@celestial-tui/nexus/native` subpath: `writeClipboard` / `readClipboard` (parallel OSC 52 + native shell-out), `openUrl`, and the `detectClipboardTools` / `isSshSession` probes. These shell out to OS tools (`pbcopy`, `clip`, `wl-copy`, `xclip`, `xsel`, `open`, `xdg-open`, `start`, `wslview`, `powershell`). Browser / rift consumers should not import this subpath; review your threat model before using inside a sandboxed context.
 
 The split means:
 
@@ -51,7 +51,7 @@ import {
   mouseDisable,
   HitMap,
   hyperlink,
-} from '@celestial/nexus';
+} from '@celestial-tui/nexus';
 
 const caps = detectCapabilities();
 
@@ -113,7 +113,7 @@ Clears the cached detection results so the next call re-reads environment variab
 Build a fallback chain for graceful degradation:
 
 ```typescript
-import { fallback } from '@celestial/nexus';
+import { fallback } from '@celestial-tui/nexus';
 
 const renderMode = fallback<'rich' | 'plain'>()
   .when('images', 'kitty', 'rich')
@@ -126,7 +126,7 @@ const renderMode = fallback<'rich' | 'plain'>()
 Inline feature flag for view rendering:
 
 ```typescript
-import { withCapability, detectCapabilities, hyperlink } from '@celestial/nexus';
+import { withCapability, detectCapabilities, hyperlink } from '@celestial-tui/nexus';
 
 const caps = detectCapabilities();
 const btn = withCapability(
@@ -182,7 +182,7 @@ import {
   type GestureEvent,
   type GestureState,
   type MouseEventData,
-} from '@celestial/nexus';
+} from '@celestial-tui/nexus';
 
 let state = createGestureState();
 const config = resolveGestureConfig({ doubleClickMs: 250 });
@@ -255,7 +255,7 @@ const DEFAULT_GESTURE_CONFIG = {
 #### `HitMap<M>` — O(n) region-based
 
 ```typescript
-import { HitMap, type HitRegion } from '@celestial/nexus';
+import { HitMap, type HitRegion } from '@celestial-tui/nexus';
 
 const hitMap = new HitMap<'save' | 'cancel'>();
 
@@ -290,7 +290,7 @@ interface HitRegion<M> {
 Paints element IDs into cells at register time for direct-lookup hit testing.
 
 ```typescript
-import { CellHitMap, type ElementRegion, type EventHandlers } from '@celestial/nexus';
+import { CellHitMap, type ElementRegion, type EventHandlers } from '@celestial-tui/nexus';
 
 const cellMap = new CellHitMap(80, 24);
 
@@ -312,7 +312,7 @@ Re-registering an existing id (same `id`, different bounds) erases the previousl
 
 **`EventHandlers` interface:**
 
-> **Note:** This `EventHandlers` is defined locally in `@celestial/nexus` and is a subset of `@celestial/nebula`'s `EventHandlers`. The nebula version adds capture-phase handlers (`onClickCapture`, `onRightClickCapture`, `onMouseDownCapture`, `onMouseUpCapture`, `onMouseMoveCapture`, `onScrollCapture`). The nexus version is structurally compatible with the nebula version for non-capture handlers, so you can use either interchangeably when only bubble-phase events are needed.
+> **Note:** This `EventHandlers` is defined locally in `@celestial-tui/nexus` and is a subset of `@celestial-tui/nebula`'s `EventHandlers`. The nebula version adds capture-phase handlers (`onClickCapture`, `onRightClickCapture`, `onMouseDownCapture`, `onMouseUpCapture`, `onMouseMoveCapture`, `onScrollCapture`). The nexus version is structurally compatible with the nebula version for non-capture handlers, so you can use either interchangeably when only bubble-phase events are needed.
 
 ```typescript
 interface EventHandlers {
@@ -343,7 +343,7 @@ import {
   type DragState,
   type DragMsg,
   type DropTarget,
-} from '@celestial/nexus';
+} from '@celestial-tui/nexus';
 
 interface Item { id: string; label: string }
 
@@ -421,7 +421,7 @@ import {
   getPreviewOrder,
   type SortableState,
   type SortableMsg,
-} from '@celestial/nexus';
+} from '@celestial-tui/nexus';
 
 const items = ['A', 'B', 'C', 'D'];
 let state = createSortableState();
@@ -479,7 +479,7 @@ import {
   type NormalizedRange,
   type MultiSelectState,
   type SelectionMsg,
-} from '@celestial/nexus';
+} from '@celestial-tui/nexus';
 
 let state = createSelectionState();
 
@@ -574,7 +574,7 @@ import {
   type HoverIntentState,
   type HoverIntentMsg,
   type HoverIntentEvent,
-} from '@celestial/nexus';
+} from '@celestial-tui/nexus';
 
 let state = createHoverIntentState();
 const config = resolveHoverIntentConfig({ dwellMs: 200 });
@@ -649,7 +649,7 @@ const DEFAULT_HOVER_INTENT_CONFIG = {
 
 ### Hover Intent Subpath
 
-The `@celestial/nexus/hover-intent` subpath adds a tooltip-to-overlay progression plus explicit scroll restoration.
+The `@celestial-tui/nexus/hover-intent` subpath adds a tooltip-to-overlay progression plus explicit scroll restoration.
 
 ```typescript
 import {
@@ -657,7 +657,7 @@ import {
   hoverIntentKeys,
   preserveScroll,
   type HoverTarget,
-} from '@celestial/nexus/hover-intent';
+} from '@celestial-tui/nexus/hover-intent';
 
 const target: HoverTarget = {
   id: 'help-panel',
@@ -705,7 +705,7 @@ import {
   type SpatialNavMap,
   type SpatialNavState,
   type SpatialNavMsg,
-} from '@celestial/nexus';
+} from '@celestial-tui/nexus';
 
 const regions: SpatialRegion[] = [
   { id: 'ok', x: 20, y: 10, width: 8, height: 1 },
@@ -771,7 +771,7 @@ import {
   type ResizePhase,
   type ResizeHandleState,
   type ResizeHandleMsg,
-} from '@celestial/nexus';
+} from '@celestial-tui/nexus';
 
 const rect: ResizableRect = { x: 5, y: 3, width: 40, height: 10 };
 let state = createResizeHandleState(rect);
@@ -885,7 +885,7 @@ import {
   type ScrollPhysicsConfig,
   type ScrollPhysicsState,
   type ScrollPhysicsMsg,
-} from '@celestial/nexus';
+} from '@celestial-tui/nexus';
 
 const config: ScrollPhysicsConfig = {
   maxX: 500,
@@ -961,7 +961,7 @@ interface ScrollPhysicsState {
 }
 ```
 
-Re-exported types from `@celestial/nebula`: `MomentumState`, `SnapPoint`.
+Re-exported types from `@celestial-tui/nebula`: `MomentumState`, `SnapPoint`.
 
 ---
 
@@ -980,7 +980,7 @@ import {
   type CursorClaim,
   type PointerState,
   type PointerMsg,
-} from '@celestial/nexus';
+} from '@celestial-tui/nexus';
 
 let state = createPointerState();
 
@@ -1029,7 +1029,7 @@ type PointerMsg =
 Generates an OSC 8 escape sequence. Format: `\x1b]8;params;url\x07text\x1b]8;;\x07`
 
 ```typescript
-import { hyperlink, type HyperlinkOpts } from '@celestial/nexus';
+import { hyperlink, type HyperlinkOpts } from '@celestial-tui/nexus';
 
 const link = hyperlink('Click here', 'https://example.com');
 const grouped = hyperlink('Docs', 'https://example.com/docs', { id: 'nav' });
@@ -1056,7 +1056,7 @@ interface HyperlinkOpts {
 #### `writeClipboard(text, opts?): Promise<ClipboardResult>` (recommended)
 
 ```typescript
-import { writeClipboard } from '@celestial/nexus';
+import { writeClipboard } from '@celestial-tui/nexus';
 
 const result = await writeClipboard('Hello, clipboard!');
 if (!result.ok) console.warn(`clipboard write failed: ${result.error}`);
@@ -1075,7 +1075,7 @@ Tests / sandboxed runtimes can inject a custom `spawn` + `env` via the `Clipboar
 #### `readClipboard(opts?): Promise<{ text, source, error? }>` (recommended)
 
 ```typescript
-import { readClipboard } from '@celestial/nexus';
+import { readClipboard } from '@celestial-tui/nexus';
 
 const { text, source } = await readClipboard({ readEscape: async () => null });
 // source: 'osc52' | 'native' | 'none'
@@ -1086,7 +1086,7 @@ Reads issue an OSC 52 read request and await `opts.readEscape` with a configurab
 #### OSC 52 only (low-level)
 
 ```typescript
-import { osc52Write, osc52ReadRequest, parseOsc52Response } from '@celestial/nexus';
+import { osc52Write, osc52ReadRequest, parseOsc52Response } from '@celestial-tui/nexus';
 
 process.stdout.write(osc52Write('Hello, clipboard!'));
 process.stdout.write(osc52ReadRequest());
@@ -1101,7 +1101,7 @@ Parses an OSC 52 clipboard response. Returns `null` if the input does not contai
 #### Bracketed Paste
 
 ```typescript
-import { bracketedPaste, parseBracketedPaste } from '@celestial/nexus';
+import { bracketedPaste, parseBracketedPaste } from '@celestial-tui/nexus';
 
 process.stdout.write(bracketedPaste.enable);
 
@@ -1127,7 +1127,7 @@ import {
   terminalFocusEnable,
   terminalFocusDisable,
   parseTerminalFocusEvent,
-} from '@celestial/nexus';
+} from '@celestial-tui/nexus';
 
 if (caps.focusEvents) process.stdout.write(terminalFocusEnable);
 
@@ -1146,7 +1146,7 @@ import {
   kittyKeyboardReset,
   parseKittyKeyboardEvent,
   withKittyKeyboard,
-} from '@celestial/nexus';
+} from '@celestial-tui/nexus';
 
 // Capability-gated — returns empty strings when caps.kittyKeyboard is false.
 const { enable, disable } = withKittyKeyboard(caps, { disambiguateEscape: true, reportEvents: true });
@@ -1168,7 +1168,7 @@ import {
   disableMouseTracking,
   parseMouseEvent,        // SGR → urxvt → X10 fallback chain
   parseSgrPixelMouseEvent,
-} from '@celestial/nexus';
+} from '@celestial-tui/nexus';
 
 // motion: 'none' | 'button' | 'any'. Default 'button'.
 process.stdout.write(enableMouseTracking({ motion: 'any', pixelPrecision: true }));
@@ -1183,7 +1183,7 @@ Legacy `mouseEnable` / `mouseDisable` string constants remain byte-identical for
 #### Synchronized output (BSU / ESU)
 
 ```typescript
-import { withSyncOutput } from '@celestial/nexus';
+import { withSyncOutput } from '@celestial-tui/nexus';
 
 process.stdout.write(withSyncOutput(caps, frame));
 // → frame unchanged when caps.synchronizedOutput is false;
@@ -1193,7 +1193,7 @@ process.stdout.write(withSyncOutput(caps, frame));
 #### Cursor shape
 
 ```typescript
-import { setCursorShape, cursorShow, cursorHide } from '@celestial/nexus';
+import { setCursorShape, cursorShow, cursorHide } from '@celestial-tui/nexus';
 
 process.stdout.write(setCursorShape('bar', true));   // blinking bar
 process.stdout.write(cursorHide);
@@ -1202,7 +1202,7 @@ process.stdout.write(cursorHide);
 #### Window title / tab color
 
 ```typescript
-import { setWindowTitle, setIconAndTitle, setTabColor } from '@celestial/nexus';
+import { setWindowTitle, setIconAndTitle, setTabColor } from '@celestial-tui/nexus';
 
 process.stdout.write(setWindowTitle('Claude: Compacting…'));
 process.stdout.write(setTabColor('#ff8800', { terminalName: caps.terminalName }));
@@ -1213,7 +1213,7 @@ process.stdout.write(setTabColor('#ff8800', { terminalName: caps.terminalName })
 #### Bell
 
 ```typescript
-import { bell } from '@celestial/nexus';
+import { bell } from '@celestial-tui/nexus';
 
 process.stdout.write(bell());
 ```
@@ -1221,7 +1221,7 @@ process.stdout.write(bell());
 #### External file drop
 
 ```typescript
-import { parseTerminalFileDrop } from '@celestial/nexus';
+import { parseTerminalFileDrop } from '@celestial-tui/nexus';
 
 const drop = parseTerminalFileDrop(stdinChunk);
 // { paths: string[], origin: 'iterm2' | 'kitty' | 'wezterm' | 'generic' } | null
@@ -1231,10 +1231,10 @@ Covers iTerm2 (OSC 1337 `DragDrop=Files=`), kitty / WezTerm (OSC 50 `files=`), a
 
 ---
 
-### `@celestial/nexus/native` — Node-only IO subpath
+### `@celestial-tui/nexus/native` — Node-only IO subpath
 
 ```typescript
-import { openUrl, isSshSession, detectClipboardTools } from '@celestial/nexus/native';
+import { openUrl, isSshSession, detectClipboardTools } from '@celestial-tui/nexus/native';
 
 await openUrl('https://example.com');  // open / start / xdg-open / wslview
 if (isSshSession()) { /* skip local-clipboard tools */ }
@@ -1387,8 +1387,8 @@ const probe = detectClipboardTools(); // { pbcopy, clip, wlCopy, xclip, xsel, �
 | `ScrollPhysicsConfig` | type | Scroll physics configuration |
 | `ScrollPhysicsState` | type | Scroll physics state shape |
 | `ScrollPhysicsMsg` | type | Scroll physics message union |
-| `MomentumState` | type | Re-exported from @celestial/nebula |
-| `SnapPoint` | type | Re-exported from @celestial/nebula |
+| `MomentumState` | type | Re-exported from @celestial-tui/nebula |
+| `SnapPoint` | type | Re-exported from @celestial-tui/nebula |
 | `createPointerState` | function | Create pointer/cursor state |
 | `pointerUpdate` | function | Process pointer message |
 | `resolvedCursor` | function | Get current resolved cursor |
@@ -1403,7 +1403,7 @@ const probe = detectClipboardTools(); // { pbcopy, clip, wlCopy, xclip, xsel, �
 
 ## Related Packages
 
-- **@celestial/nebula** — Core runtime
+- **@celestial-tui/nebula** — Core runtime
 - **@celestial/constellation** — Clickable components built on nexus
 - **Appendix B example** — [`examples/nexus-tooltip-demo/README.md`](../../examples/nexus-tooltip-demo/README.md)
 

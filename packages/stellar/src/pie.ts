@@ -4,10 +4,10 @@
  * Renders segments using braille/sextant pixels on a BrailleCanvas.
  * Supports percentage labels and optional donut center hole.
  */
-import type { Color } from '@celestial/corona';
-import { sanitizeTerminalText, stripAnsi } from '@celestial/corona';
-import type { VNode } from '@celestial/nebula';
-import { column, text as textNode } from '@celestial/nebula';
+import type { Color } from '@celestial-tui/corona';
+import { sanitizeTerminalText, stripAnsi } from '@celestial-tui/corona';
+import type { VNode } from '@celestial-tui/nebula';
+import { column, text as textNode } from '@celestial-tui/nebula';
 import { type CanvasMode, canvas } from './canvas.js';
 import { safeMax } from './math-utils.js';
 import { chartSize, clamp, finiteNumber } from './validation.js';

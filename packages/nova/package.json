@@ -1,5 +1,5 @@
 {
-  "name": "@celestial/nova",
+  "name": "@celestial-tui/nova",
   "version": "0.1.0-preview.2",
   "description": "Reduced-motion-aware view transitions for Celestial terminal applications",
   "keywords": [
@@ -46,10 +46,10 @@
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
   },
   "dependencies": {
-    "@celestial/aurora": "workspace:*",
-    "@celestial/corona": "workspace:*",
-    "@celestial/mirage": "workspace:*",
-    "@celestial/rosetta": "workspace:*"
+    "@celestial-tui/aurora": "workspace:*",
+    "@celestial-tui/corona": "workspace:*",
+    "@celestial-tui/mirage": "workspace:*",
+    "@celestial-tui/rosetta": "workspace:*"
   },
   "devDependencies": {
     "tsup": "^8.3.0",

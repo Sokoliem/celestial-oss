@@ -1,4 +1,4 @@
-import { getVNodeMeta, type ElementMouseEvent, type Sub } from '@celestial/core/nebula';
+import { getVNodeMeta, type ElementMouseEvent, type Sub } from '@celestial-tui/core/nebula';
 import { describe, expect, it, vi } from 'vitest';
 import { getScrollbarMetrics, scrollbar } from '../scrollbar.js';
 

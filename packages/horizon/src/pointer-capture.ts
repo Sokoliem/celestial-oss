@@ -12,7 +12,7 @@ export type {
   PointerCaptureReason,
   PointerCaptureSession,
   PointerCaptureState,
-} from '@celestial/core/nexus';
+} from '@celestial-tui/core/nexus';
 export {
   createPointerCaptureState,
   getPointerCaptureLocalOffset,
@@ -20,4 +20,4 @@ export {
   isPointerCaptured,
   isPointerCaptureOwner,
   pointerCaptureUpdate,
-} from '@celestial/core/nexus';
+} from '@celestial-tui/core/nexus';

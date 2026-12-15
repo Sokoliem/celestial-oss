@@ -23,8 +23,8 @@
  * That name is kept as a back-compat alias for one minor cycle and
  * may be removed thereafter; new callers should use `subcellOutline`.
  */
-import type { Color } from '@celestial/corona';
-import type { VNode } from '@celestial/nebula';
+import type { Color } from '@celestial-tui/corona';
+import type { VNode } from '@celestial-tui/nebula';
 import { canvas } from './canvas.js';
 import type { CanvasModeOrAuto, ModeCapabilities } from './resolve-mode.js';
 import { clamp, nonNegativeInteger } from './validation.js';
@@ -55,7 +55,7 @@ export interface SubcellOutlineOpts {
   readonly mode?: CanvasModeOrAuto;
   /**
    * Capability snapshot used when `mode === 'auto'`. Hosts that have an
-   * `@celestial/atlas` capability object can adapt it via
+   * `@celestial-tui/atlas` capability object can adapt it via
    * `{ unicodeOctant: hasUnicodeOctants(caps), unicodeSextant: hasUnicodeSextants(caps) }`.
    * Optional — when omitted, `'auto'` falls back to sextant.
    */

@@ -6,7 +6,7 @@ import {
   style,
   type ThemeInput,
   type TokenContract,
-} from '@celestial/core/corona';
+} from '@celestial-tui/core/corona';
 import {
   Cmd,
   column,
@@ -18,7 +18,7 @@ import {
   type ThemeContext,
   text,
   type VNode,
-} from '@celestial/core/nebula';
+} from '@celestial-tui/core/nebula';
 import { clampRange, nonNegativeInteger, wheelDirection } from './internal.js';
 import { useTokens } from './theme.js';
 import type { ComponentDescriptor } from './types.js';

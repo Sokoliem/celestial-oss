@@ -1,4 +1,4 @@
-import { reduceMotion } from '@celestial/corona';
+import { reduceMotion } from '@celestial-tui/corona';
 import { finiteNumber } from './validation.js';
 
 /** Shared accessibility controls for time-based Mirage effects. */

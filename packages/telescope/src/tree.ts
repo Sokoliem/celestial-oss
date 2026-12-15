@@ -5,8 +5,8 @@
  * from VNode trees. Used by both the query engine and a11y auditor.
  */
 
-import { type AriaAttrs, type CellGrid, type LayoutEntry, type LayoutPlan, planLayout, type StyleAttrs, type VNode } from '@celestial/core/nebula';
-import { visualWidth } from '@celestial/core/corona';
+import { type AriaAttrs, type CellGrid, type LayoutEntry, type LayoutPlan, planLayout, type StyleAttrs, type VNode } from '@celestial-tui/core/nebula';
+import { visualWidth } from '@celestial-tui/core/corona';
 import { getMeta } from './metadata.js';
 
 // ── Found Node ──────────────────────────────────────────────────────────

@@ -1,10 +1,10 @@
-import { segmentGraphemes } from '@celestial/rosetta';
+import { segmentGraphemes } from '@celestial-tui/rosetta';
 import type { AsyncValidationRule, ValidationResult, ValidationRule } from './types.js';
 
 // ─── Helpers ────────────────────────────────────────────────────────────────
 
 const valid: ValidationResult = { valid: true };
-const REQUIRED_RULE = Symbol.for('@celestial/orbit/required-rule');
+const REQUIRED_RULE = Symbol.for('@celestial-tui/orbit/required-rule');
 
 function invalid(message: string): ValidationResult {
   return { valid: false, message };

@@ -1,4 +1,4 @@
-import { getVNodeMeta, type VNode } from '@celestial/core/nebula';
+import { getVNodeMeta, type VNode } from '@celestial-tui/core/nebula';
 import { describe, expect, it, vi } from 'vitest';
 import type { DataColumn, DataTableConfig, DataTableModel } from '../data-table.js';
 import { dataTable } from '../data-table.js';

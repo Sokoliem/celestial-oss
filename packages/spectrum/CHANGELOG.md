@@ -1,4 +1,4 @@
-# @celestial/spectrum
+# @celestial-tui/spectrum
 
 ## 0.1.0-preview.2
 
@@ -22,5 +22,5 @@
 - Updated dependencies [aea524d]
 - Updated dependencies [9407abc]
 - Updated dependencies [062aeae]
-  - @celestial/corona@0.1.0-preview.2
-  - @celestial/nebula@0.1.0-preview.2
+  - @celestial-tui/corona@0.1.0-preview.2
+  - @celestial-tui/nebula@0.1.0-preview.2

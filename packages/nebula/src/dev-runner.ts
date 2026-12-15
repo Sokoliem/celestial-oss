@@ -8,7 +8,7 @@
  *   node --import tsx packages/nebula/src/dev-runner.ts ./src/main.ts
  *
  * Or use it programmatically:
- *   import { runDev } from '@celestial/nebula/dev-runner';
+ *   import { runDev } from '@celestial-tui/nebula/dev-runner';
  *   runDev('./src/main.ts', ['./src']);
  *
  * How it works:

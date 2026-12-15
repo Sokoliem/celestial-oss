@@ -6,7 +6,7 @@
  * re-renders the chart on each update.
  */
 
-import type { Color } from '@celestial/corona';
+import type { Color } from '@celestial-tui/corona';
 import type { CanvasMode } from './canvas.js';
 import { type ChartResult, chart } from './chart.js';
 import { boundedPositiveInteger, chartSize, finiteValues, nonNegativeNumber } from './validation.js';

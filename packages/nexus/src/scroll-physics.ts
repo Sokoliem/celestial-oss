@@ -13,7 +13,7 @@ import {
   type SnapPoint,
   snapToNearest,
   tickMomentum,
-} from '@celestial/nebula';
+} from '@celestial-tui/nebula';
 
 // ─── Public types ────────────────────────────────────────────────────────────
 

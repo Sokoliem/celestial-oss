@@ -1,5 +1,5 @@
 {
-  "name": "@celestial/rosetta",
+  "name": "@celestial-tui/rosetta",
   "version": "0.1.0-preview.2",
   "description": "Internationalization and bidirectional text for the Celestial TUI ecosystem",
   "keywords": [
@@ -48,7 +48,7 @@
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
   },
   "dependencies": {
-    "@celestial/corona": "workspace:*"
+    "@celestial-tui/corona": "workspace:*"
   },
   "devDependencies": {
     "tsup": "^8.3.0",

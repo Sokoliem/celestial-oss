@@ -1,4 +1,4 @@
-import { HitMap } from '@celestial/nexus';
+import { HitMap } from '@celestial-tui/nexus';
 import { describe, expect, it } from 'vitest';
 import { buildBarHitRegions, buildPointHitRegions, createInteractiveChart, type HitRegion } from '../interactive.js';
 

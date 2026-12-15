@@ -1,5 +1,5 @@
 /**
- * @celestial/rosetta — Internationalization, RTL, and bidi text support
+ * @celestial-tui/rosetta — Internationalization, RTL, and bidi text support
  * for the Celestial TUI framework.
  *
  * Uses built-in Intl APIs for formatting and Corona width tables for

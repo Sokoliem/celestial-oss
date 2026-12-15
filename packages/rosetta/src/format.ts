@@ -1,5 +1,5 @@
 /**
- * @celestial/rosetta — Number, date, currency, and list formatting.
+ * @celestial-tui/rosetta — Number, date, currency, and list formatting.
  *
  * Thin wrappers around the built-in Intl APIs providing a consistent
  * interface and sensible defaults for terminal UI applications.

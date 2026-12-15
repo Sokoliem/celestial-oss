@@ -1,4 +1,4 @@
-import { type Border, border, color, style as createStyle, type Style, type StyleProps } from '@celestial/corona';
+import { type Border, border, color, style as createStyle, type Style, type StyleProps } from '@celestial-tui/corona';
 import { box, column, columnWithGap, empty, event, focus, row, rowWithGap, scroll, text } from '../elements.js';
 import type { EventHandlers, MouseHandler, VNode } from '../vdom.js';
 import type {

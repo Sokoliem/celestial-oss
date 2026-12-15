@@ -1,7 +1,7 @@
 # Celestial
 
 [![Preview CI](https://github.com/Sokoliem/celestial-oss/actions/workflows/ci.yml/badge.svg)](https://github.com/Sokoliem/celestial-oss/actions/workflows/ci.yml)
-[![npm @celestial/core](https://img.shields.io/npm/v/%40celestial/core/preview?label=npm)](https://www.npmjs.com/package/@celestial/core)
+[![npm @celestial-tui/core](https://img.shields.io/npm/v/%40celestial-tui/core/preview?label=npm)](https://www.npmjs.com/package/@celestial-tui/core)
 [![Node ≥ 22](https://img.shields.io/badge/node-%E2%89%A522-339933)](https://nodejs.org)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
@@ -51,32 +51,32 @@ pnpm dev
 Node.js 22 or newer is required.
 
 ```bash
-pnpm add @celestial/core@preview @celestial/ui@preview
+pnpm add @celestial-tui/core@preview @celestial-tui/ui@preview
 ```
 
 Add workflow and rich-output packages as the application needs them:
 
 ```bash
-pnpm add @celestial/orbit@preview @celestial/pulsar@preview
-pnpm add @celestial/spectrum@preview @celestial/mirage@preview @celestial/nova@preview @celestial/stellar@preview
+pnpm add @celestial-tui/orbit@preview @celestial-tui/pulsar@preview
+pnpm add @celestial-tui/spectrum@preview @celestial-tui/mirage@preview @celestial-tui/nova@preview @celestial-tui/stellar@preview
 ```
 
 Headless routing and modal-safe screen navigation are available separately:
 
 ```bash
-pnpm add @celestial/compass@preview
+pnpm add @celestial-tui/compass@preview
 ```
 
 Testing utilities are optional:
 
 ```bash
-pnpm add -D @celestial/test@preview vitest
+pnpm add -D @celestial-tui/test@preview vitest
 ```
 
 Horizon window management is available as a beta:
 
 ```bash
-pnpm add @celestial/horizon@preview
+pnpm add @celestial-tui/horizon@preview
 ```
 
 Until the first npm preview is published, clone the repository and run one of the supported demos below.
@@ -84,7 +84,7 @@ Until the first npm preview is published, clone the repository and run one of th
 ## Quickstart
 
 ```typescript
-import { app, Cmd, color, column, type Msg, style, Sub, text } from '@celestial/core';
+import { app, Cmd, color, column, type Msg, style, Sub, text } from '@celestial-tui/core';
 
 interface Model {
   count: number;
@@ -145,28 +145,28 @@ All four demos import only the supported preview packages. They use bundled/loca
 
 | Package | Status | Purpose |
 | --- | --- | --- |
-| `@celestial/core` | Preview | The recommended entry point for Atlas, Corona, Aurora, Nebula, Gravity, and Nexus |
-| `@celestial/atlas` | Preview | Terminal environment and capability detection |
-| `@celestial/corona` | Preview | Colors, themes, tokens, borders, and text styling |
-| `@celestial/aurora` | Preview | Tweens, springs, easing, and animation sequences |
-| `@celestial/rosetta` | Preview | Grapheme segmentation, bidi-safe terminal text, localization, and formatting |
-| `@celestial/nebula` | Preview | Elm runtime, virtual terminal DOM, commands, subscriptions, signals, focus, and explicit config loading with diagnostics |
-| `@celestial/gravity` | Preview | Flex, grid, responsive, and spatial layout primitives |
-| `@celestial/nexus` | Preview | Hit testing, mouse interaction, focus stacks, and pointer primitives |
-| `@celestial/compass` | Preview | Local URLs, deterministic route matching, immutable history, headless routing, and modal-safe screen navigation |
-| `@celestial/ui` | Preview | A curated set of 52 tested input, navigation, data, feedback, and contextual-surface builders |
-| `@celestial/orbit` | Preview | Forms, validation, prompts, schema-driven fields, and branching wizards |
-| `@celestial/spectrum` | Preview | State-machine syntax highlighting, language detection, and diagnostics |
-| `@celestial/mirage` | Preview | Grapheme-safe gradients and reduced-motion-aware text effects |
-| `@celestial/nova` | Preview | Composable, reduced-motion-aware view transitions |
-| `@celestial/stellar` | Preview | Accessible sub-cell canvas, charts, dashboards, gestures, and static export |
-| `@celestial/pulsar` | Preview | Unicode-aware Markdown parsing, rendering, search, overlays, and safe rich fences |
-| `@celestial/test` | Preview | Headless app testing, queries, snapshots, Vitest matchers, and an optional PTY harness |
-| `@celestial/horizon` | Beta | Splits, tabs, managed floating windows, workspace reassignment, lifecycle diagnostics, minimized taskbar, constraints, snapping, and persistence |
+| `@celestial-tui/core` | Preview | The recommended entry point for Atlas, Corona, Aurora, Nebula, Gravity, and Nexus |
+| `@celestial-tui/atlas` | Preview | Terminal environment and capability detection |
+| `@celestial-tui/corona` | Preview | Colors, themes, tokens, borders, and text styling |
+| `@celestial-tui/aurora` | Preview | Tweens, springs, easing, and animation sequences |
+| `@celestial-tui/rosetta` | Preview | Grapheme segmentation, bidi-safe terminal text, localization, and formatting |
+| `@celestial-tui/nebula` | Preview | Elm runtime, virtual terminal DOM, commands, subscriptions, signals, focus, and explicit config loading with diagnostics |
+| `@celestial-tui/gravity` | Preview | Flex, grid, responsive, and spatial layout primitives |
+| `@celestial-tui/nexus` | Preview | Hit testing, mouse interaction, focus stacks, and pointer primitives |
+| `@celestial-tui/compass` | Preview | Local URLs, deterministic route matching, immutable history, headless routing, and modal-safe screen navigation |
+| `@celestial-tui/ui` | Preview | A curated set of 52 tested input, navigation, data, feedback, and contextual-surface builders |
+| `@celestial-tui/orbit` | Preview | Forms, validation, prompts, schema-driven fields, and branching wizards |
+| `@celestial-tui/spectrum` | Preview | State-machine syntax highlighting, language detection, and diagnostics |
+| `@celestial-tui/mirage` | Preview | Grapheme-safe gradients and reduced-motion-aware text effects |
+| `@celestial-tui/nova` | Preview | Composable, reduced-motion-aware view transitions |
+| `@celestial-tui/stellar` | Preview | Accessible sub-cell canvas, charts, dashboards, gestures, and static export |
+| `@celestial-tui/pulsar` | Preview | Unicode-aware Markdown parsing, rendering, search, overlays, and safe rich fences |
+| `@celestial-tui/test` | Preview | Headless app testing, queries, snapshots, Vitest matchers, and an optional PTY harness |
+| `@celestial-tui/horizon` | Beta | Splits, tabs, managed floating windows, workspace reassignment, lifecycle diagnostics, minimized taskbar, constraints, snapping, and persistence |
 
-`@celestial/core` provides both a concise golden path and explicit subpaths such as `@celestial/core/nebula` and `@celestial/core/corona`. The six implementation packages remain usable for consumers who need their full APIs.
+`@celestial-tui/core` provides both a concise golden path and explicit subpaths such as `@celestial-tui/core/nebula` and `@celestial-tui/core/corona`. The six implementation packages remain usable for consumers who need their full APIs.
 
-Tooling publishes alongside the framework packages: `create-celestial` (project scaffolder, `npm create celestial@latest`), the TSX layer (`jsxImportSource: "@celestial/core"`), the plugin-wired DevTools inspector (F12/Ctrl+D), and Node SEA / Bun single-binary bundlers (`pnpm bundle:sea`, `pnpm bundle:bun`) for shipping apps as standalone executables. The interactive documentation site lives at [sokoliem.github.io/celestial-oss](https://sokoliem.github.io/celestial-oss/) with framework-rendered component previews.
+Tooling publishes alongside the framework packages: `create-celestial` (project scaffolder, `npm create celestial@latest`), the TSX layer (`jsxImportSource: "@celestial-tui/core"`), the plugin-wired DevTools inspector (F12/Ctrl+D), and Node SEA / Bun single-binary bundlers (`pnpm bundle:sea`, `pnpm bundle:bun`) for shipping apps as standalone executables. The interactive documentation site lives at [sokoliem.github.io/celestial-oss](https://sokoliem.github.io/celestial-oss/) with framework-rendered component previews.
 
 Guides: [Getting started](docs/guides/getting-started.md) · [Migrating from Ink](docs/guides/migrating-from-ink.md) · [Platform support](docs/guides/platform-support.md) · [Troubleshooting](docs/guides/troubleshooting.md)
 
@@ -195,16 +195,16 @@ The public surface is mouse-aware, has keyboard fallbacks where appropriate, use
 
 ## Navigation, workflows, and rich output
 
-`@celestial/compass` supplies dependency-free, headless route and screen models that applications can compose into their own Elm-style update loops. `@celestial/orbit` composes the curated UI controls into explicit form and wizard models. `@celestial/pulsar` renders Markdown and delegates syntax highlighting and validated chart fences to `@celestial/spectrum` and `@celestial/stellar`. `@celestial/mirage` and `@celestial/nova` honor reduced-motion settings, while the rendering stack uses grapheme-safe primitives so resize and animation operations do not split user-perceived characters.
+`@celestial-tui/compass` supplies dependency-free, headless route and screen models that applications can compose into their own Elm-style update loops. `@celestial-tui/orbit` composes the curated UI controls into explicit form and wizard models. `@celestial-tui/pulsar` renders Markdown and delegates syntax highlighting and validated chart fences to `@celestial-tui/spectrum` and `@celestial-tui/stellar`. `@celestial-tui/mirage` and `@celestial-tui/nova` honor reduced-motion settings, while the rendering stack uses grapheme-safe primitives so resize and animation operations do not split user-perceived characters.
 
 The preview intentionally uses safe fallbacks: Pulsar does not fetch remote images or emit binary image protocols, and Mermaid fences remain readable source until the Canvas package is admitted to the public boundary.
 
 ## Testing
 
-`@celestial/test` includes deterministic headless rendering and interaction helpers:
+`@celestial-tui/test` includes deterministic headless rendering and interaction helpers:
 
 ```typescript
-import { createScreen, createTestApp } from '@celestial/test';
+import { createScreen, createTestApp } from '@celestial-tui/test';
 
 const handle = createTestApp(myApp, { cols: 80, rows: 24 });
 const screen = createScreen(handle);
@@ -217,14 +217,14 @@ handle.stop();
 Vitest matchers are installed through a separate opt-in entry:
 
 ```typescript
-import '@celestial/test/vitest';
+import '@celestial-tui/test/vitest';
 ```
 
-Real subprocess interaction is available through `@celestial/test/pty` when the optional `node-pty` peer dependency is installed.
+Real subprocess interaction is available through `@celestial-tui/test/pty` when the optional `node-pty` peer dependency is installed.
 
 ## Horizon beta
 
-Horizon is intentionally labeled beta. Its published runtime dependency closure is only `@celestial/core`, and its preview surface covers panes, workspaces, managed windows, the minimized shelf, bounded snap zones, recursive tiling, and serializable sessions. PTY embedding, Lens automation, and advanced cross-package transitions are not part of the beta API.
+Horizon is intentionally labeled beta. Its published runtime dependency closure is only `@celestial-tui/core`, and its preview surface covers panes, workspaces, managed windows, the minimized shelf, bounded snap zones, recursive tiling, and serializable sessions. PTY embedding, Lens automation, and advanced cross-package transitions are not part of the beta API.
 
 ## Repository scope
 

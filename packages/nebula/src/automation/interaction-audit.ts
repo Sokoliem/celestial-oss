@@ -1,4 +1,4 @@
-import { color } from '@celestial/corona';
+import { color } from '@celestial-tui/corona';
 import { collectHitRegions } from '../hit-regions.js';
 import { parseAnsiToRgb } from '../shader.js';
 import {

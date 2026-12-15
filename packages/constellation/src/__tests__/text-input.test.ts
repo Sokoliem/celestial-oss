@@ -1,4 +1,4 @@
-import { collectFocusNodes, subKind, type VNode } from '@celestial/core/nebula';
+import { collectFocusNodes, subKind, type VNode } from '@celestial-tui/core/nebula';
 import { describe, expect, it, vi } from 'vitest';
 import { textInput } from '../text-input.js';
 

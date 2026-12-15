@@ -1,4 +1,4 @@
-import type { RowNode, VNode } from '@celestial/nebula';
+import type { RowNode, VNode } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import { createSplitterController, splitter } from '../splitter.js';
 import { createMockMeasurementContext, fakeNow, resolveTree, simulateScroll, simulateSplitterDrag, tickModel } from '../testing.js';

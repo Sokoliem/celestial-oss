@@ -1,4 +1,4 @@
-import type { ColumnNode, FlexNode, RowNode, VNode } from '@celestial/core/nebula';
+import type { ColumnNode, FlexNode, RowNode, VNode } from '@celestial-tui/core/nebula';
 import { describe, expect, it } from 'vitest';
 import type { TileLayout } from '../tile.js';
 import { columns, grid, rows, tile } from '../tile.js';
@@ -82,7 +82,7 @@ describe('tile', () => {
       // The flex's child should be a box (overflow clipping) wrapping the vertical split (column)
       const innerBox = secondPane.child;
       expect(innerBox.kind).toBe('box');
-      const innerContent = (innerBox as import('@celestial/core/nebula').BoxNode).children[0];
+      const innerContent = (innerBox as import('@celestial-tui/core/nebula').BoxNode).children[0];
       expect(innerContent!.kind).toBe('column');
     });
 

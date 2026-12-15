@@ -1,4 +1,4 @@
-import type { BoxNode, ComponentRenderContext, OverlayNode, VNode } from '@celestial/nebula';
+import type { BoxNode, ComponentRenderContext, OverlayNode, VNode } from '@celestial-tui/nebula';
 import { afterEach, describe, expect, it } from 'vitest';
 import {
   clearSafeArea,

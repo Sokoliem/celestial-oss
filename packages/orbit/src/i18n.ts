@@ -9,7 +9,7 @@
  * surfaces.
  */
 
-import { type LocaleLike, resolveLocale } from '@celestial/rosetta';
+import { type LocaleLike, resolveLocale } from '@celestial-tui/rosetta';
 
 export type OrbitMessageKey =
   | 'form.nav.hint'

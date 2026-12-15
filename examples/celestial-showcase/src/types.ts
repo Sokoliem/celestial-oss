@@ -1,6 +1,6 @@
-import type { DragState, LayoutRect, MouseEventData } from '@celestial/core';
-import type { WindowManager, WindowManagerPointerState, WorkspaceModel } from '@celestial/horizon';
-import type { SchemaFormModel, SchemaFormMsg, WizardModel, WizardMsg } from '@celestial/orbit';
+import type { DragState, LayoutRect, MouseEventData } from '@celestial-tui/core';
+import type { WindowManager, WindowManagerPointerState, WorkspaceModel } from '@celestial-tui/horizon';
+import type { SchemaFormModel, SchemaFormMsg, WizardModel, WizardMsg } from '@celestial-tui/orbit';
 import type {
   AutocompleteModel,
   AutocompleteMsg,
@@ -79,7 +79,7 @@ import type {
   TreeMsg,
   VirtualListModel,
   VirtualListMsg,
-} from '@celestial/ui';
+} from '@celestial-tui/ui';
 import type {
   AppShellLabModel,
   AppShellLabMsg,

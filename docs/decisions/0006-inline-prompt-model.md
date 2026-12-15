@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-08-20
-- Public packages: `@celestial/ui`
+- Public packages: `@celestial-tui/ui`
 
 ## Context
 
@@ -48,7 +48,7 @@ model is incompatible with the framework it ships in:
 
 ## Boundary with Orbit
 
-Prompts *inside* a running Celestial app are `@celestial/orbit`'s lane:
+Prompts *inside* a running Celestial app are `@celestial-tui/orbit`'s lane:
 schema-driven fields, validation, and wizards composed into the host's own
 update loop. `inlinePrompt` is for standalone CLIs. Rebuilding in-app prompts
 on the inline runner was rejected because two prompts cannot own one terminal

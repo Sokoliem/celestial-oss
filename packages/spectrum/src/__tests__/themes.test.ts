@@ -4,7 +4,7 @@
  * Tests for the theme system — applyTheme, resolveTheme, built-in themes.
  */
 
-import { defaultTheme } from '@celestial/corona';
+import { defaultTheme } from '@celestial-tui/corona';
 import { describe, expect, it } from 'vitest';
 import { applyTheme, createTheme, fromSemanticTheme, getTheme, resolveTheme } from '../themes.js';
 import type { HighlightThemeName, TokenCategory } from '../types.js';

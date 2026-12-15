@@ -1,4 +1,4 @@
-import { layout as renderLayout } from '@celestial/nebula';
+import { layout as renderLayout } from '@celestial-tui/nebula';
 import { describe, expect, it, vi } from 'vitest';
 import type { ColorPickerModel } from '../color-picker.js';
 import { colorPicker, getColorPickerHelpWithLabels, getColorPickerHit, getColorPickerLayout, hexToRgb, hslToRgb, rgbToHex, rgbToHsl } from '../color-picker.js';

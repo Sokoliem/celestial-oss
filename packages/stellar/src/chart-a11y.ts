@@ -37,8 +37,8 @@ import {
   sanitizeTerminalText,
   stripAllStyles,
   type Tone,
-} from '@celestial/corona';
-import type { RGB } from '@celestial/nebula';
+} from '@celestial-tui/corona';
+import type { RGB } from '@celestial-tui/nebula';
 import { safeMinMax } from './math-utils.js';
 import { finiteValues } from './validation.js';
 

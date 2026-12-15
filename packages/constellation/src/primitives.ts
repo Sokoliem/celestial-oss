@@ -4,10 +4,10 @@
  * Components own state; these helpers own the semantic presentation and
  * interaction vocabulary so applications do not recreate it.
  */
-import type { ElevationLevel, Style, ThemeGlyphs, ThemeInput, Tone } from '@celestial/core/corona';
-import { resolveElevationBorder, style } from '@celestial/core/corona';
-import type { ThemeContext, VNode } from '@celestial/core/nebula';
-import { box, column, event, row, setVNodeMeta, text } from '@celestial/core/nebula';
+import type { ElevationLevel, Style, ThemeGlyphs, ThemeInput, Tone } from '@celestial-tui/core/corona';
+import { resolveElevationBorder, style } from '@celestial-tui/core/corona';
+import type { ThemeContext, VNode } from '@celestial-tui/core/nebula';
+import { box, column, event, row, setVNodeMeta, text } from '@celestial-tui/core/nebula';
 import { resolveTheme } from './theme.js';
 
 export type SemanticTextRole =

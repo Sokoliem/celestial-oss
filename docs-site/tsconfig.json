@@ -3,7 +3,7 @@
   "compilerOptions": {
     "noEmit": true,
     "jsx": "react-jsx",
-    "jsxImportSource": "@celestial/core",
+    "jsxImportSource": "@celestial-tui/core",
     "types": ["node"]
   },
   "include": ["snippets/**/*.ts", "snippets/**/*.tsx"]

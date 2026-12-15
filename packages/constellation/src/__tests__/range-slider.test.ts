@@ -1,4 +1,4 @@
-import { extractNodeText } from '@celestial/core/nebula';
+import { extractNodeText } from '@celestial-tui/core/nebula';
 import { describe, expect, it, vi } from 'vitest';
 import type { RangeSliderModel } from '../range-slider.js';
 import { rangeSlider, rangeSliderDragTest, rangeSliderHitTest } from '../range-slider.js';

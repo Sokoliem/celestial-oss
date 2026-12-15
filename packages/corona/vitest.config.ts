@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 export default defineConfig({
   resolve: {
     alias: {
-      '@celestial/atlas': fileURLToPath(new URL('../atlas/src/index.ts', import.meta.url)),
+      '@celestial-tui/atlas': fileURLToPath(new URL('../atlas/src/index.ts', import.meta.url)),
     },
   },
   test: {

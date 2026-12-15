@@ -1,4 +1,4 @@
-# @celestial/compass
+# @celestial-tui/compass
 
 ## 0.1.0-preview.2
 

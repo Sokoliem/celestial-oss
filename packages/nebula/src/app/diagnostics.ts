@@ -1,4 +1,4 @@
-import { cellWidth, sanitizeTerminalText, truncateCells } from '@celestial/corona';
+import { cellWidth, sanitizeTerminalText, truncateCells } from '@celestial-tui/corona';
 import type { Sub } from '../types.js';
 import type { RuntimeContext } from './runtime-context.js';
 

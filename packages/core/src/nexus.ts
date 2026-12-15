@@ -1,1 +1,1 @@
-export * from '@celestial/nexus';
+export * from '@celestial-tui/nexus';

@@ -1,7 +1,7 @@
-import { style } from '@celestial/corona';
-import type { KeyEvent, Msg, VNode } from '@celestial/nebula';
-import { Cmd, column, event, row, Sub, text } from '@celestial/nebula';
-import { formatList, resolveLocale, segmentGraphemes } from '@celestial/rosetta';
+import { style } from '@celestial-tui/corona';
+import type { KeyEvent, Msg, VNode } from '@celestial-tui/nebula';
+import { Cmd, column, event, row, Sub, text } from '@celestial-tui/nebula';
+import { formatList, resolveLocale, segmentGraphemes } from '@celestial-tui/rosetta';
 import {
   boundedInteger,
   MAX_PROMPT_INPUT_GRAPHEMES,

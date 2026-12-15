@@ -1,4 +1,4 @@
-// ─── @celestial/orbit ───────────────────────────────────────────────────────
+// ─── @celestial-tui/orbit ───────────────────────────────────────────────────────
 // Production-grade forms engine for the Celestial TUI framework.
 // Implements the Elm Architecture (init → update → view → subscriptions).
 

@@ -13,7 +13,7 @@ console.log(fib(10));
   "name": "pulsar",
   "version": "1.0.0",
   "dependencies": {
-    "@celestial/spectrum": "workspace:*"
+    "@celestial-tui/spectrum": "workspace:*"
   }
 }
 ```

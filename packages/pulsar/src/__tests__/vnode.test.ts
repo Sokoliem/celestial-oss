@@ -1,5 +1,5 @@
-import type { VNode as NebulaVNode } from '@celestial/nebula';
-import { measureTextWidth } from '@celestial/rosetta';
+import type { VNode as NebulaVNode } from '@celestial-tui/nebula';
+import { measureTextWidth } from '@celestial-tui/rosetta';
 import { describe, expect, it } from 'vitest';
 import { markdown, type VNode } from '../vnode.js';
 

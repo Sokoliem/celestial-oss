@@ -1,4 +1,4 @@
-import { type AppConfig, Cmd, Sub, text, type VNode } from '@celestial/core/nebula';
+import { type AppConfig, Cmd, Sub, text, type VNode } from '@celestial-tui/core/nebula';
 import { afterEach, describe, expect, it } from 'vitest';
 import { fireMouse } from '../events.js';
 import { keyToBuffer } from '../keys.js';

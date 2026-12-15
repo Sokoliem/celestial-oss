@@ -2,7 +2,7 @@
  * Extracted from ../vdom.ts. Behavior-preserving split.
  */
 
-import type { Responsive } from '@celestial/corona';
+import type { Responsive } from '@celestial-tui/corona';
 import type { PointerCursor } from '../pointer-cursor.js';
 import type { ComponentRenderContext, EchoHint, StyleAttrs } from './style.js';
 

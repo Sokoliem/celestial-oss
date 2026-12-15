@@ -1,4 +1,4 @@
-# @celestial/test
+# @celestial-tui/test
 
 ## 0.1.0-preview.2
 
@@ -40,4 +40,4 @@
 - Updated dependencies [5a8168a]
 - Updated dependencies
 - Updated dependencies [062aeae]
-  - @celestial/core@0.1.0-preview.2
+  - @celestial-tui/core@0.1.0-preview.2

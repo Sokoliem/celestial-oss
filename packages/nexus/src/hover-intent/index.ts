@@ -1,5 +1,5 @@
-import { reduceMotion as detectReduceMotion } from '@celestial/corona';
-import { createSignalContext, type KeyEvent, type Signal, type StreamSource, Sub } from '@celestial/nebula';
+import { reduceMotion as detectReduceMotion } from '@celestial-tui/corona';
+import { createSignalContext, type KeyEvent, type Signal, type StreamSource, Sub } from '@celestial-tui/nebula';
 import {
   createHoverIntentState,
   type HoverIntentEvent,

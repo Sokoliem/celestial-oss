@@ -1,4 +1,4 @@
-import { getVNodeMeta, type KeyEvent } from '@celestial/core/nebula';
+import { getVNodeMeta, type KeyEvent } from '@celestial-tui/core/nebula';
 import { describe, expect, it, vi } from 'vitest';
 import { type CommandPaletteModel, commandPalette } from '../command-palette.js';
 import type { Command } from '../palette.js';

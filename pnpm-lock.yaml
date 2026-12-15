@@ -44,19 +44,19 @@ importers:
 
   docs-site:
     devDependencies:
-      '@celestial/core':
+      '@celestial-tui/core':
         specifier: workspace:*
         version: link:../packages/core
-      '@celestial/horizon':
+      '@celestial-tui/horizon':
         specifier: workspace:*
         version: link:../packages/horizon
-      '@celestial/pulsar':
+      '@celestial-tui/pulsar':
         specifier: workspace:*
         version: link:../packages/pulsar
-      '@celestial/test':
+      '@celestial-tui/test':
         specifier: workspace:*
         version: link:../packages/telescope
-      '@celestial/ui':
+      '@celestial-tui/ui':
         specifier: workspace:*
         version: link:../packages/constellation
       '@types/node':
@@ -68,14 +68,14 @@ importers:
 
   examples/api-inspector:
     dependencies:
-      '@celestial/core':
+      '@celestial-tui/core':
         specifier: workspace:*
         version: link:../../packages/core
-      '@celestial/ui':
+      '@celestial-tui/ui':
         specifier: workspace:*
         version: link:../../packages/constellation
     devDependencies:
-      '@celestial/test':
+      '@celestial-tui/test':
         specifier: workspace:*
         version: link:../../packages/telescope
       '@types/node':
@@ -96,41 +96,41 @@ importers:
 
   examples/celestial-showcase:
     dependencies:
-      '@celestial/compass':
+      '@celestial-tui/compass':
         specifier: workspace:*
         version: link:../../packages/compass
-      '@celestial/core':
+      '@celestial-tui/core':
         specifier: workspace:*
         version: link:../../packages/core
-      '@celestial/horizon':
+      '@celestial-tui/horizon':
         specifier: workspace:*
         version: link:../../packages/horizon
-      '@celestial/mirage':
+      '@celestial-tui/mirage':
         specifier: workspace:*
         version: link:../../packages/mirage
-      '@celestial/nova':
+      '@celestial-tui/nova':
         specifier: workspace:*
         version: link:../../packages/nova
-      '@celestial/orbit':
+      '@celestial-tui/orbit':
         specifier: workspace:*
         version: link:../../packages/orbit
-      '@celestial/pulsar':
+      '@celestial-tui/pulsar':
         specifier: workspace:*
         version: link:../../packages/pulsar
-      '@celestial/rosetta':
+      '@celestial-tui/rosetta':
         specifier: workspace:*
         version: link:../../packages/rosetta
-      '@celestial/spectrum':
+      '@celestial-tui/spectrum':
         specifier: workspace:*
         version: link:../../packages/spectrum
-      '@celestial/stellar':
+      '@celestial-tui/stellar':
         specifier: workspace:*
         version: link:../../packages/stellar
-      '@celestial/ui':
+      '@celestial-tui/ui':
         specifier: workspace:*
         version: link:../../packages/constellation
     devDependencies:
-      '@celestial/test':
+      '@celestial-tui/test':
         specifier: workspace:*
         version: link:../../packages/telescope
       '@types/node':
@@ -151,17 +151,17 @@ importers:
 
   examples/horizon-workbench:
     dependencies:
-      '@celestial/core':
+      '@celestial-tui/core':
         specifier: workspace:*
         version: link:../../packages/core
-      '@celestial/horizon':
+      '@celestial-tui/horizon':
         specifier: workspace:*
         version: link:../../packages/horizon
-      '@celestial/ui':
+      '@celestial-tui/ui':
         specifier: workspace:*
         version: link:../../packages/constellation
     devDependencies:
-      '@celestial/test':
+      '@celestial-tui/test':
         specifier: workspace:*
         version: link:../../packages/telescope
       '@types/node':
@@ -182,14 +182,14 @@ importers:
 
   examples/task-console:
     dependencies:
-      '@celestial/core':
+      '@celestial-tui/core':
         specifier: workspace:*
         version: link:../../packages/core
-      '@celestial/ui':
+      '@celestial-tui/ui':
         specifier: workspace:*
         version: link:../../packages/constellation
     devDependencies:
-      '@celestial/test':
+      '@celestial-tui/test':
         specifier: workspace:*
         version: link:../../packages/telescope
       '@types/node':
@@ -222,7 +222,7 @@ importers:
 
   packages/aurora:
     dependencies:
-      '@celestial/corona':
+      '@celestial-tui/corona':
         specifier: workspace:*
         version: link:../corona
     devDependencies:
@@ -250,23 +250,23 @@ importers:
 
   packages/constellation:
     dependencies:
-      '@celestial/core':
+      '@celestial-tui/core':
         specifier: workspace:*
         version: link:../core
-      '@celestial/corona':
+      '@celestial-tui/corona':
         specifier: workspace:*
         version: link:../corona
-      '@celestial/gravity':
+      '@celestial-tui/gravity':
         specifier: workspace:*
         version: link:../gravity
-      '@celestial/nebula':
+      '@celestial-tui/nebula':
         specifier: workspace:*
         version: link:../nebula
-      '@celestial/rosetta':
+      '@celestial-tui/rosetta':
         specifier: workspace:*
         version: link:../rosetta
     devDependencies:
-      '@celestial/test':
+      '@celestial-tui/test':
         specifier: workspace:*
         version: link:../telescope
       tsup:
@@ -281,22 +281,22 @@ importers:
 
   packages/core:
     dependencies:
-      '@celestial/atlas':
+      '@celestial-tui/atlas':
         specifier: workspace:*
         version: link:../atlas
-      '@celestial/aurora':
+      '@celestial-tui/aurora':
         specifier: workspace:*
         version: link:../aurora
-      '@celestial/corona':
+      '@celestial-tui/corona':
         specifier: workspace:*
         version: link:../corona
-      '@celestial/gravity':
+      '@celestial-tui/gravity':
         specifier: workspace:*
         version: link:../gravity
-      '@celestial/nebula':
+      '@celestial-tui/nebula':
         specifier: workspace:*
         version: link:../nebula
-      '@celestial/nexus':
+      '@celestial-tui/nexus':
         specifier: workspace:*
         version: link:../nexus
     devDependencies:
@@ -312,7 +312,7 @@ importers:
 
   packages/corona:
     dependencies:
-      '@celestial/atlas':
+      '@celestial-tui/atlas':
         specifier: workspace:*
         version: link:../atlas
     devDependencies:
@@ -328,13 +328,13 @@ importers:
 
   packages/gravity:
     dependencies:
-      '@celestial/aurora':
+      '@celestial-tui/aurora':
         specifier: workspace:*
         version: link:../aurora
-      '@celestial/corona':
+      '@celestial-tui/corona':
         specifier: workspace:*
         version: link:../corona
-      '@celestial/nebula':
+      '@celestial-tui/nebula':
         specifier: workspace:*
         version: link:../nebula
     devDependencies:
@@ -350,7 +350,7 @@ importers:
 
   packages/horizon:
     dependencies:
-      '@celestial/core':
+      '@celestial-tui/core':
         specifier: workspace:*
         version: link:../core
     devDependencies:
@@ -366,16 +366,16 @@ importers:
 
   packages/mirage:
     dependencies:
-      '@celestial/aurora':
+      '@celestial-tui/aurora':
         specifier: workspace:*
         version: link:../aurora
-      '@celestial/corona':
+      '@celestial-tui/corona':
         specifier: workspace:*
         version: link:../corona
-      '@celestial/nebula':
+      '@celestial-tui/nebula':
         specifier: workspace:*
         version: link:../nebula
-      '@celestial/rosetta':
+      '@celestial-tui/rosetta':
         specifier: workspace:*
         version: link:../rosetta
     devDependencies:
@@ -391,16 +391,16 @@ importers:
 
   packages/nebula:
     dependencies:
-      '@celestial/atlas':
+      '@celestial-tui/atlas':
         specifier: workspace:*
         version: link:../atlas
-      '@celestial/aurora':
+      '@celestial-tui/aurora':
         specifier: workspace:*
         version: link:../aurora
-      '@celestial/corona':
+      '@celestial-tui/corona':
         specifier: workspace:*
         version: link:../corona
-      '@celestial/rosetta':
+      '@celestial-tui/rosetta':
         specifier: workspace:*
         version: link:../rosetta
     devDependencies:
@@ -416,16 +416,16 @@ importers:
 
   packages/nexus:
     dependencies:
-      '@celestial/atlas':
+      '@celestial-tui/atlas':
         specifier: workspace:*
         version: link:../atlas
-      '@celestial/aurora':
+      '@celestial-tui/aurora':
         specifier: workspace:*
         version: link:../aurora
-      '@celestial/corona':
+      '@celestial-tui/corona':
         specifier: workspace:*
         version: link:../corona
-      '@celestial/nebula':
+      '@celestial-tui/nebula':
         specifier: workspace:*
         version: link:../nebula
     devDependencies:
@@ -441,16 +441,16 @@ importers:
 
   packages/nova:
     dependencies:
-      '@celestial/aurora':
+      '@celestial-tui/aurora':
         specifier: workspace:*
         version: link:../aurora
-      '@celestial/corona':
+      '@celestial-tui/corona':
         specifier: workspace:*
         version: link:../corona
-      '@celestial/mirage':
+      '@celestial-tui/mirage':
         specifier: workspace:*
         version: link:../mirage
-      '@celestial/rosetta':
+      '@celestial-tui/rosetta':
         specifier: workspace:*
         version: link:../rosetta
     devDependencies:
@@ -466,19 +466,19 @@ importers:
 
   packages/orbit:
     dependencies:
-      '@celestial/corona':
+      '@celestial-tui/corona':
         specifier: workspace:*
         version: link:../corona
-      '@celestial/nebula':
+      '@celestial-tui/nebula':
         specifier: workspace:*
         version: link:../nebula
-      '@celestial/nexus':
+      '@celestial-tui/nexus':
         specifier: workspace:*
         version: link:../nexus
-      '@celestial/rosetta':
+      '@celestial-tui/rosetta':
         specifier: workspace:*
         version: link:../rosetta
-      '@celestial/ui':
+      '@celestial-tui/ui':
         specifier: workspace:*
         version: link:../constellation
       zod:
@@ -497,25 +497,25 @@ importers:
 
   packages/pulsar:
     dependencies:
-      '@celestial/aurora':
+      '@celestial-tui/aurora':
         specifier: workspace:*
         version: link:../aurora
-      '@celestial/corona':
+      '@celestial-tui/corona':
         specifier: workspace:*
         version: link:../corona
-      '@celestial/nebula':
+      '@celestial-tui/nebula':
         specifier: workspace:*
         version: link:../nebula
-      '@celestial/nexus':
+      '@celestial-tui/nexus':
         specifier: workspace:*
         version: link:../nexus
-      '@celestial/rosetta':
+      '@celestial-tui/rosetta':
         specifier: workspace:*
         version: link:../rosetta
-      '@celestial/spectrum':
+      '@celestial-tui/spectrum':
         specifier: workspace:*
         version: link:../spectrum
-      '@celestial/stellar':
+      '@celestial-tui/stellar':
         specifier: workspace:*
         version: link:../stellar
     devDependencies:
@@ -531,7 +531,7 @@ importers:
 
   packages/rosetta:
     dependencies:
-      '@celestial/corona':
+      '@celestial-tui/corona':
         specifier: workspace:*
         version: link:../corona
     devDependencies:
@@ -547,10 +547,10 @@ importers:
 
   packages/spectrum:
     dependencies:
-      '@celestial/corona':
+      '@celestial-tui/corona':
         specifier: workspace:*
         version: link:../corona
-      '@celestial/nebula':
+      '@celestial-tui/nebula':
         specifier: workspace:*
         version: link:../nebula
     devDependencies:
@@ -566,19 +566,19 @@ importers:
 
   packages/stellar:
     dependencies:
-      '@celestial/aurora':
+      '@celestial-tui/aurora':
         specifier: workspace:*
         version: link:../aurora
-      '@celestial/corona':
+      '@celestial-tui/corona':
         specifier: workspace:*
         version: link:../corona
-      '@celestial/nebula':
+      '@celestial-tui/nebula':
         specifier: workspace:*
         version: link:../nebula
-      '@celestial/nexus':
+      '@celestial-tui/nexus':
         specifier: workspace:*
         version: link:../nexus
-      '@celestial/rosetta':
+      '@celestial-tui/rosetta':
         specifier: workspace:*
         version: link:../rosetta
     devDependencies:
@@ -594,7 +594,7 @@ importers:
 
   packages/telescope:
     dependencies:
-      '@celestial/core':
+      '@celestial-tui/core':
         specifier: workspace:*
         version: link:../core
     devDependencies:
@@ -613,13 +613,13 @@ importers:
 
   tools/create-celestial:
     devDependencies:
-      '@celestial/core':
+      '@celestial-tui/core':
         specifier: workspace:*
         version: link:../../packages/core
-      '@celestial/test':
+      '@celestial-tui/test':
         specifier: workspace:*
         version: link:../../packages/telescope
-      '@celestial/ui':
+      '@celestial-tui/ui':
         specifier: workspace:*
         version: link:../../packages/constellation
       '@types/node':

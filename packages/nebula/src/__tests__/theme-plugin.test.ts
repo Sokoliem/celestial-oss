@@ -1,4 +1,4 @@
-import { color, darkVariant, highContrastVariant, lightVariant } from '@celestial/corona';
+import { color, darkVariant, highContrastVariant, lightVariant } from '@celestial-tui/corona';
 import { describe, expect, it } from 'vitest';
 import { computed } from '../signals.js';
 import { createThemeContext, themePlugin } from '../theme-plugin.js';

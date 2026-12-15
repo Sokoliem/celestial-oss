@@ -1,4 +1,4 @@
-# @celestial/nebula
+# @celestial-tui/nebula
 
 Elm Architecture + Signals TUI framework for TypeScript. The core runtime powering the Celestial ecosystem.
 
@@ -59,7 +59,7 @@ const audit = auditInteractionTree(view, {
 ## The Elm Architecture
 
 ```typescript
-import { app, Cmd, Sub, text, column, type Msg } from '@celestial/nebula';
+import { app, Cmd, Sub, text, column, type Msg } from '@celestial-tui/nebula';
 
 interface Model {
   count: number;
@@ -153,7 +153,7 @@ handle.resume();
 Signals use getter/setter tuples (not `.value` objects). Computed signals are getter functions. Effects return a dispose function.
 
 ```typescript
-import { signal, computed, effect, batch, createSignalContext } from '@celestial/nebula';
+import { signal, computed, effect, batch, createSignalContext } from '@celestial-tui/nebula';
 
 const [getCount, setCount] = signal(0);
 
@@ -188,7 +188,7 @@ ctx.batch(() => set(99));
 import {
   text, row, column, box, scroll, focus, empty, component,
   animated, event, hover, imageEl, overlay, flex, link,
-} from '@celestial/nebula';
+} from '@celestial-tui/nebula';
 ```
 
 ### text(content, style?, opts?)
@@ -214,7 +214,7 @@ column(text('Item 1'), text('Item 2'))
 ### box(child, style?, options?)
 
 ```typescript
-import { border, style } from '@celestial/corona';
+import { border, style } from '@celestial-tui/corona';
 
 box(text('Card content'), style({ border: border.rounded }))
 box(text('Fixed'), style({ padding: 1 }), { width: 40, height: 10 })
@@ -336,7 +336,7 @@ link('https://example.com', 'Click me')
 ## Commands
 
 ```typescript
-import { Cmd, type Result } from '@celestial/nebula';
+import { Cmd, type Result } from '@celestial-tui/nebula';
 ```
 
 | Method | Description |
@@ -378,7 +378,7 @@ Cmd.fetch<User[]>('/api/users', {}, (result) => ({ type: 'users', result }))
 ## Subscriptions
 
 ```typescript
-import { Sub } from '@celestial/nebula';
+import { Sub } from '@celestial-tui/nebula';
 ```
 
 | Method | Description |
@@ -486,7 +486,7 @@ type VNode =
 ## VDOM Pipeline
 
 ```typescript
-import { measure, layout, planLayout, rasterize } from '@celestial/nebula';
+import { measure, layout, planLayout, rasterize } from '@celestial-tui/nebula';
 
 const size = measure(vnode, 80);
 const grid = layout(vnode, 80, 24);
@@ -506,7 +506,7 @@ import {
   createFocusState, focusNext, focusPrev, focusById,
   pushFocusGroup, popFocusGroup, collectFocusNodes,
   applyFocusToTree, type FocusState,
-} from '@celestial/nebula';
+} from '@celestial-tui/nebula';
 
 let state: FocusState = createFocusState();
 
@@ -526,7 +526,7 @@ const nodes = collectFocusNodes(vnode);
 ## Plugins
 
 ```typescript
-import { withPlugins, createPlugin, loggerPlugin, debugPlugin } from '@celestial/nebula';
+import { withPlugins, createPlugin, loggerPlugin, debugPlugin } from '@celestial-tui/nebula';
 
 const myPlugin = createPlugin<Model, Msg>('my-plugin', {
   onInit: (model) => { },
@@ -558,7 +558,7 @@ interface PluginHooks<Model, M> {
 ## Resources (Async Data)
 
 ```typescript
-import { idle, loading, success, error, mapResource, unwrapOr, type Resource } from '@celestial/nebula';
+import { idle, loading, success, error, mapResource, unwrapOr, type Resource } from '@celestial-tui/nebula';
 
 type Data = { name: string };
 
@@ -587,7 +587,7 @@ function viewUser(user: Resource<Data>) {
 ## Error Boundaries
 
 ```typescript
-import { errorBoundary, simpleErrorBoundary, type ErrorInfo } from '@celestial/nebula';
+import { errorBoundary, simpleErrorBoundary, type ErrorInfo } from '@celestial-tui/nebula';
 
 const guarded = errorBoundary(config, {
   fallbackView: (err, retryMsg) => column(
@@ -608,7 +608,7 @@ const simple = simpleErrorBoundary(config, { type: 'retry' });
 import {
   middlewares, createMiddlewarePipeline, undoMiddleware,
   persistMiddleware, logMiddleware, composeMiddleware, hookMiddleware,
-} from '@celestial/nebula';
+} from '@celestial-tui/nebula';
 
 const pipeline = createMiddlewarePipeline(
   middlewares.logger(console.log),
@@ -653,7 +653,7 @@ const composed = composeMiddleware(undo, log);
 import {
   createOptimisticState, applyOptimistic, confirmOptimistic,
   rejectOptimistic, clearResolved, getPendingCount, getOp,
-} from '@celestial/nebula';
+} from '@celestial-tui/nebula';
 
 let state = createOptimisticState<string>();
 state = applyOptimistic(state, 'op-1', 'New value');
@@ -669,7 +669,7 @@ getOp(state, 'op-1');
 Layout transition animations between frames:
 
 ```typescript
-import { createCompositor } from '@celestial/nebula';
+import { createCompositor } from '@celestial-tui/nebula';
 
 const compositor = createCompositor({
   defaultTransition: { duration: 300 },
@@ -695,7 +695,7 @@ Reactive responsive breakpoints via signals:
 import {
   createBreakpointContext, breakpointPlugin,
   DEFAULT_THRESHOLDS, resolveBreakpoint,
-} from '@celestial/nebula';
+} from '@celestial-tui/nebula';
 
 const ctx = createBreakpointContext({ sm: 50, md: 100, lg: 140, xl: 180 });
 ctx.current();              // Signal<BreakpointName>
@@ -714,7 +714,7 @@ resolveBreakpoint(120, DEFAULT_THRESHOLDS); // 'lg'
 import {
   createProfiler, createRenderTracer,
   measureRender, measureLayout, measureDiff, profilerPlugin,
-} from '@celestial/nebula';
+} from '@celestial-tui/nebula';
 
 const profiler = createProfiler({
   frameBudget: 16,
@@ -746,7 +746,7 @@ import {
   pushLayer, popLayer, getActiveBindings,
   getPendingMatches, findConflicts, resetChord,
   toKeyChord, parseKeyString,
-} from '@celestial/nebula';
+} from '@celestial-tui/nebula';
 
 const state = createKeybindingState([
   {
@@ -777,7 +777,7 @@ const withoutOverlay = popLayer(withOverlay, 'which-key');
 Post-processing pipeline between rasterization and diffing:
 
 ```typescript
-import { applyShaders, shaders, parseAnsiToRgb, rgbToFgAnsi, rgbToBgAnsi, cellToShaderCell, applyShaderOutput, createParseCache, glassShader } from '@celestial/nebula';
+import { applyShaders, shaders, parseAnsiToRgb, rgbToFgAnsi, rgbToBgAnsi, cellToShaderCell, applyShaderOutput, createParseCache, glassShader } from '@celestial-tui/nebula';
 
 const grid = applyShaders(rasterizedGrid, plan, [
   shaders.dim(20),
@@ -831,7 +831,7 @@ import {
   tickMomentum, snapToNearest, generateSnapPoints,
   computeScrollIndicator, renderScrollIndicator,
   computeVirtualViewport, scrollTo, scrollBy, scrollToElement,
-} from '@celestial/nebula';
+} from '@celestial-tui/nebula';
 
 const info = computeScrollInfo(offset, contentHeight, viewportHeight);
 const entries = computeIntersections(elements, scrollOffset, viewportHeight);
@@ -860,7 +860,7 @@ import {
   isLiveRegion, role, ariaLabel, ariaDescribedBy, ariaLive,
   createLiveRegion, createAccessibilityRuntime,
   announce, focusIndicator, withFocusIndicator,
-} from '@celestial/nebula';
+} from '@celestial-tui/nebula';
 
 createAria({ role: 'button', label: 'Save' });
 mergeAria(base, { label: 'Updated' });
@@ -894,7 +894,7 @@ import {
   parseBracketedPaste, parseOsc52Response, fromBase64,
   BRACKETED_PASTE_ENABLE, BRACKETED_PASTE_DISABLE,
   BRACKETED_PASTE_START, BRACKETED_PASTE_END,
-} from '@celestial/nebula';
+} from '@celestial-tui/nebula';
 
 osc52Copy('Hello, clipboard!');
 osc52PasteRequest();
@@ -927,7 +927,7 @@ Cmd.batch(
 ## Crash Recovery
 
 ```typescript
-import { installCrashRecovery } from '@celestial/nebula';
+import { installCrashRecovery } from '@celestial-tui/nebula';
 
 const guard = installCrashRecovery({
   terminal,
@@ -946,7 +946,7 @@ returns content, any read, parse, or validation failure is terminal and
 reported.
 
 ```typescript
-import { loadConfig, type ConfigValidation } from '@celestial/nebula';
+import { loadConfig, type ConfigValidation } from '@celestial-tui/nebula';
 
 interface ToolConfig {
   port: number;
@@ -998,7 +998,7 @@ as immutable diagnostic receipts.
 Generic interface for managing stateful machine services:
 
 ```typescript
-import { createMachineRegistry } from '@celestial/nebula';
+import { createMachineRegistry } from '@celestial-tui/nebula';
 
 const registry = createMachineRegistry();
 registry.register('my-machine', entry);
@@ -1012,7 +1012,7 @@ registry.unregister('my-machine');
 Plugin that masks sensitive output (API keys, tokens):
 
 ```typescript
-import { createOutputMaskPlugin, maskVNode, type OutputMaskOptions } from '@celestial/nebula';
+import { createOutputMaskPlugin, maskVNode, type OutputMaskOptions } from '@celestial-tui/nebula';
 
 const plugin = createOutputMaskPlugin({
   patterns: [/\bsecret=\S+/gi],
@@ -1025,7 +1025,7 @@ const masked = maskVNode(vnode, { patterns: [/sk-\S+/g] });
 ## Dev Tools
 
 ```typescript
-import { devPlugin, saveState, loadState, withStateRecovery } from '@celestial/nebula';
+import { devPlugin, saveState, loadState, withStateRecovery } from '@celestial-tui/nebula';
 
 saveState(model);
 const restored = loadState<Model>();
@@ -1036,7 +1036,7 @@ app(withPlugins(config, [devPlugin({ watch: ['src/'] })]));
 ## Debug Plugin
 
 ```typescript
-import { debugPlugin, type DebugOptions } from '@celestial/nebula';
+import { debugPlugin, type DebugOptions } from '@celestial-tui/nebula';
 
 debugPlugin({
   logUpdates: true,
@@ -1055,7 +1055,7 @@ messages → layout → hitboxes. The overlay is a passive layer: it never joins
 the focus order and never intercepts pointer input.
 
 ```typescript
-import { app, createDevTools, withPlugins } from '@celestial/nebula';
+import { app, createDevTools, withPlugins } from '@celestial-tui/nebula';
 
 const devtools = createDevTools<Model, Msg>({ maxMessages: 50 });
 const handle = app(withPlugins(config, [devtools.plugin]));
@@ -1069,8 +1069,8 @@ Write views as TSX with the automatic transform; components compile to the
 same VNode tree as the element builders above.
 
 ```tsx
-// tsconfig.json: "jsx": "react-jsx", "jsxImportSource": "@celestial/nebula"
-import { Box, Button, Row, Text } from '@celestial/nebula/jsx';
+// tsconfig.json: "jsx": "react-jsx", "jsxImportSource": "@celestial-tui/nebula"
+import { Box, Button, Row, Text } from '@celestial-tui/nebula/jsx';
 
 const view = (model: Model) => (
   <Box border="rounded" padding={1}>
@@ -1087,7 +1087,7 @@ const view = (model: Model) => (
   interaction.
 - Event region ids are derived deterministically from handler tags
   (`btn:increment`); no render-time counters.
-- `TextInput` is presentational; interactive input is `@celestial/ui`'s
+- `TextInput` is presentational; interactive input is `@celestial-tui/ui`'s
   `textInput`.
 - Unknown intrinsics throw, and the `JSX.IntrinsicElements` map has no
   catch-all, so typos fail typecheck.
@@ -1102,7 +1102,7 @@ See `docs/decisions/0005-jsx-layer.md` for the full contract.
 lives outside a single app's model:
 
 ```typescript
-import { createStore } from '@celestial/nebula';
+import { createStore } from '@celestial-tui/nebula';
 
 const store = createStore({ count: 0 }, (state, msg: { type: 'inc' }) =>
   msg.type === 'inc' ? { count: state.count + 1 } : state,
@@ -1121,7 +1121,7 @@ cross-cutting or cross-process state.
 ## Hit Regions
 
 ```typescript
-import { collectHitRegions, type HitRegionInfo } from '@celestial/nebula';
+import { collectHitRegions, type HitRegionInfo } from '@celestial-tui/nebula';
 
 const regions: HitRegionInfo[] = collectHitRegions(layoutPlan);
 ```
@@ -1129,7 +1129,7 @@ const regions: HitRegionInfo[] = collectHitRegions(layoutPlan);
 ## Kitty Keyboard Protocol
 
 ```typescript
-import { parseKittyKeyInput, isKittySequence, kittyKeyboard, KittyFlags } from '@celestial/nebula';
+import { parseKittyKeyInput, isKittySequence, kittyKeyboard, KittyFlags } from '@celestial-tui/nebula';
 
 kittyKeyboard.enable(KittyFlags.DisambiguateEscape | KittyFlags.ReportEventTypes);
 kittyKeyboard.disable();
@@ -1142,7 +1142,7 @@ if (isKittySequence(inputData)) {
 ## Win32 Input Bridge
 
 ```typescript
-import { needsWin32InputBridge, createWin32InputBridge } from '@celestial/nebula';
+import { needsWin32InputBridge, createWin32InputBridge } from '@celestial-tui/nebula';
 
 if (needsWin32InputBridge()) {
   const bridge = createWin32InputBridge();
@@ -1153,7 +1153,7 @@ if (needsWin32InputBridge()) {
 ## Terminal Backend
 
 ```typescript
-import { createTerminal, type TerminalBackend, type KeyEvent } from '@celestial/nebula';
+import { createTerminal, type TerminalBackend, type KeyEvent } from '@celestial-tui/nebula';
 
 const term = createTerminal();
 term.onInput((data: Buffer) => {});
@@ -1173,7 +1173,7 @@ import {
   getVNodeMeta, setVNodeMeta, extractAutomationTextRuns,
   buildAutomationSnapshot, auditA11yTree,
   createLensBridgeClientFromEnv, fingerprintAutomationSnapshot,
-} from '@celestial/nebula';
+} from '@celestial-tui/nebula';
 
 setVNodeMeta(node, { testId: 'my-button', a11y: { role: 'button', label: 'Save' } });
 getVNodeMeta(node);
@@ -1946,13 +1946,13 @@ interface FocusIndicatorStyle {
 
 ## Related Packages
 
-- **@celestial/corona** - Styling and colors
-- **@celestial/aurora** - Animation (tweens, springs, easing)
-- **@celestial/core** - Recommended facade for Nebula and the preview foundations
-- **@celestial/gravity** - Flexbox, grid, responsive layout
-- **@celestial/nexus** - Mouse tracking, hit regions, clipboard
+- **@celestial-tui/corona** - Styling and colors
+- **@celestial-tui/aurora** - Animation (tweens, springs, easing)
+- **@celestial-tui/core** - Recommended facade for Nebula and the preview foundations
+- **@celestial-tui/gravity** - Flexbox, grid, responsive layout
+- **@celestial-tui/nexus** - Mouse tracking, hit regions, clipboard
 - **@celestial/constellation** - UI components
-- **@celestial/horizon** - Splits, tabs, floating windows
+- **@celestial-tui/horizon** - Splits, tabs, floating windows
 - **@celestial/telescope** - Testing utilities
 
 ## License

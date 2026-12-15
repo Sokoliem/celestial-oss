@@ -1,4 +1,4 @@
-import type { ColumnNode, RowNode, VNode } from '@celestial/core/nebula';
+import type { ColumnNode, RowNode, VNode } from '@celestial-tui/core/nebula';
 import { describe, expect, it } from 'vitest';
 import { getWeightedPaneStackLayout, weightedPaneStack } from '../weighted-pane-stack.js';
 

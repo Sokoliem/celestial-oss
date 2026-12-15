@@ -1,4 +1,4 @@
-import type { Keybinding, KeybindingLayer, KeybindingState, KeyChord } from '@celestial/nebula';
+import type { Keybinding, KeybindingLayer, KeybindingState, KeyChord } from '@celestial-tui/nebula';
 
 export interface BindingGroup<M = unknown> {
   module: string;

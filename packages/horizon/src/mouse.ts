@@ -8,8 +8,8 @@
  * The HitMap is rebuilt transiently on each mouse event from the geometry cache.
  */
 
-import type { MouseEventData, PointerCursor } from '@celestial/core/nebula';
-import type { DragState, GestureEvent, GestureState, SortableState } from '@celestial/core/nexus';
+import type { MouseEventData, PointerCursor } from '@celestial-tui/core/nebula';
+import type { DragState, GestureEvent, GestureState, SortableState } from '@celestial-tui/core/nexus';
 import {
   createDragState,
   createGestureState,
@@ -19,7 +19,7 @@ import {
   getPreviewOrder,
   HitMap,
   sortableUpdate,
-} from '@celestial/core/nexus';
+} from '@celestial-tui/core/nexus';
 import {
   floatingWindowResizeCursor,
   type FloatingWindowFrame,

@@ -5,8 +5,8 @@
  * that state onto canonical UI surfaces and routes pointer input back into the
  * shell message vocabulary.
  */
-import { style, surfaceZTokens, type ThemeInput } from '@celestial/core/corona';
-import type { Sub as Subscription, ThemeContext, VNode } from '@celestial/core/nebula';
+import { style, surfaceZTokens, type ThemeInput } from '@celestial-tui/core/corona';
+import type { Sub as Subscription, ThemeContext, VNode } from '@celestial-tui/core/nebula';
 import {
   box,
   column,
@@ -19,7 +19,7 @@ import {
   setVNodeMeta,
   Sub,
   text,
-} from '@celestial/core/nebula';
+} from '@celestial-tui/core/nebula';
 import type {
   AppShell,
   AppShellContext,

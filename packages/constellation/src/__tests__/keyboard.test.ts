@@ -1,6 +1,6 @@
-import { Cmd, getVNodeMeta, Sub, text } from '@celestial/core/nebula';
-import { measureTextWidth } from '@celestial/rosetta';
-import { auditA11y, createTestApp } from '@celestial/test';
+import { Cmd, getVNodeMeta, Sub, text } from '@celestial-tui/core/nebula';
+import { measureTextWidth } from '@celestial-tui/rosetta';
+import { auditA11y, createTestApp } from '@celestial-tui/test';
 import { describe, expect, it } from 'vitest';
 import { formatDisplayKey, formatKeyBinding, getMatchingKeyBinding, helpView, type KeyBinding, keyMap, matchesKeyBinding } from '../keyboard.js';
 

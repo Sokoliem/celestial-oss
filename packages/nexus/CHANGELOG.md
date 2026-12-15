@@ -37,12 +37,12 @@
 - Updated dependencies [aea524d]
 - Updated dependencies [9407abc]
 - Updated dependencies [062aeae]
-  - @celestial/corona@0.1.0-preview.2
-  - @celestial/nebula@0.1.0-preview.2
-  - @celestial/atlas@0.1.0-preview.2
-  - @celestial/aurora@0.1.0-preview.2
+  - @celestial-tui/corona@0.1.0-preview.2
+  - @celestial-tui/nebula@0.1.0-preview.2
+  - @celestial-tui/atlas@0.1.0-preview.2
+  - @celestial-tui/aurora@0.1.0-preview.2
 
-All notable changes to `@celestial/nexus` are documented here.
+All notable changes to `@celestial-tui/nexus` are documented here.
 
 ## Unreleased — cross-platform parity release
 
@@ -53,7 +53,7 @@ package's public API documentation below.
 ### Added
 
 - **`writeClipboard(text, opts?)` / `readClipboard(opts?)`** — parallel OSC 52 + native shell-out (PRD G1). SSH-aware: skips native on remote sessions. Structured `ClipboardResult` with `source` and `nativeTool` fields. DI seam via `SpawnFn` + `ProcessEnvProbe` so tests can stub the shell-out without mocking `node:child_process`.
-- **`@celestial/nexus/native` subpath** — Node-only IO. Contains `writeClipboard` / `readClipboard` shell-out helpers, `openUrl`, `isSshSession`, `detectClipboardTools`. Browser / rift consumers should not import this subpath.
+- **`@celestial-tui/nexus/native` subpath** — Node-only IO. Contains `writeClipboard` / `readClipboard` shell-out helpers, `openUrl`, `isSshSession`, `detectClipboardTools`. Browser / rift consumers should not import this subpath.
 - **`openUrl(url, opts?)`** under `./native` — `open` (darwin) / `cmd /c start ""` (win32) / `xdg-open` (linux) / `wslview` (WSL). URL is `new URL(url)`-validated before spawn and passed as an argv element, never via shell (PRD G11, §13).
 - **`terminalFocusEnable` / `terminalFocusDisable` / `parseTerminalFocusEvent`** — DEC 1004 terminal-focus reporting (PRD G2). Distinct from `deriveFocusEvents` (which models UI focus-stack lifecycle).
 - **Kitty keyboard protocol** (PRD G3): `kittyKeyboardEnable(flags?)`, `kittyKeyboardDisable`, `kittyKeyboardReset`, `parseKittyKeyboardEvent`, `withKittyKeyboard(caps, flags?)`.

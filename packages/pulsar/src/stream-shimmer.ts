@@ -14,8 +14,8 @@
  *   // shimmer is a VNode column with committed lines + pending placeholders
  */
 
-import { defaultProgressBarTokens, resolveGlyph } from '@celestial/corona';
-import { measureTextWidth, sliceTextByWidth } from '@celestial/rosetta';
+import { defaultProgressBarTokens, resolveGlyph } from '@celestial-tui/corona';
+import { measureTextWidth, sliceTextByWidth } from '@celestial-tui/rosetta';
 import { renderMarkdown } from './renderer.js';
 import type { MarkdownStreamSnapshot, MarkdownTheme } from './types.js';
 import type { VNode } from './vnode.js';

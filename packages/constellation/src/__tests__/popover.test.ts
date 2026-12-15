@@ -1,4 +1,4 @@
-import { app, Cmd, cmdKind, collectFocusNodes, column, extractNodeText, focus, Sub, text } from '@celestial/nebula';
+import { app, Cmd, cmdKind, collectFocusNodes, column, extractNodeText, focus, Sub, text } from '@celestial-tui/nebula';
 import { describe, expect, it, vi } from 'vitest';
 import { popover, popoverGroup } from '../popover.js';
 import * as SurfaceContainer from '../surface-container.js';

@@ -7,10 +7,10 @@
  * — a help screen cannot drift from the bindings it documents.
  */
 
-import { style, type ThemeInput } from '@celestial/core/corona';
-import type { KeyEvent, KeyModifiers, ThemeContext, VNode } from '@celestial/core/nebula';
-import { column, Sub, setVNodeMeta, text } from '@celestial/core/nebula';
-import { measureTextWidth, segmentGraphemes, truncateText, wrapCellText } from '@celestial/rosetta';
+import { style, type ThemeInput } from '@celestial-tui/core/corona';
+import type { KeyEvent, KeyModifiers, ThemeContext, VNode } from '@celestial-tui/core/nebula';
+import { column, Sub, setVNodeMeta, text } from '@celestial-tui/core/nebula';
+import { measureTextWidth, segmentGraphemes, truncateText, wrapCellText } from '@celestial-tui/rosetta';
 import { positiveInteger } from './internal.js';
 import { resolveTheme } from './theme.js';
 

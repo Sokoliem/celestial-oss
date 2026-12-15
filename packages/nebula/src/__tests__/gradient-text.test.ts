@@ -1,4 +1,4 @@
-import { color, style as coronaStyle, gradient } from '@celestial/corona';
+import { color, style as coronaStyle, gradient } from '@celestial-tui/corona';
 import { describe, expect, it } from 'vitest';
 import { gradientText } from '../elements.js';
 import { measure, planLayout, rasterize } from '../vdom.js';

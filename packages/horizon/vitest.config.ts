@@ -9,8 +9,8 @@ export default defineConfig({
   },
   resolve: {
     alias: {
-      '@celestial/nebula': path.join(repoPackagesRoot, 'nebula/src/index.ts'),
-      '@celestial/corona': path.join(repoPackagesRoot, 'corona/src/index.ts'),
+      '@celestial-tui/nebula': path.join(repoPackagesRoot, 'nebula/src/index.ts'),
+      '@celestial-tui/corona': path.join(repoPackagesRoot, 'corona/src/index.ts'),
     },
   },
 });

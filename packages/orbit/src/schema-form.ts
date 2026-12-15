@@ -1,9 +1,9 @@
-import type { ThemeInput } from '@celestial/corona';
-import { style } from '@celestial/corona';
-import type { Cmd, Msg, Sub, ThemeContext, VNode } from '@celestial/nebula';
-import { column, Cmd as NebulaCmd, Sub as NebulaSub, row, text } from '@celestial/nebula';
-import { createFocusStackState, type FocusStackState, focusStackUpdate, getActiveFocusId, routeKeyboard } from '@celestial/nexus';
-import { type LocaleLike, segmentGraphemes } from '@celestial/rosetta';
+import type { ThemeInput } from '@celestial-tui/corona';
+import { style } from '@celestial-tui/corona';
+import type { Cmd, Msg, Sub, ThemeContext, VNode } from '@celestial-tui/nebula';
+import { column, Cmd as NebulaCmd, Sub as NebulaSub, row, text } from '@celestial-tui/nebula';
+import { createFocusStackState, type FocusStackState, focusStackUpdate, getActiveFocusId, routeKeyboard } from '@celestial-tui/nexus';
+import { type LocaleLike, segmentGraphemes } from '@celestial-tui/rosetta';
 import {
   type ComponentDescriptor,
   checkbox,
@@ -21,7 +21,7 @@ import {
   textarea,
   textInput,
   toggle,
-} from '@celestial/ui';
+} from '@celestial-tui/ui';
 import { type OrbitMessages, tr } from './i18n.js';
 import { emitLedgerEvent, type OrbitLedger } from './ledger.js';
 import { parseArgSchema } from './schema.js';

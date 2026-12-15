@@ -8,11 +8,11 @@
     "generate": "node generate.mjs"
   },
   "devDependencies": {
-    "@celestial/core": "workspace:*",
-    "@celestial/horizon": "workspace:*",
-    "@celestial/pulsar": "workspace:*",
-    "@celestial/test": "workspace:*",
-    "@celestial/ui": "workspace:*",
+    "@celestial-tui/core": "workspace:*",
+    "@celestial-tui/horizon": "workspace:*",
+    "@celestial-tui/pulsar": "workspace:*",
+    "@celestial-tui/test": "workspace:*",
+    "@celestial-tui/ui": "workspace:*",
     "@types/node": "^25.5.0",
     "typescript": "^5.9.3"
   },

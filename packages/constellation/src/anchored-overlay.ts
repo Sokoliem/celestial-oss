@@ -12,10 +12,10 @@
  * (rect-by-region-id), consumers compose with `gravity.anchor()` themselves.
  */
 
-import { type GlyphLevel, type GlyphToken, resolveGlyph, style, type ThemeInput } from '@celestial/core/corona';
-import type { AnchorAlign, AnchorRect, AnchorSide } from '@celestial/core/gravity';
-import { anchor as gravityAnchor } from '@celestial/core/gravity';
-import { column, row, type ThemeContext, text, type VNode } from '@celestial/core/nebula';
+import { type GlyphLevel, type GlyphToken, resolveGlyph, style, type ThemeInput } from '@celestial-tui/core/corona';
+import type { AnchorAlign, AnchorRect, AnchorSide } from '@celestial-tui/core/gravity';
+import { anchor as gravityAnchor } from '@celestial-tui/core/gravity';
+import { column, row, type ThemeContext, text, type VNode } from '@celestial-tui/core/nebula';
 
 /**
  * Caret glyph tokens, one per side. The caret POINTS AT the anchor — so a

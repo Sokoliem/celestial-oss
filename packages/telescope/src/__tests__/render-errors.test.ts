@@ -1,4 +1,4 @@
-import { Cmd, Sub, text, type VNode } from '@celestial/core';
+import { Cmd, Sub, text, type VNode } from '@celestial-tui/core';
 import { describe, expect, it } from 'vitest';
 import { createTestApp } from '../test-app.js';
 

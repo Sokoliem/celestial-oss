@@ -1,6 +1,6 @@
-import type { Color, SemanticTheme, ThemeInput, TokenContract, TypographyToken } from '@celestial/core/corona';
-import type { ThemeContext, VNode } from '@celestial/core/nebula';
-import { Cmd, event, row, Sub, text } from '@celestial/core/nebula';
+import type { Color, SemanticTheme, ThemeInput, TokenContract, TypographyToken } from '@celestial-tui/core/corona';
+import type { ThemeContext, VNode } from '@celestial-tui/core/nebula';
+import { Cmd, event, row, Sub, text } from '@celestial-tui/core/nebula';
 import { generateFocusGroupId } from './focus-group.js';
 import type { ConstellationTone } from './theme.js';
 import { applyTypography, resolveTheme, useTokens } from './theme.js';

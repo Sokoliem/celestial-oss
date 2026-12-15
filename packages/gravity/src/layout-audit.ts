@@ -1,5 +1,5 @@
-import type { HitRegionInfo, LayoutEntry, LayoutPlan, LayoutRect, VNode } from '@celestial/nebula';
-import { collectHitRegions, planLayout } from '@celestial/nebula';
+import type { HitRegionInfo, LayoutEntry, LayoutPlan, LayoutRect, VNode } from '@celestial-tui/nebula';
+import { collectHitRegions, planLayout } from '@celestial-tui/nebula';
 
 export type LayoutAuditIssueCode = 'entry-out-of-bounds' | 'region-out-of-bounds' | 'interactive-zero-size' | 'interactive-missing-label';
 

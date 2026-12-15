@@ -1,4 +1,4 @@
-import { Cmd } from '@celestial/core/nebula';
+import { Cmd } from '@celestial-tui/core/nebula';
 
 // --- Types ---
 

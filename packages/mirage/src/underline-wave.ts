@@ -1,4 +1,4 @@
-import { type Color, highlightColor as defaultHighlightColor } from '@celestial/corona';
+import { type Color, highlightColor as defaultHighlightColor } from '@celestial-tui/corona';
 import { type MotionEffectOpts, motionTick } from './motion.js';
 import { RESET, safeText, stripAnsi, visualWidth } from './utils.js';
 import { clamp, finiteNumber, positiveNumber } from './validation.js';

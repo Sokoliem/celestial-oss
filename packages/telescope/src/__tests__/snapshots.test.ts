@@ -1,4 +1,4 @@
-import { column, row, text, type VNode } from '@celestial/core/nebula';
+import { column, row, text, type VNode } from '@celestial-tui/core/nebula';
 import { describe, expect, it } from 'vitest';
 import { normalizeSnapshot, renderToSnapshot } from '../snapshots.js';
 

@@ -1,4 +1,4 @@
-import { cmdKind } from '@celestial/core/nebula';
+import { cmdKind } from '@celestial-tui/core/nebula';
 import { describe, expect, it } from 'vitest';
 import { diffViewer, parseUnifiedDiff } from '../diff-viewer.js';
 import { toolCall } from '../tool-call.js';

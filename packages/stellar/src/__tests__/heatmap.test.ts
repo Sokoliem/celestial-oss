@@ -1,4 +1,4 @@
-import { color, gradient } from '@celestial/corona';
+import { color, gradient } from '@celestial-tui/corona';
 import { describe, expect, it } from 'vitest';
 import { heatmap } from '../heatmap.js';
 

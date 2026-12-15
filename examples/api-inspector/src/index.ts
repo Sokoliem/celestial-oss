@@ -1,4 +1,4 @@
-import { app } from '@celestial/core';
+import { app } from '@celestial-tui/core';
 import { createApiInspectorApp } from './app.js';
 
 app(createApiInspectorApp(), {

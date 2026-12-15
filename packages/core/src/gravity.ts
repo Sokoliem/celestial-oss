@@ -1,1 +1,1 @@
-export * from '@celestial/gravity';
+export * from '@celestial-tui/gravity';

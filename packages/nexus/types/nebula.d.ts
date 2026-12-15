@@ -1,4 +1,4 @@
-declare module '@celestial/nebula' {
+declare module '@celestial-tui/nebula' {
   export type Signal<T> = () => T;
 
   export interface KeyEvent {

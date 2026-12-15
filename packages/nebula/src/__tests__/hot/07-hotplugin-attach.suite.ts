@@ -416,7 +416,7 @@ describe('hotPlugin attach', () => {
       entry: '/fake/app.ts',
       loader,
       resolveExport: makeMockResolveExport(),
-      bustRequireCache: ['@celestial/nebula', '@celestial/corona'],
+      bustRequireCache: ['@celestial-tui/nebula', '@celestial-tui/corona'],
       _watchFn,
       debounceMs: 0,
     });
@@ -428,7 +428,7 @@ describe('hotPlugin attach', () => {
     expect(loader).toHaveBeenCalledTimes(1);
     expect(loader).toHaveBeenCalledWith({
       entryPoint: path.resolve('/fake/app.ts'),
-      bustRequireCache: ['@celestial/nebula', '@celestial/corona'],
+      bustRequireCache: ['@celestial-tui/nebula', '@celestial-tui/corona'],
     });
   });
 

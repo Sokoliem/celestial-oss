@@ -1,4 +1,4 @@
-import { type Color, color as coronaColor, highlightColor as defaultHighlightColor } from '@celestial/corona';
+import { type Color, color as coronaColor, highlightColor as defaultHighlightColor } from '@celestial-tui/corona';
 import { colorToHSL, interpolateColor } from './interpolate.js';
 import { type MotionEffectOpts, motionTick } from './motion.js';
 import { positionedGraphemes, RESET, stripAnsi, visualWidth } from './utils.js';

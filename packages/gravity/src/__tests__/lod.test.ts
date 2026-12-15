@@ -1,4 +1,4 @@
-import type { ColumnNode, RowNode, VNode } from '@celestial/nebula';
+import type { ColumnNode, RowNode, VNode } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import type { LodLevels } from '../lod.js';
 import { autoZoom, lod, zoom, zoomGrid } from '../lod.js';

@@ -1,6 +1,6 @@
-import type { AppConfig, Cmd, Sub, VNode } from '@celestial/core/nebula';
-import { Sub as SubBuilder, text } from '@celestial/core/nebula';
-import { assertMouseKeyboardParity, createTestApp, type KeyModifiers, type TestAppHandle } from '@celestial/test';
+import type { AppConfig, Cmd, Sub, VNode } from '@celestial-tui/core/nebula';
+import { Sub as SubBuilder, text } from '@celestial-tui/core/nebula';
+import { assertMouseKeyboardParity, createTestApp, type KeyModifiers, type TestAppHandle } from '@celestial-tui/test';
 import { describe, expect, it } from 'vitest';
 import { type BreadcrumbModel, type BreadcrumbMsg, breadcrumb } from '../breadcrumb.js';
 import { type CommandPaletteModel, type CommandPaletteMsg, commandPalette } from '../command-palette.js';

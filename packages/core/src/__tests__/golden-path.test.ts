@@ -57,7 +57,7 @@ function goldenApp(): AppConfig<Model, GoldenMsg> {
   };
 }
 
-describe('@celestial/core golden path', () => {
+describe('@celestial-tui/core golden path', () => {
   it('runs a complete app through the facade barrel: init, key, dispatch, painted view', async () => {
     const terminal = createMockTerminal();
     const handle = app(goldenApp(), { terminal });
@@ -125,7 +125,7 @@ describe('@celestial/core golden path', () => {
   });
 });
 
-describe('@celestial/core subpath barrels', () => {
+describe('@celestial-tui/core subpath barrels', () => {
   it('jsx barrel exposes the TSX components and pragma', async () => {
     const jsxModule = await import('../jsx.js');
     for (const name of ['Box', 'Text', 'Row', 'Column', 'Button', 'TextInput', 'Divider', 'Badge', 'Card', 'Scroll', 'Focus', 'ProgressBar', 'Spinner', 'Fragment', 'h', 'jsx', 'jsxs']) {

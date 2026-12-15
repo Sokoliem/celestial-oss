@@ -1,8 +1,8 @@
-import type { Color, SemanticTheme, Style, ThemeInput, TokenContract, TypographyToken } from '@celestial/core/corona';
-import { style } from '@celestial/core/corona';
-import type { Msg, ThemeContext, VNode } from '@celestial/core/nebula';
-import { Cmd, Sub, text } from '@celestial/core/nebula';
-import { measureTextWidth, segmentGraphemes } from '@celestial/rosetta';
+import type { Color, SemanticTheme, Style, ThemeInput, TokenContract, TypographyToken } from '@celestial-tui/core/corona';
+import { style } from '@celestial-tui/core/corona';
+import type { Msg, ThemeContext, VNode } from '@celestial-tui/core/nebula';
+import { Cmd, Sub, text } from '@celestial-tui/core/nebula';
+import { measureTextWidth, segmentGraphemes } from '@celestial-tui/rosetta';
 import { boundedInteger, clampRange, nonNegativeInteger, timerInterval } from './internal.js';
 import { resolveTheme, useTokens } from './theme.js';
 import type { ComponentDescriptor } from './types.js';

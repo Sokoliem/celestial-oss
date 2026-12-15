@@ -1,4 +1,4 @@
-import { empty, overlay, row, type LayoutRect, type VNode } from '@celestial/nebula';
+import { empty, overlay, row, type LayoutRect, type VNode } from '@celestial-tui/nebula';
 
 export type DragPhase = 'idle' | 'dragging' | 'dropped';
 

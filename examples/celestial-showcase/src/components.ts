@@ -1,6 +1,6 @@
-import { Cmd, type Cmd as Command, column, event, row, text, type VNode } from '@celestial/core';
-import type { ThemeContext } from '@celestial/core/nebula';
-import { schemaForm, wizard } from '@celestial/orbit';
+import { Cmd, type Cmd as Command, column, event, row, text, type VNode } from '@celestial-tui/core';
+import type { ThemeContext } from '@celestial-tui/core/nebula';
+import { schemaForm, wizard } from '@celestial-tui/orbit';
 import {
   alert,
   autocomplete,
@@ -58,7 +58,7 @@ import {
   tooltip,
   tree,
   virtualList,
-} from '@celestial/ui';
+} from '@celestial-tui/ui';
 import { UI_BUILDER_COUNT } from './coverage.js';
 import { headingStyle, labelStyle, mutedStyle } from './presentation.js';
 import type { CelestialShowcaseModel, CelestialShowcaseMsg, LabId, ShowcaseGalleryModels, ShowcaseVirtualReceipt } from './types.js';
@@ -75,10 +75,10 @@ interface CapabilityRow {
 export const GALLERY_PAGE_COUNT = 9;
 
 const capabilityRows: CapabilityRow[] = [
-  { id: 'runtime', capability: 'Elm runtime', package: '@celestial/core', state: 'ready' },
-  { id: 'components', capability: 'Curated UI', package: '@celestial/ui', state: `${UI_BUILDER_COUNT} builders` },
-  { id: 'windows', capability: 'Window manager', package: '@celestial/horizon', state: 'beta' },
-  { id: 'testing', capability: 'Headless + PTY', package: '@celestial/test', state: 'ready' },
+  { id: 'runtime', capability: 'Elm runtime', package: '@celestial-tui/core', state: 'ready' },
+  { id: 'components', capability: 'Curated UI', package: '@celestial-tui/ui', state: `${UI_BUILDER_COUNT} builders` },
+  { id: 'windows', capability: 'Window manager', package: '@celestial-tui/horizon', state: 'beta' },
+  { id: 'testing', capability: 'Headless + PTY', package: '@celestial-tui/test', state: 'ready' },
 ];
 
 const helpCopy: Record<LabId, { purpose: string; mouse: string; verify: string }> = {
@@ -88,7 +88,7 @@ const helpCopy: Record<LabId, { purpose: string; mouse: string; verify: string }
     verify: 'Confirm capability detection, theme contrast, motion, bidi formatting, and all public package receipts are visible.',
   },
   components: {
-    purpose: 'Tour every curated @celestial/ui builder across nine compact pages.',
+    purpose: 'Tour every curated @celestial-tui/ui builder across nine compact pages.',
     mouse: 'Click controls to focus, toggle, advance, or open their real layered surface.',
     verify: `Advance through pages 1-9; each page names its builders, and page 7 carries the ${UI_BUILDER_COUNT}/${UI_BUILDER_COUNT} curated badge.`,
   },
@@ -329,15 +329,15 @@ export function createShowcaseComponents(themeCtx: ThemeContext) {
     nodes: [
       {
         key: 'core',
-        label: '@celestial/core',
+        label: '@celestial-tui/core',
         children: [
           { key: 'runtime', label: 'runtime' },
           { key: 'layout', label: 'layout' },
           { key: 'interaction', label: 'interaction' },
         ],
       },
-      { key: 'ui', label: '@celestial/ui' },
-      { key: 'horizon', label: '@celestial/horizon (beta)' },
+      { key: 'ui', label: '@celestial-tui/ui' },
+      { key: 'horizon', label: '@celestial-tui/horizon (beta)' },
     ],
     themeCtx,
   });
@@ -449,7 +449,7 @@ export function createShowcaseComponents(themeCtx: ThemeContext) {
   const hovercardComponent = hovercard({
     id: 'showcase-package-card',
     trigger: text('[ Hover package ]', labelStyle),
-    content: column(text('@celestial/pulsar', labelStyle), text('Markdown + Spectrum + Stellar', mutedStyle)),
+    content: column(text('@celestial-tui/pulsar', labelStyle), text('Markdown + Spectrum + Stellar', mutedStyle)),
     width: 36,
     themeCtx,
   });

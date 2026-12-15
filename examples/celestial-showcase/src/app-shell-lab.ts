@@ -6,7 +6,7 @@ import {
   type RouterModel,
   type ScreenStackModel,
   screenStackUpdate,
-} from '@celestial/compass';
+} from '@celestial-tui/compass';
 import {
   Cmd,
   type Cmd as Command,
@@ -16,15 +16,15 @@ import {
   type Sub as Subscription,
   text,
   type VNode,
-} from '@celestial/core';
+} from '@celestial-tui/core';
 import {
   type ConfigLoadResult,
   type ConfigSource,
   createActionRegistry,
   invokeAction,
   loadConfig,
-} from '@celestial/core/nebula';
-import type { ThemeInput } from '@celestial/core/corona';
+} from '@celestial-tui/core/nebula';
+import type { ThemeInput } from '@celestial-tui/core/corona';
 import {
   type AppShellModel,
   type AppShellMsg,
@@ -37,7 +37,7 @@ import {
   semanticStyles,
   statusBar,
   type ToastModel,
-} from '@celestial/ui';
+} from '@celestial-tui/ui';
 
 type AppShellRouteId = 'overview' | 'jobs' | 'settings';
 type AppShellScreenId = AppShellRouteId | 'release-confirm';

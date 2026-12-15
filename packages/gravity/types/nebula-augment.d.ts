@@ -1,6 +1,6 @@
-import '@celestial/nebula';
+import '@celestial-tui/nebula';
 
-declare module '@celestial/nebula' {
+declare module '@celestial-tui/nebula' {
   export interface LayoutSpace {
     readonly cols: number;
     readonly rows: number;

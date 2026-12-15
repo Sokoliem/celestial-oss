@@ -1,4 +1,4 @@
-import { planLayout } from '@celestial/nebula';
+import { planLayout } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import { analyzeGrid } from '../grid.js';
 import { absolute, aspectRatio, breakpoint, containerQuery, traceResponsive, when } from '../index.js';

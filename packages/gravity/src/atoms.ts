@@ -1,4 +1,4 @@
-import type { SpringConfig } from '@celestial/aurora';
+import type { SpringConfig } from '@celestial-tui/aurora';
 import { flex, flexItem } from './flex.js';
 import type { ComponentNode, MeasurementSpace, VNode } from './types.js';
 

@@ -1,4 +1,4 @@
-import { color } from '@celestial/corona';
+import { color } from '@celestial-tui/corona';
 import { describe, expect, it } from 'vitest';
 import { sparkline } from '../sparkline.js';
 

@@ -1,4 +1,4 @@
-# @celestial/aurora
+# @celestial-tui/aurora
 
 Animation primitives for the Celestial TUI ecosystem. Aurora provides easing curves, tweens, springs, keyframes, path motion, timelines, sequencing helpers, and interpolation utilities for numbers, arrays, nested objects, and hex colors.
 
@@ -38,7 +38,7 @@ import {
   createUiTransitionState,
   setUiTransitionTarget,
   tickUiTransitionState,
-} from '@celestial/aurora';
+} from '@celestial-tui/aurora';
 
 const fadeIn = tween({
   from: 0,
@@ -73,7 +73,7 @@ overlay = tickUiTransitionState(overlay, 16);
 ### Tween
 
 ```typescript
-import { tween, easing } from '@celestial/aurora';
+import { tween, easing } from '@celestial-tui/aurora';
 
 const anim = tween({
   from: { x: 0, y: 0 },
@@ -91,7 +91,7 @@ const anim = tween({
 ### Spring
 
 ```typescript
-import { spring, springPresets, springWith } from '@celestial/aurora';
+import { spring, springPresets, springWith } from '@celestial-tui/aurora';
 
 const snap = spring(100, springPresets.snappy);
 
@@ -116,7 +116,7 @@ const thrown = spring({ x: 100, y: 40 }, {
 ### Keyframes
 
 ```typescript
-import { keyframes, easing } from '@celestial/aurora';
+import { keyframes, easing } from '@celestial-tui/aurora';
 
 const bounce = keyframes({
   keyframes: [
@@ -144,7 +144,7 @@ import {
   setUiTransitionTarget,
   tickUiTransitionState,
   getUiTransitionOpacity,
-} from '@celestial/aurora';
+} from '@celestial-tui/aurora';
 
 let target = 0;
 
@@ -164,7 +164,7 @@ smooth.tick();       // smoothly transitions from 0 to 100
 ### Decay
 
 ```typescript
-import { decay } from '@celestial/aurora';
+import { decay } from '@celestial-tui/aurora';
 
 const fling = decay(0, {
   velocity: 120,
@@ -180,7 +180,7 @@ const fling = decay(0, {
 ### Timeline
 
 ```typescript
-import { createTimeline, fadeIn, slideUp } from '@celestial/aurora';
+import { createTimeline, fadeIn, slideUp } from '@celestial-tui/aurora';
 
 const timeline = createTimeline();
 timeline.add('opacity', fadeIn(), { at: 0, duration: 200 });
@@ -250,7 +250,7 @@ import {
   shake,
   wobble,
   breatheAnimation,
-} from '@celestial/aurora';
+} from '@celestial-tui/aurora';
 ```
 
 `wobble(angle?, options?)` is a damped keyframe preset for attention and error states. `breatheAnimation(options?)` is a smooth 0→1 tween intended for looping pulse indicators and ambient motion.
@@ -274,7 +274,7 @@ All four callbacks receive the `Animation<T>` instance as their last argument. `
 ## Sequencing Helpers
 
 ```typescript
-import { sequence, parallel, stagger, staggerGrid, loop, repeat, yoyo, delay, tween } from '@celestial/aurora';
+import { sequence, parallel, stagger, staggerGrid, loop, repeat, yoyo, delay, tween } from '@celestial-tui/aurora';
 
 const seq = sequence(
   tween({ from: 0, to: 50, duration: 200 }),
@@ -323,7 +323,7 @@ import {
   path,
   spiral,
   sineWave,
-} from '@celestial/aurora';
+} from '@celestial-tui/aurora';
 ```
 
 ### Basic Paths
@@ -389,7 +389,7 @@ interface PathConfig extends AnimationCallbacks<{ x: number; y: number }> {
 ## Easing
 
 ```typescript
-import { easing } from '@celestial/aurora';
+import { easing } from '@celestial-tui/aurora';
 
 easing.linear(t)
 easing.easeInQuad(t)
@@ -426,7 +426,7 @@ import {
   getInterpolator,
   clone,
   type ParticleValue,
-} from '@celestial/aurora';
+} from '@celestial-tui/aurora';
 
 const point = interpolateValue({ x: 0, y: 0 }, { x: 100, y: 50 }, 0.5);
 const scalar = interpolateNumber(0, 100, 0.25);
@@ -462,7 +462,7 @@ import {
   interruptible,
   recommendFrameFidelity,
   tween,
-} from '@celestial/aurora';
+} from '@celestial-tui/aurora';
 
 const budget = createFrameBudget(60);
 const move = interruptible(tween({ from: 0, to: 100, duration: 150 }));
@@ -494,7 +494,7 @@ Aurora validates public factory inputs at construction time and control inputs a
 ### `springPresets`
 
 ```typescript
-import { springPresets } from '@celestial/aurora';
+import { springPresets } from '@celestial-tui/aurora';
 
 springPresets.snappy
 springPresets.gentle
@@ -518,7 +518,7 @@ springPresets.bouncy
 Creates a `SpringConfig<T>` from a preset name with optional overrides. Stiffness and damping from the preset **cannot** be overridden — the `overrides` parameter accepts `Partial<Omit<SpringConfig<T>, 'stiffness' | 'damping'>>`, so only `mass`, `precision`, `velocityPrecision`, `from`, `initialVelocity`, and lifecycle callbacks can be customized.
 
 ```typescript
-import { springWith } from '@celestial/aurora';
+import { springWith } from '@celestial-tui/aurora';
 
 const config = springWith('bouncy', { mass: 2, from: 0 });
 ```
@@ -528,7 +528,7 @@ const config = springWith('bouncy', { mass: 2, from: 0 });
 Creates a `SpringConfig<T>` from a preset name with optional overrides. Unlike `springWith`, this function accepts `Partial<SpringConfig<T>>`, allowing **all** properties (including `stiffness` and `damping`) to be overridden.
 
 ```typescript
-import { createSpringConfig } from '@celestial/aurora';
+import { createSpringConfig } from '@celestial-tui/aurora';
 
 const config = createSpringConfig('snappy', { stiffness: 600, precision: 0.001 });
 ```
@@ -712,8 +712,8 @@ type EasingFn = (t: number) => number;
 
 ## Related Packages
 
-- `@celestial/core` - the recommended facade for Aurora and the other preview foundations
-- `@celestial/horizon` - window and layout animation built on Aurora primitives
+- `@celestial-tui/core` - the recommended facade for Aurora and the other preview foundations
+- `@celestial-tui/horizon` - window and layout animation built on Aurora primitives
 
 ## License
 

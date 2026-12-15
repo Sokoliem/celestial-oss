@@ -6,11 +6,11 @@
  * Supports keyboard navigation (Left/Right to move, Space/Enter to select).
  */
 
-import type { Color, SemanticTheme, ThemeInput, TokenContract, TypographyToken } from '@celestial/corona';
-import { style } from '@celestial/corona';
-import type { Msg, ThemeContext, VNode } from '@celestial/nebula';
-import { Cmd, event, row, Sub, setVNodeMeta, text } from '@celestial/nebula';
-import { measureTextWidth } from '@celestial/rosetta';
+import type { Color, SemanticTheme, ThemeInput, TokenContract, TypographyToken } from '@celestial-tui/corona';
+import { style } from '@celestial-tui/corona';
+import type { Msg, ThemeContext, VNode } from '@celestial-tui/nebula';
+import { Cmd, event, row, Sub, setVNodeMeta, text } from '@celestial-tui/nebula';
+import { measureTextWidth } from '@celestial-tui/rosetta';
 import { generateFocusGroupId } from './focus-group.js';
 import { boundedInteger, MAX_RENDER_CELLS } from './internal.js';
 import { useTokens } from './theme.js';

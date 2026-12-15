@@ -221,7 +221,7 @@ export function createCapabilityWatcher(registry: CapabilityRegistry, options: C
  *
  * ```ts
  * // In a nebula app:
- * import { capabilitySubHandler } from '@celestial/atlas';
+ * import { capabilitySubHandler } from '@celestial-tui/atlas';
  *
  * Sub.batch([
  *   // pseudo-code: nebula binds this into its subscription lifecycle

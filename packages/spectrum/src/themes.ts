@@ -2,11 +2,11 @@
  * Spectrum Theme System
  *
  * Built-in themes and theme creation utilities.
- * Maps token categories to ANSI-styled strings via @celestial/corona.
+ * Maps token categories to ANSI-styled strings via @celestial-tui/corona.
  */
 
-import type { SemanticTheme } from '@celestial/corona';
-import { color, style } from '@celestial/corona';
+import type { SemanticTheme } from '@celestial-tui/corona';
+import { color, style } from '@celestial-tui/corona';
 import type { HighlightTheme, HighlightThemeName, TokenCategory } from './types.js';
 
 // ── Theme Styling Helper ────────────────────────────────────────────────

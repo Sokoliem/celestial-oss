@@ -15,8 +15,8 @@ import {
   type SemanticTheme,
   style,
   type ThemeInput,
-} from '@celestial/core/corona';
-import { box, column, flex, text, type ThemeContext, type VNode } from '@celestial/core/nebula';
+} from '@celestial-tui/core/corona';
+import { box, column, flex, text, type ThemeContext, type VNode } from '@celestial-tui/core/nebula';
 import { splitPane } from './split.js';
 
 interface PanelThemeConfig {

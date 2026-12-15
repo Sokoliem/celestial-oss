@@ -89,7 +89,7 @@ function summarizeValue(v: unknown): string {
  * With no options (or all options false), the plugin is a no-op.
  *
  * ```ts
- * import { debugPlugin, withPlugins } from '@celestial/nebula';
+ * import { debugPlugin, withPlugins } from '@celestial-tui/nebula';
  *
  * const config = withPlugins(myApp, [
  *   debugPlugin({ logUpdates: true, logRenders: true }),

@@ -1,4 +1,4 @@
-import type { VNode } from '@celestial/core/nebula';
+import type { VNode } from '@celestial-tui/core/nebula';
 import { describe, expect, it } from 'vitest';
 import type { SizeRequest } from '../constraints.js';
 import {

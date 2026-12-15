@@ -1,4 +1,4 @@
-# @celestial/orbit
+# @celestial-tui/orbit
 
 Elm-style forms, validation, prompts, schema-driven controls, and branching wizards for Celestial terminal applications.
 
@@ -7,14 +7,14 @@ Orbit keeps field state and side effects explicit: every interactive surface exp
 ## Install
 
 ```bash
-pnpm add @celestial/core@preview @celestial/ui@preview @celestial/orbit@preview
+pnpm add @celestial-tui/core@preview @celestial-tui/ui@preview @celestial-tui/orbit@preview
 ```
 
 The public package depends only on the focused Celestial preview plus Zod. It does not load private packages or execute application-defined code while parsing a schema.
 
 ## Choose a layer
 
-- `schemaForm(...)` turns a declarative `ArgSchema` into curated `@celestial/ui` controls.
+- `schemaForm(...)` turns a declarative `ArgSchema` into curated `@celestial-tui/ui` controls.
 - `form(...)` provides a typed field engine with validation, dirty tracking, autosave, drafts, and submit state.
 - `wizard(...)` composes any Elm-style components into linear or branching steps.
 - `inputPrompt(...)`, `confirmPrompt(...)`, `selectPrompt(...)`, and `multiSelectPrompt(...)` are component descriptors, not blocking readline calls.
@@ -23,7 +23,7 @@ The public package depends only on the focused Celestial preview plus Zod. It do
 ## Schema form
 
 ```typescript
-import { schemaForm } from '@celestial/orbit';
+import { schemaForm } from '@celestial-tui/orbit';
 
 const releaseForm = schemaForm({
   schema: {
@@ -81,7 +81,7 @@ Use `validateArgSchema(...)` for untrusted JSON-like input and `parseArgSchema(.
 Field definitions are plain data; there is no separate `field()` builder.
 
 ```typescript
-import { email, form, min, required } from '@celestial/orbit';
+import { email, form, min, required } from '@celestial-tui/orbit';
 
 const accountForm = form({
   fields: {
@@ -120,7 +120,7 @@ When embedding a descriptor in an application, store its model, delegate message
 Wizard steps contain components. They may validate locally and route forward or backward by step name.
 
 ```typescript
-import { schemaForm, wizard } from '@celestial/orbit';
+import { schemaForm, wizard } from '@celestial-tui/orbit';
 
 const profile = schemaForm({
   schema: { fields: [{ kind: 'text', name: 'name', label: 'Name', required: true }] },
@@ -155,7 +155,7 @@ Navigation messages are `wizard:next`, `wizard:prev`, `wizard:goto`, `wizard:ste
 ## Prompt components
 
 ```typescript
-import { confirmPrompt, inputPrompt, multiSelectPrompt, selectPrompt } from '@celestial/orbit';
+import { confirmPrompt, inputPrompt, multiSelectPrompt, selectPrompt } from '@celestial-tui/orbit';
 
 const name = inputPrompt({ message: 'Enter a name', defaultValue: 'World' });
 const confirm = confirmPrompt({ message: 'Publish?', defaultValue: false });
@@ -174,7 +174,7 @@ These descriptors are deterministic and testable. The host application owns proc
 Forms and wizards can emit structured lifecycle events to any structural ledger. Emission is fire-and-forget and a ledger failure never breaks interaction.
 
 ```typescript
-import { form, type OrbitLedger } from '@celestial/orbit';
+import { form, type OrbitLedger } from '@celestial-tui/orbit';
 
 const events: Array<{ kind: string }> = [];
 const ledger: OrbitLedger = {
@@ -205,16 +205,16 @@ The root barrel is the supported import surface. See [`docs/schema.md`](docs/sch
 ## Verify
 
 ```bash
-pnpm --filter @celestial/orbit typecheck
-pnpm --filter @celestial/orbit test
-pnpm --filter @celestial/orbit build
+pnpm --filter @celestial-tui/orbit typecheck
+pnpm --filter @celestial-tui/orbit test
+pnpm --filter @celestial-tui/orbit build
 ```
 
 ## Related packages
 
-- `@celestial/ui` supplies the curated field controls.
-- `@celestial/rosetta` supplies locale, grapheme, and bidi handling.
-- `@celestial/test` supplies deterministic app and interaction harnesses.
+- `@celestial-tui/ui` supplies the curated field controls.
+- `@celestial-tui/rosetta` supplies locale, grapheme, and bidi handling.
+- `@celestial-tui/test` supplies deterministic app and interaction harnesses.
 
 ## License
 

@@ -1,4 +1,4 @@
-import { dataTable } from '@celestial/ui';
+import { dataTable } from '@celestial-tui/ui';
 
 interface PackageRow {
   id: string;
@@ -21,10 +21,10 @@ export const packageTable = dataTable<PackageRow>({
     { key: 'status', header: 'STATUS', width: 12 },
   ],
   data: [
-    { id: '01', pkg: '@celestial/core', ver: '0.1.0-preview.1', status: '✔ stable' },
-    { id: '02', pkg: '@celestial/horizon', ver: '0.1.0-beta.1', status: '✦ beta' },
-    { id: '03', pkg: '@celestial/pulsar', ver: '0.1.0-preview.1', status: '✔ stable' },
-    { id: '04', pkg: '@celestial/stellar', ver: '0.1.0-preview.1', status: '✔ stable' },
+    { id: '01', pkg: '@celestial-tui/core', ver: '0.1.0-preview.1', status: '✔ stable' },
+    { id: '02', pkg: '@celestial-tui/horizon', ver: '0.1.0-beta.1', status: '✦ beta' },
+    { id: '03', pkg: '@celestial-tui/pulsar', ver: '0.1.0-preview.1', status: '✔ stable' },
+    { id: '04', pkg: '@celestial-tui/stellar', ver: '0.1.0-preview.1', status: '✔ stable' },
   ],
   getKey: (row) => row.id,
 });

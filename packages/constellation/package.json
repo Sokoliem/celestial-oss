@@ -1,5 +1,5 @@
 {
-  "name": "@celestial/ui",
+  "name": "@celestial-tui/ui",
   "version": "0.1.0-preview.2",
   "description": "Curated, accessible UI components for Celestial terminal applications",
   "keywords": [
@@ -54,15 +54,15 @@
     "test:pty": "vitest run src/__tests__/pty-inline-prompt.test.ts"
   },
   "dependencies": {
-    "@celestial/core": "workspace:*",
-    "@celestial/corona": "workspace:*",
-    "@celestial/gravity": "workspace:*",
-    "@celestial/nebula": "workspace:*",
-    "@celestial/rosetta": "workspace:*"
+    "@celestial-tui/core": "workspace:*",
+    "@celestial-tui/corona": "workspace:*",
+    "@celestial-tui/gravity": "workspace:*",
+    "@celestial-tui/nebula": "workspace:*",
+    "@celestial-tui/rosetta": "workspace:*"
   },
   "devDependencies": {
-    "@celestial/nebula": "workspace:*",
-    "@celestial/test": "workspace:*",
+    "@celestial-tui/nebula": "workspace:*",
+    "@celestial-tui/test": "workspace:*",
     "tsup": "^8.3.0",
     "typescript": "^5.7.0",
     "vitest": "^2.1.0"

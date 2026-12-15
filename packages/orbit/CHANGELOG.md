@@ -1,4 +1,4 @@
-# @celestial/orbit
+# @celestial-tui/orbit
 
 ## 0.1.0-preview.2
 
@@ -33,8 +33,8 @@
 - Updated dependencies [062aeae]
 - Updated dependencies [9407abc]
 - Updated dependencies [5a8168a]
-  - @celestial/ui@0.1.0-preview.2
-  - @celestial/corona@0.1.0-preview.2
-  - @celestial/nebula@0.1.0-preview.2
-  - @celestial/rosetta@0.1.0-preview.2
-  - @celestial/nexus@0.1.0-preview.2
+  - @celestial-tui/ui@0.1.0-preview.2
+  - @celestial-tui/corona@0.1.0-preview.2
+  - @celestial-tui/nebula@0.1.0-preview.2
+  - @celestial-tui/rosetta@0.1.0-preview.2
+  - @celestial-tui/nexus@0.1.0-preview.2

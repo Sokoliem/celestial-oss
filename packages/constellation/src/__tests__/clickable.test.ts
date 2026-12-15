@@ -1,4 +1,4 @@
-import { getVNodeMeta } from '@celestial/core/nebula';
+import { getVNodeMeta } from '@celestial-tui/core/nebula';
 import { describe, expect, it } from 'vitest';
 import { button } from '../clickable.js';
 

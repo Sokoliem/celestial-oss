@@ -5,5 +5,5 @@
  * each consumer.
  */
 
-export type { SpatialDirection, SpatialNavMap, SpatialNavMsg, SpatialNavState, SpatialRegion } from '@celestial/core/nexus';
-export { buildSpatialNavMap, createSpatialNavState, findSpatialNeighbor, spatialNavUpdate } from '@celestial/core/nexus';
+export type { SpatialDirection, SpatialNavMap, SpatialNavMsg, SpatialNavState, SpatialRegion } from '@celestial-tui/core/nexus';
+export { buildSpatialNavMap, createSpatialNavState, findSpatialNeighbor, spatialNavUpdate } from '@celestial-tui/core/nexus';

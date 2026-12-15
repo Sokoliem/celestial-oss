@@ -1,7 +1,7 @@
 /**
  * Nebula capability compatibility facade.
  *
- * Canonical detection now lives in @celestial/atlas. Nebula keeps the
+ * Canonical detection now lives in @celestial-tui/atlas. Nebula keeps the
  * historical boolean-oriented shape so existing runtime code and tests do not
  * need to change.
  */
@@ -11,7 +11,7 @@ import {
   detectCapabilities as detectAtlasCapabilities,
   getCapabilities as getAtlasCapabilities,
   resetCapabilitiesCache as resetAtlasCapabilitiesCache,
-} from '@celestial/atlas';
+} from '@celestial-tui/atlas';
 
 export interface TerminalCapabilities {
   trueColor: boolean;

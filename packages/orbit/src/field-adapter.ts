@@ -1,4 +1,4 @@
-import type { Cmd, Sub, VNode } from '@celestial/nebula';
+import type { Cmd, Sub, VNode } from '@celestial-tui/nebula';
 import { type FormFieldTypeDescriptor, type FormFieldTypeRegistry, getDefaultFormFieldRegistry } from './field-registry.js';
 import { normalizePromptOptions } from './internal.js';
 import type { BuiltInFieldType, FieldConfig } from './types.js';

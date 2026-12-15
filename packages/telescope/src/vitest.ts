@@ -1,4 +1,4 @@
-import type { AriaRole, StyleAttrs } from '@celestial/core/nebula';
+import type { AriaRole, StyleAttrs } from '@celestial-tui/core/nebula';
 import { expect } from 'vitest';
 import type { Screen } from './screen.js';
 import type { QueryResult } from './types.js';

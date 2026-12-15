@@ -1,5 +1,5 @@
-import { type Color, gradient as coronaGradient, resolveGlyph, stencilGlyph } from '@celestial/corona';
-import { segmentGraphemes } from '@celestial/rosetta';
+import { type Color, gradient as coronaGradient, resolveGlyph, stencilGlyph } from '@celestial-tui/corona';
+import { segmentGraphemes } from '@celestial-tui/rosetta';
 import { graphemeCellWidth, graphemes, RESET, stripAnsi } from './utils.js';
 
 const DEFAULT_STENCIL_GLYPH = resolveGlyph(stencilGlyph, 'wide');

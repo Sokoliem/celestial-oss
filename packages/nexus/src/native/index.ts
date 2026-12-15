@@ -1,5 +1,5 @@
 /**
- * `@celestial/nexus/native` — Node-only IO primitives.
+ * `@celestial-tui/nexus/native` — Node-only IO primitives.
  *
  * This subpath shells out to OS tools (`pbcopy`, `clip`, `wl-copy`, `xclip`,
  * `xsel`, `open`, `xdg-open`, `start`, `wslview`, `powershell`). Browser /

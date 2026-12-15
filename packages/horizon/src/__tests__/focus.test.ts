@@ -1,4 +1,4 @@
-import type { LayoutEntry, LayoutPlan, LayoutRect } from '@celestial/core/nebula';
+import type { LayoutEntry, LayoutPlan, LayoutRect } from '@celestial-tui/core/nebula';
 import { describe, expect, it } from 'vitest';
 import type { DirectionalNeighbors, FocusTrap, PaneId, PaneRect } from '../focus.js';
 import {

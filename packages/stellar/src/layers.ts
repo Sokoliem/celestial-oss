@@ -25,9 +25,9 @@
  * ```
  */
 
-import { type Color, cellWidth, sanitizeTerminalText, sliceCells } from '@celestial/corona';
-import type { CellShader, VNode } from '@celestial/nebula';
-import { column, text as textNode } from '@celestial/nebula';
+import { type Color, cellWidth, sanitizeTerminalText, sliceCells } from '@celestial-tui/corona';
+import type { CellShader, VNode } from '@celestial-tui/nebula';
+import { column, text as textNode } from '@celestial-tui/nebula';
 import { type BrailleCanvas, type CanvasMode, canvas } from './canvas.js';
 import type { ChartResult } from './chart.js';
 import {

@@ -1,7 +1,7 @@
 /**
  * Per-cell foreground/background color tracking using a sparse Map.
  */
-import type { Color } from '@celestial/corona';
+import type { Color } from '@celestial-tui/corona';
 
 export interface CellColor {
   fg?: Color;

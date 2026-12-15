@@ -31,9 +31,9 @@ pnpm dlx create-celestial my-app tsx-app
 | `minimal-prompt` | Clack/Inquirer-style inline CLI prompts that preserve scrollback |
 
 Every template scaffolds a `package.json`, `tsconfig.json` (preconfigured for
-the Celestial JSX transform via `jsxImportSource: "@celestial/core"`), a
+the Celestial JSX transform via `jsxImportSource: "@celestial-tui/core"`), a
 README, a runnable `src/` entry point, **a headless test suite using
-`@celestial/test`, and a GitHub Actions CI workflow** that typechecks and
+`@celestial-tui/test`, and a GitHub Actions CI workflow** that typechecks and
 runs it on every push.
 
 ## Requirements

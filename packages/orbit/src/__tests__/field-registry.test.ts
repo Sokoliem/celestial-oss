@@ -1,4 +1,4 @@
-import { Cmd, type Sub, text, type VNode } from '@celestial/nebula';
+import { Cmd, type Sub, text, type VNode } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import { form } from '../engine.js';
 import { createFieldAdapter } from '../field-adapter.js';

@@ -5,10 +5,10 @@
  * infrastructure. Supports row/column labels and configurable color
  * gradients.
  */
-import type { Color } from '@celestial/corona';
-import { color, gradient as coronaGradient, sanitizeTerminalText, sliceCells, stripAnsi, cellWidth as terminalCellWidth } from '@celestial/corona';
-import type { VNode } from '@celestial/nebula';
-import { column, text as textNode } from '@celestial/nebula';
+import type { Color } from '@celestial-tui/corona';
+import { color, gradient as coronaGradient, sanitizeTerminalText, sliceCells, stripAnsi, cellWidth as terminalCellWidth } from '@celestial-tui/corona';
+import type { VNode } from '@celestial-tui/nebula';
+import { column, text as textNode } from '@celestial-tui/nebula';
 import { safeMax } from './math-utils.js';
 import { boundedPositiveInteger, clamp, finiteNumber, finiteValues, rangeRatio } from './validation.js';
 

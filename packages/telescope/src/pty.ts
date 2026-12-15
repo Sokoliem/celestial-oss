@@ -1,4 +1,4 @@
-import { stripAnsi } from '@celestial/core/corona';
+import { stripAnsi } from '@celestial-tui/core/corona';
 
 const DEFAULT_COLUMNS = 80;
 const DEFAULT_ROWS = 24;

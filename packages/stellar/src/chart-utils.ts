@@ -5,8 +5,8 @@
  * These utilities compose with the canvas API and existing chart
  * renderers to add production-ready chart chrome.
  */
-import { type Color, cellWidth, sanitizeTerminalText, sliceCells, stripAnsi } from '@celestial/corona';
-import { type LocaleLike, resolveLocale, segmentGraphemes } from '@celestial/rosetta';
+import { type Color, cellWidth, sanitizeTerminalText, sliceCells, stripAnsi } from '@celestial-tui/corona';
+import { type LocaleLike, resolveLocale, segmentGraphemes } from '@celestial-tui/rosetta';
 import type { BrailleCanvas } from './canvas.js';
 import { boundedPositiveInteger, clamp, finiteNumber, nonNegativeInteger, positiveInteger, positiveNumber, rangeRatio } from './validation.js';
 

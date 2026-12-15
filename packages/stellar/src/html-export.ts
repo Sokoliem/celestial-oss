@@ -1,6 +1,6 @@
 /** Minimal ANSI-to-HTML adapter used by Stellar's static export pipeline. */
 
-import { sanitizeTerminalText } from '@celestial/corona';
+import { sanitizeTerminalText } from '@celestial-tui/corona';
 
 export interface CssStyle {
   color?: string;

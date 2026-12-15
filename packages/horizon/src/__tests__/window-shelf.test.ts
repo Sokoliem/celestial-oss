@@ -1,4 +1,4 @@
-import { planLayout, text as textNode, type BoxNode, type ColumnNode, type EventNode, type FocusNode, type RowNode, type TextNode, type VNode } from '@celestial/core/nebula';
+import { planLayout, text as textNode, type BoxNode, type ColumnNode, type EventNode, type FocusNode, type RowNode, type TextNode, type VNode } from '@celestial-tui/core/nebula';
 import { describe, expect, it } from 'vitest';
 import { createWindowManager, shellLayout, windowShelf, windowShelfActionFromEvent, windowShelfReservedRows, windowShelfStatusBar } from '../index.js';
 

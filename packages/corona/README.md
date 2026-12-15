@@ -1,4 +1,4 @@
-# @celestial/corona
+# @celestial-tui/corona
 
 Styling foundation for the Celestial TUI ecosystem. Provides colors (ANSI 16/256/truecolor with OKLAB/OKLCh), text styling, borders, gradients, layout utilities, themes, accessibility, structured logging, spinners, and semantic text-style helpers.
 
@@ -33,7 +33,7 @@ import {
   createLogger,
   createSpinner, spinners,
   label, value, error, success,
-} from '@celestial/corona';
+} from '@celestial-tui/corona';
 
 const s = style({ color: color.hex('#00ff88'), bold: true });
 s.render('Hello');
@@ -71,7 +71,7 @@ theme keeps borders, controls, status glyphs, window chrome, and application
 content on the same capability boundary.
 
 ```typescript
-import { createTheme, resolveGlyph, DEFAULT_GLYPH_TOKENS } from '@celestial/corona';
+import { createTheme, resolveGlyph, DEFAULT_GLYPH_TOKENS } from '@celestial-tui/corona';
 
 const theme = createTheme({ unicodeLevel: 'unicode16' });
 const checked = resolveGlyph(DEFAULT_GLYPH_TOKENS.checked, theme.unicodeLevel);
@@ -82,7 +82,7 @@ const checked = resolveGlyph(DEFAULT_GLYPH_TOKENS.checked, theme.unicodeLevel);
 ## Color
 
 ```typescript
-import { color, resetColorLevelCache, type Color, type ColorLevel } from '@celestial/corona';
+import { color, resetColorLevelCache, type Color, type ColorLevel } from '@celestial-tui/corona';
 ```
 
 ### ColorLevel
@@ -193,7 +193,7 @@ color.interpolator(from: Color, to: Color, t: number): Color
 ## Style
 
 ```typescript
-import { style, truncate, type Style, type StyleProps, type ResolvedStyleProps, type StyleEffects, type BreakpointName, type Responsive } from '@celestial/corona';
+import { style, truncate, type Style, type StyleProps, type ResolvedStyleProps, type StyleEffects, type BreakpointName, type Responsive } from '@celestial-tui/corona';
 ```
 
 ### style()
@@ -286,7 +286,7 @@ import {
   type GradientBorderOpts,
   type ShadowOpts,
   type TitleAlign,
-} from '@celestial/corona';
+} from '@celestial-tui/corona';
 ```
 
 ### Pre-defined Borders
@@ -391,7 +391,7 @@ interface ShadowOpts {
 ## Gradient
 
 ```typescript
-import { gradient, type Gradient, type GradientStop } from '@celestial/corona';
+import { gradient, type Gradient, type GradientStop } from '@celestial-tui/corona';
 ```
 
 ### gradient()
@@ -433,7 +433,7 @@ Interpolation between stops uses OKLAB space for perceptually uniform transition
 ## Layout
 
 ```typescript
-import { joinH, joinV, place, table, wrap } from '@celestial/corona';
+import { joinH, joinV, place, table, wrap } from '@celestial-tui/corona';
 ```
 
 ### joinH()
@@ -494,7 +494,7 @@ import {
   resolveToneColor, resolveSpacing,
   type Theme, type SemanticTheme, type ThemeInput, type ThemeContrastPolicy,
   type ThemeColors, type ThemeGlyphs, type Tone, type Size,
-} from '@celestial/corona';
+} from '@celestial-tui/corona';
 ```
 
 ### defaultTheme
@@ -669,7 +669,7 @@ import {
   normalizeThemeContrast,
   auditTheme,
   type AnnouncePriority,
-} from '@celestial/corona';
+} from '@celestial-tui/corona';
 ```
 
 ```typescript
@@ -689,7 +689,7 @@ auditTheme(theme: SemanticTheme, options?: ThemeAuditOptions): ThemeAuditReport
 ## PTY Theme Transforms
 
 ```typescript
-import { createPtyThemeTransform, type PtyThemeConfig } from '@celestial/corona';
+import { createPtyThemeTransform, type PtyThemeConfig } from '@celestial-tui/corona';
 
 const transform = createPtyThemeTransform({
   variant: 'mono',
@@ -715,7 +715,7 @@ import {
   pretty, json, compact,
   LOG_LEVELS, shouldLog,
   type Logger, type LogEntry, type LogLevel, type Transport, type FormatterFn, type LoggerConfig,
-} from '@celestial/corona';
+} from '@celestial-tui/corona';
 ```
 
 ### createLogger()
@@ -820,7 +820,7 @@ import {
   spinners, symbols,
   type SpinnerDefinition, type ResolvedSpinner, type Frame,
   type RunnerOptions, type SpinnerTransform, type SpinnerInstance,
-} from '@celestial/corona';
+} from '@celestial-tui/corona';
 ```
 
 ### SpinnerInstance (High-level Runner)
@@ -969,7 +969,7 @@ import {
   createTextStyle, label, value, hint, keyBinding,
   error, success, warning, divider, when, active, colored,
   type TextStyleConfig, type TextStyle,
-} from '@celestial/corona';
+} from '@celestial-tui/corona';
 ```
 
 Standalone functions use a default text-style instance:
@@ -1063,7 +1063,7 @@ import {
   type SafetyTokenValues,
   type LifecycleTokenValues,
   type AppChromeTokenValues,
-} from '@celestial/corona';
+} from '@celestial-tui/corona';
 ```
 
 - `statusTokens` covers `success`, `warning`, `danger`, and `info`
@@ -1077,10 +1077,10 @@ import {
 
 ## Related Packages
 
-- **@celestial/nebula** — Core runtime (Elm Architecture, vdom, signals)
-- **@celestial/aurora** — Animation primitives (tweens, springs, easing)
+- **@celestial-tui/nebula** — Core runtime (Elm Architecture, vdom, signals)
+- **@celestial-tui/aurora** — Animation primitives (tweens, springs, easing)
 - **@celestial/constellation** — UI components using corona styles
-- **@celestial/ui** — Accessible components styled with Corona's semantic tokens
+- **@celestial-tui/ui** — Accessible components styled with Corona's semantic tokens
 - **@celestial/telescope** — Testing utilities for Celestial apps
 
 ## License

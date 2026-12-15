@@ -1,4 +1,4 @@
-import type { VNode } from '@celestial/nebula';
+import type { VNode } from '@celestial-tui/nebula';
 import { z } from 'zod';
 
 export type JsonPrimitive = string | number | boolean | null;

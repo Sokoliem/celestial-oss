@@ -1,8 +1,8 @@
-import type { GlyphLevel, ThemeInput } from '@celestial/corona';
-import { DEFAULT_GLYPH_TOKENS, resolveGlyph, style } from '@celestial/corona';
-import type { Msg, ThemeContext, VNode } from '@celestial/nebula';
-import { Cmd, column, event, row, Sub, text } from '@celestial/nebula';
-import type { LocaleLike } from '@celestial/rosetta';
+import type { GlyphLevel, ThemeInput } from '@celestial-tui/corona';
+import { DEFAULT_GLYPH_TOKENS, resolveGlyph, style } from '@celestial-tui/corona';
+import type { Msg, ThemeContext, VNode } from '@celestial-tui/nebula';
+import { Cmd, column, event, row, Sub, text } from '@celestial-tui/nebula';
+import type { LocaleLike } from '@celestial-tui/rosetta';
 import { type OrbitMessages, tr } from './i18n.js';
 import { MAX_COLLECTION_ITEMS, MAX_WIZARD_STEPS, nextInteractionId } from './internal.js';
 import { emitLedgerEvent, type OrbitLedger } from './ledger.js';

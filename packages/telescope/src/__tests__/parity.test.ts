@@ -1,4 +1,4 @@
-import { type AppConfig, Cmd, Sub, setVNodeMeta, text } from '@celestial/core/nebula';
+import { type AppConfig, Cmd, Sub, setVNodeMeta, text } from '@celestial-tui/core/nebula';
 import { describe, expect, it } from 'vitest';
 import { assertMouseKeyboardParity, type ParityAction } from '../parity.js';
 import { createTestApp } from '../test-app.js';

@@ -10,8 +10,8 @@
  * Consumers typically call:
  *
  * ```ts
- * import { theme } from '@celestial/corona';
- * import { createBackdropTransition } from '@celestial/aurora';
+ * import { theme } from '@celestial-tui/corona';
+ * import { createBackdropTransition } from '@celestial-tui/aurora';
  * const state = createBackdropTransition({
  *   duration: theme.motion.duration.backdrop,
  *   reduceMotion: theme.motion.reduceMotion,

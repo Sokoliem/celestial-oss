@@ -1,4 +1,4 @@
-# @celestial/mirage
+# @celestial-tui/mirage
 
 Text effects for the Celestial TUI ecosystem. Gradients, shimmer, glow, breathing, color cycling, and eased/animated variants — all producing ANSI-styled strings.
 
@@ -27,8 +27,8 @@ import {
   gradient, shimmer, glow, breathe, colorCycle, spotlight, underlineWave, stencil,
   easedShimmer, easedBreathe, easedColorCycle, animatedGradient,
   colorToHSL, interpolateOKLAB, interpolateOKLCH, interpolateColor,
-} from '@celestial/mirage';
-import { color } from '@celestial/corona';
+} from '@celestial-tui/mirage';
+import { color } from '@celestial-tui/corona';
 
 gradient('Hello World', { from: color.hex('#ff0088'), to: color.hex('#0088ff') });
 
@@ -213,10 +213,10 @@ stencil('VOID', {
 
 ### `easedShimmer(text, opts)`
 
-Shimmer with an eased band position. Uses a ping-pong cycle controlled by `cycleTicks` with an optional `EasingFn` from `@celestial/aurora`.
+Shimmer with an eased band position. Uses a ping-pong cycle controlled by `cycleTicks` with an optional `EasingFn` from `@celestial-tui/aurora`.
 
 ```typescript
-import { easing } from '@celestial/aurora';
+import { easing } from '@celestial-tui/aurora';
 
 easedShimmer('Smooth', { tick: model.tick, easing: easing.easeInOut });
 
@@ -359,8 +359,8 @@ Effects require truecolor (24-bit) support for best results. On terminals with l
 
 ## Related Packages
 
-- **@celestial/aurora** — Animation primitives (easing functions, tweens, springs)
-- **@celestial/corona** — Color, styling, borders, gradients, themes
+- **@celestial-tui/aurora** — Animation primitives (easing functions, tweens, springs)
+- **@celestial-tui/corona** — Color, styling, borders, gradients, themes
 
 ## License
 

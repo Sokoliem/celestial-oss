@@ -6,11 +6,11 @@
  * and customizable date formatting.
  */
 
-import type { Color, SemanticTheme, StateToken, ThemeInput, TokenContract, TypographyToken } from '@celestial/corona';
-import { style } from '@celestial/corona';
-import type { Msg, ThemeContext, VNode } from '@celestial/nebula';
-import { Cmd, column, event, row, Sub, setVNodeMeta, text } from '@celestial/nebula';
-import { type LocaleLike, measureTextWidth, resolveLocale, sliceTextByWidth } from '@celestial/rosetta';
+import type { Color, SemanticTheme, StateToken, ThemeInput, TokenContract, TypographyToken } from '@celestial-tui/corona';
+import { style } from '@celestial-tui/corona';
+import type { Msg, ThemeContext, VNode } from '@celestial-tui/nebula';
+import { Cmd, column, event, row, Sub, setVNodeMeta, text } from '@celestial-tui/nebula';
+import { type LocaleLike, measureTextWidth, resolveLocale, sliceTextByWidth } from '@celestial-tui/rosetta';
 import { generateFocusGroupId } from './focus-group.js';
 import { boundedInteger } from './internal.js';
 import { applyState, useTokens } from './theme.js';

@@ -1,5 +1,5 @@
 {
-  "name": "@celestial/demo-task-console",
+  "name": "@celestial-tui/demo-task-console",
   "version": "0.0.1-preview.0",
   "private": true,
   "description": "Supported Celestial preview demo for real local task orchestration",
@@ -13,11 +13,11 @@
     "test:pty": "vitest run src/__tests__/pty.test.ts"
   },
   "dependencies": {
-    "@celestial/core": "workspace:*",
-    "@celestial/ui": "workspace:*"
+    "@celestial-tui/core": "workspace:*",
+    "@celestial-tui/ui": "workspace:*"
   },
   "devDependencies": {
-    "@celestial/test": "workspace:*",
+    "@celestial-tui/test": "workspace:*",
     "@types/node": "^25.5.0",
     "tsup": "^8.3.0",
     "tsx": "^4.0.0",

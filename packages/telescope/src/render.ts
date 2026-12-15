@@ -5,7 +5,7 @@
  * Useful for snapshot-style assertions in tests.
  */
 
-import type { LayoutEntry, LayoutPlan, VNode } from '@celestial/core/nebula';
+import type { LayoutEntry, LayoutPlan, VNode } from '@celestial-tui/core/nebula';
 import { gridToPlainLines } from './internal/grid-text.js';
 import { renderGrid } from './internal/render-grid.js';
 

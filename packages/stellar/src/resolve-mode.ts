@@ -13,7 +13,7 @@
  * the gap-free property; quarter drops resolution.
  *
  * Capability shape is duck-typed so callers can either pass a
- * hand-rolled object or adapt `@celestial/atlas` capabilities at the
+ * hand-rolled object or adapt `@celestial-tui/atlas` capabilities at the
  * call site. Stellar deliberately does not depend on atlas — that
  * dep direction is fine on paper but adding it for one boolean is
  * unnecessary churn.

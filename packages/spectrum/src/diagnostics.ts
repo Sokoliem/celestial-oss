@@ -16,7 +16,7 @@
  * support styled underlines or italic.
  */
 
-import { color, style } from '@celestial/corona';
+import { color, style } from '@celestial-tui/corona';
 
 // ── Severity / kind ─────────────────────────────────────────────────────
 

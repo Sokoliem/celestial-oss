@@ -1,5 +1,5 @@
 {
-  "name": "@celestial/stellar",
+  "name": "@celestial-tui/stellar",
   "version": "0.1.0-preview.2",
   "description": "Accessible terminal canvas, sub-cell rendering, and charting for Celestial applications",
   "keywords": [
@@ -47,11 +47,11 @@
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
   },
   "dependencies": {
-    "@celestial/aurora": "workspace:*",
-    "@celestial/corona": "workspace:*",
-    "@celestial/nebula": "workspace:*",
-    "@celestial/nexus": "workspace:*",
-    "@celestial/rosetta": "workspace:*"
+    "@celestial-tui/aurora": "workspace:*",
+    "@celestial-tui/corona": "workspace:*",
+    "@celestial-tui/nebula": "workspace:*",
+    "@celestial-tui/nexus": "workspace:*",
+    "@celestial-tui/rosetta": "workspace:*"
   },
   "devDependencies": {
     "tsup": "^8.3.0",

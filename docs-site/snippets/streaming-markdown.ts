@@ -1,4 +1,4 @@
-import { createMarkdownStream } from '@celestial/pulsar';
+import { createMarkdownStream } from '@celestial-tui/pulsar';
 
 /**
  * Progressive markdown for token-streaming models: append chunks as they

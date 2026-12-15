@@ -1,4 +1,4 @@
-import type { LayoutTransitionConfig, VNode } from '@celestial/nebula';
+import type { LayoutTransitionConfig, VNode } from '@celestial-tui/nebula';
 import { getActiveLayoutOverrides } from './layout-transition-context.js';
 import { preferReducedMotion } from './motion-prefs.js';
 import type { ComponentNode } from './types.js';

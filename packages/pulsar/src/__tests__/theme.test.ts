@@ -1,6 +1,6 @@
-import type { SemanticTheme } from '@celestial/corona';
-import { color } from '@celestial/corona';
-import { measureTextWidth } from '@celestial/rosetta';
+import type { SemanticTheme } from '@celestial-tui/corona';
+import { color } from '@celestial-tui/corona';
+import { measureTextWidth } from '@celestial-tui/rosetta';
 import { describe, expect, it } from 'vitest';
 import { markdownGlyph } from '../markdown-glyphs.js';
 import { createMarkdownTheme, createTheme, defaultTheme, fromSemanticTheme, lightTheme } from '../theme.js';

@@ -4,7 +4,7 @@
  * Supports ANSI 16, 256, and true color (24-bit) with auto-degradation.
  */
 
-import { detectColorLevel as detectAtlasColorLevel, detectDarkBackground } from '@celestial/atlas';
+import { detectColorLevel as detectAtlasColorLevel, detectDarkBackground } from '@celestial-tui/atlas';
 import type { SemanticTheme } from './theme.js';
 
 export type ColorLevel = 'truecolor' | '256' | '16' | 'none';
@@ -853,7 +853,7 @@ export const color = {
    * `interpolate` option to aurora/TweenConfig when animating Color values:
    *
    * ```ts
-   * import { color } from '@celestial/corona';
+   * import { color } from '@celestial-tui/corona';
    * tween({ from: startColor, to: endColor, interpolate: color.interpolator })
    * ```
    */

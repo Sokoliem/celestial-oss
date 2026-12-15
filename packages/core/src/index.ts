@@ -1,9 +1,9 @@
-export * as capabilities from '@celestial/atlas';
-export * as styling from '@celestial/corona';
-export * as animation from '@celestial/aurora';
-export * as runtime from '@celestial/nebula';
-export * as layout from '@celestial/gravity';
-export * as interaction from '@celestial/nexus';
+export * as capabilities from '@celestial-tui/atlas';
+export * as styling from '@celestial-tui/corona';
+export * as animation from '@celestial-tui/aurora';
+export * as runtime from '@celestial-tui/nebula';
+export * as layout from '@celestial-tui/gravity';
+export * as interaction from '@celestial-tui/nexus';
 
 export {
   detectCapabilities,
@@ -12,7 +12,7 @@ export {
   shouldAnimate,
   type AtlasCapabilities,
   type TerminalSize,
-} from '@celestial/atlas';
+} from '@celestial-tui/atlas';
 
 export {
   border,
@@ -31,9 +31,9 @@ export {
   type Theme,
   validateThemeContrast,
   visualWidth,
-} from '@celestial/corona';
+} from '@celestial-tui/corona';
 
-export { easing, sequence, spring, tween, type Animation, type SpringConfig, type TweenConfig } from '@celestial/aurora';
+export { easing, sequence, spring, tween, type Animation, type SpringConfig, type TweenConfig } from '@celestial-tui/aurora';
 
 export {
   type AppConfig,
@@ -93,9 +93,9 @@ export {
   JsxSpinner,
   JsxText,
   JsxTextInput,
-} from '@celestial/nebula';
+} from '@celestial-tui/nebula';
 
-export { absolute, containerQuery, flex, grid, gridItem, inset, responsive, stack } from '@celestial/gravity';
+export { absolute, containerQuery, flex, grid, gridItem, inset, responsive, stack } from '@celestial-tui/gravity';
 
 export {
   CellHitMap,
@@ -122,4 +122,4 @@ export {
   type DragState,
   type DropTarget,
   type ListMultiSelectItem,
-} from '@celestial/nexus';
+} from '@celestial-tui/nexus';

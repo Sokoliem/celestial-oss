@@ -2,8 +2,8 @@
  * Extracted from ../vdom.ts. Behavior-preserving split.
  */
 
-import { sanitizeHyperlink, sanitizeTerminalText, tokenizeTerminalText } from '@celestial/corona';
-import { segmentGraphemes } from '@celestial/rosetta';
+import { sanitizeHyperlink, sanitizeTerminalText, tokenizeTerminalText } from '@celestial-tui/corona';
+import { segmentGraphemes } from '@celestial-tui/rosetta';
 import type { Cell, CellGrid } from './cells.js';
 import type { TextNode } from './nodes.js';
 import type { ResolvedStyleAttrs } from './style.js';

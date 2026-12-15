@@ -1,8 +1,8 @@
-import type { Color, SemanticTheme, TokenContract } from '@celestial/core/corona';
-import { style } from '@celestial/core/corona';
-import type { ThemeContext, VNode } from '@celestial/core/nebula';
-import { text } from '@celestial/core/nebula';
-import { measureTextWidth, segmentGraphemes, sliceTextByWidth } from '@celestial/rosetta';
+import type { Color, SemanticTheme, TokenContract } from '@celestial-tui/core/corona';
+import { style } from '@celestial-tui/core/corona';
+import type { ThemeContext, VNode } from '@celestial-tui/core/nebula';
+import { text } from '@celestial-tui/core/nebula';
+import { measureTextWidth, segmentGraphemes, sliceTextByWidth } from '@celestial-tui/rosetta';
 import { nonNegativeInteger } from './internal.js';
 import { type ConstellationSize, type ConstellationThemedOptions, clampWidth, normalizeSize, normalizeTone, resolveTheme, useTokens } from './theme.js';
 

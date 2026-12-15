@@ -16,7 +16,7 @@ import {
   type VNode,
   withClass,
   withMetadata,
-} from '@celestial/core/nebula';
+} from '@celestial-tui/core/nebula';
 import { afterEach, describe, expect, it } from 'vitest';
 import { a11y, createQueryEngine, testId } from '../queries.js';
 import { createScreen } from '../screen.js';

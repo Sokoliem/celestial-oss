@@ -1,4 +1,4 @@
-import { extractNodeText } from '@celestial/core/nebula';
+import { extractNodeText } from '@celestial-tui/core/nebula';
 import { describe, expect, it } from 'vitest';
 import { card, cardGrid } from '../card.js';
 

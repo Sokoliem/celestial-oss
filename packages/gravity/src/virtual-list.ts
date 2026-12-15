@@ -1,4 +1,4 @@
-import { generateSnapPoints, virtualList as nebulaVirtualList, type Signal, type SnapPoint, snapToNearest, type VNode } from '@celestial/nebula';
+import { generateSnapPoints, virtualList as nebulaVirtualList, type Signal, type SnapPoint, snapToNearest, type VNode } from '@celestial-tui/nebula';
 import { createMeasureCache, type MeasureCache } from './measure-cache.js';
 import type { ComponentNode } from './types.js';
 

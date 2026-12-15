@@ -1,4 +1,4 @@
-import type { ElementMouseEvent, Sub, VNode } from '@celestial/nebula';
+import type { ElementMouseEvent, Sub, VNode } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import { autocomplete } from '../autocomplete.js';
 import { combobox } from '../combobox.js';

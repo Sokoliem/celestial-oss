@@ -1,4 +1,4 @@
-import type { BoxNode, ColumnNode, FocusNode, LayoutEntry, LayoutPlan, LayoutRect, VNode } from '@celestial/nebula';
+import type { BoxNode, ColumnNode, FocusNode, LayoutEntry, LayoutPlan, LayoutRect, VNode } from '@celestial-tui/nebula';
 import { afterEach, describe, expect, it } from 'vitest';
 import { assignLayoutIds, installDefaultLayoutCompositor, layoutTransition, registerLayoutTransitions, setActiveLayoutCompositor } from '../index.js';
 

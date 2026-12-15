@@ -1,4 +1,4 @@
-import type { KeybindingLayer } from '@celestial/nebula';
+import type { KeybindingLayer } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import { createBindingGroup, detectConflicts, fromNebulaKeybindingLayer, fromNebulaKeybindingState } from '../conflicts.js';
 

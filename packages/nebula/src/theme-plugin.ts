@@ -20,7 +20,7 @@ import {
   type ThemeInput,
   type ThemeVariant,
   validateThemeContrast,
-} from '@celestial/corona';
+} from '@celestial-tui/corona';
 import type { Plugin } from './plugin.js';
 import { batch, type Signal, signal } from './signals.js';
 

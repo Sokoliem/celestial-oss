@@ -1,7 +1,7 @@
-import type { Color, SemanticTheme, ThemeInput, TokenContract, TypographyToken } from '@celestial/core/corona';
-import { style } from '@celestial/core/corona';
-import type { EchoHint, FocusOptions, KeyEvent, LayoutRects, Msg, ThemeContext, VNode } from '@celestial/core/nebula';
-import { Cmd, event, focus, row, Sub, setVNodeMeta, text } from '@celestial/core/nebula';
+import type { Color, SemanticTheme, ThemeInput, TokenContract, TypographyToken } from '@celestial-tui/core/corona';
+import { style } from '@celestial-tui/core/corona';
+import type { EchoHint, FocusOptions, KeyEvent, LayoutRects, Msg, ThemeContext, VNode } from '@celestial-tui/core/nebula';
+import { Cmd, event, focus, row, Sub, setVNodeMeta, text } from '@celestial-tui/core/nebula';
 import {
   applySingleLineKey,
   deleteBackward,

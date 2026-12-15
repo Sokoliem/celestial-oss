@@ -6,11 +6,11 @@
  * button selection, and keyboard interaction.
  */
 
-import type { Color, SemanticTheme, StateToken, ThemeInput, TokenContract, TypographyToken } from '@celestial/core/corona';
-import { resolveElevationBorder, style } from '@celestial/core/corona';
-import type { ThemeContext, VNode } from '@celestial/core/nebula';
-import { box, Cmd, column, component, event, row, Sub, setVNodeMeta, text } from '@celestial/core/nebula';
-import { measureTextWidth } from '@celestial/rosetta';
+import type { Color, SemanticTheme, StateToken, ThemeInput, TokenContract, TypographyToken } from '@celestial-tui/core/corona';
+import { resolveElevationBorder, style } from '@celestial-tui/core/corona';
+import type { ThemeContext, VNode } from '@celestial-tui/core/nebula';
+import { box, Cmd, column, component, event, row, Sub, setVNodeMeta, text } from '@celestial-tui/core/nebula';
+import { measureTextWidth } from '@celestial-tui/rosetta';
 import { generateFocusGroupId } from './focus-group.js';
 import { nonNegativeInteger, positiveInteger } from './internal.js';
 import { broadcastSurfacePanic, surfaceContractSubs } from './surface-container.js';

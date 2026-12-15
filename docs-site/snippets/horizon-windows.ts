@@ -1,6 +1,6 @@
-import { border, color, style } from '@celestial/core/corona';
-import { box, column, text } from '@celestial/core/nebula';
-import { createWorkspaceManager, saveWorkspace, splitH } from '@celestial/horizon';
+import { border, color, style } from '@celestial-tui/core/corona';
+import { box, column, text } from '@celestial-tui/core/nebula';
+import { createWorkspaceManager, saveWorkspace, splitH } from '@celestial-tui/horizon';
 
 /**
  * Horizon splits are plain VNodes: splitH tiles panes left-to-right and flex

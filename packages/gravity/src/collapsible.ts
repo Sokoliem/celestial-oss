@@ -1,4 +1,4 @@
-import { type SpringAnimation, type SpringConfig, spring } from '@celestial/aurora';
+import { type SpringAnimation, type SpringConfig, spring } from '@celestial-tui/aurora';
 import { DEFAULT_SPRING_CONFIG } from './atoms.js';
 import { measureNode } from './measure.js';
 import { preferReducedMotion } from './motion-prefs.js';

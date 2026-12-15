@@ -1,4 +1,4 @@
-import { box, event, text, type LayerFocusMode, type VNode } from '@celestial/core/nebula';
+import { box, event, text, type LayerFocusMode, type VNode } from '@celestial-tui/core/nebula';
 import { finiteCell, MAX_SPLIT_PANES, nonNegativeInteger } from './internal.js';
 import { CURRENT_LAYOUT_VERSION, type HorizonLayoutState } from './persistence.js';
 import { createSessionStore, loadSession, type SessionStore, saveSession } from './session.js';

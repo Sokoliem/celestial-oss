@@ -1,5 +1,5 @@
-import { color, style } from '@celestial/corona';
-import { column, computed, empty, type ScrollNode, type Signal, scroll, signal, text } from '@celestial/nebula';
+import { color, style } from '@celestial-tui/corona';
+import { column, computed, empty, type ScrollNode, type Signal, scroll, signal, text } from '@celestial-tui/nebula';
 import { createMarkdownStream } from './stream.js';
 import { defaultTheme } from './theme.js';
 import type { MarkdownTheme, RenderOptions } from './types.js';

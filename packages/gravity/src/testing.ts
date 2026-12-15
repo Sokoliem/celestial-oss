@@ -1,13 +1,13 @@
 /**
- * Shared test helpers for `@celestial/gravity` consumers and contributors.
- * Imported via the secondary entry: `import {...} from '@celestial/gravity/testing'`.
+ * Shared test helpers for `@celestial-tui/gravity` consumers and contributors.
+ * Imported via the secondary entry: `import {...} from '@celestial-tui/gravity/testing'`.
  *
  * These wrap patterns that surfaced across multiple test files in the
  * package — keep them dependency-light and side-effect-free so they can be
  * pulled into downstream packages' tests as well.
  */
 
-import type { ComponentRenderContext, VNode } from '@celestial/nebula';
+import type { ComponentRenderContext, VNode } from '@celestial-tui/nebula';
 import type { SplitterController } from './splitter-controller-types.js';
 import type { ScrollController } from './virtual-list.js';
 
@@ -74,7 +74,7 @@ export interface SplitterDragOptions<TId extends string> {
 
 /**
  * Simulate a host-driven drag on a splitter handle. Mirrors how a real host
- * wires `resizeHandleUpdate` from `@celestial/nexus`: compute the new leading
+ * wires `resizeHandleUpdate` from `@celestial-tui/nexus`: compute the new leading
  * width, divide by the axis size, and feed that ratio to `setWeight`.
  *
  * Splitter is render-pure; this helper documents the contract that real

@@ -16,7 +16,7 @@ import {
   buildAutomationSnapshot,
   type CellGrid,
   layout,
-} from '@celestial/core/nebula';
+} from '@celestial-tui/core/nebula';
 import { fireKey, fireMouse } from './events.js';
 import { gridToPlainLines } from './internal/grid-text.js';
 import { MockTerminal, type MockTerminalOptions } from './mock-terminal.js';

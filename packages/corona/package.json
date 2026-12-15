@@ -1,5 +1,5 @@
 {
-  "name": "@celestial/corona",
+  "name": "@celestial-tui/corona",
   "version": "0.1.0-preview.2",
   "description": "Colors, styling, borders, gradients, themes, logging, and spinners for the Celestial TUI ecosystem",
   "keywords": [
@@ -49,7 +49,7 @@
     "clean": "rm -rf dist"
   },
   "dependencies": {
-    "@celestial/atlas": "workspace:*"
+    "@celestial-tui/atlas": "workspace:*"
   },
   "devDependencies": {
     "tsup": "^8.3.0",

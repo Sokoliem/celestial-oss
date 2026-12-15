@@ -2,7 +2,7 @@
  * Extracted from ../vdom.ts. Behavior-preserving split.
  */
 
-import { sanitizeHyperlink, sanitizeSgr, sanitizeTerminalText } from '@celestial/corona';
+import { sanitizeHyperlink, sanitizeSgr, sanitizeTerminalText } from '@celestial-tui/corona';
 import type { Cell, CellGrid } from './cells.js';
 import type { ResolvedStyleAttrs, StyleAttrs } from './style.js';
 

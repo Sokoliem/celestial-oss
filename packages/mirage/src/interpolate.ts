@@ -1,4 +1,4 @@
-import { type Color, color as coronaColor } from '@celestial/corona';
+import { type Color, color as coronaColor } from '@celestial-tui/corona';
 import { clamp, finiteNumber } from './validation.js';
 
 /**
@@ -90,7 +90,7 @@ export function interpolateOKLCH(l1: number, c1: number, h1: number, l2: number,
  * Interpolate between two Colors, returning a new Color.
  * Uses OKLAB linear interpolation for perceptually uniform results.
  *
- * Delegates to `color.lerp` from @celestial/corona.
+ * Delegates to `color.lerp` from @celestial-tui/corona.
  */
 export function interpolateColor(from: Color, to: Color, ratio: number): Color {
   return coronaColor.lerp(from, to, clamp(ratio, 0, 1, 0));

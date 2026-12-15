@@ -16,9 +16,9 @@
  * @experimental — Stability per ADR 0003.
  */
 
-import type { Color, SemanticTheme, ThemeInput, TokenContract, TypographyToken } from '@celestial/corona';
-import { resolveElevationBorder, style } from '@celestial/corona';
-import { box, Cmd, column, event, type Msg, Sub, setVNodeMeta, type ThemeContext, text, type VNode } from '@celestial/nebula';
+import type { Color, SemanticTheme, ThemeInput, TokenContract, TypographyToken } from '@celestial-tui/corona';
+import { resolveElevationBorder, style } from '@celestial-tui/corona';
+import { box, Cmd, column, event, type Msg, Sub, setVNodeMeta, type ThemeContext, text, type VNode } from '@celestial-tui/nebula';
 import { nonNegativeInteger, positiveInteger } from './internal.js';
 import { broadcastSurfacePanic, surfaceContractSubs } from './surface-container.js';
 import { applyTypography, resolveTheme, useTokens } from './theme.js';

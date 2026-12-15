@@ -1,5 +1,5 @@
-import { defaultTheme } from '@celestial/core/corona';
-import type { BoxNode, ColumnNode, EventNode, FlexNode, RowNode, VNode } from '@celestial/core/nebula';
+import { defaultTheme } from '@celestial-tui/core/corona';
+import type { BoxNode, ColumnNode, EventNode, FlexNode, RowNode, VNode } from '@celestial-tui/core/nebula';
 import { describe, expect, it } from 'vitest';
 import {
   applySnapZone,

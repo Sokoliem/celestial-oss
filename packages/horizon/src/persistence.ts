@@ -16,7 +16,7 @@ import type { WorkspaceDescriptor, WorkspaceModel } from './workspace.js';
 
 // We define a compatible PersistenceConfig type locally because nebula
 // does not export it from its public index.ts barrel. This matches the
-// shape in @celestial/core/nebula/src/persistence.ts.
+// shape in @celestial-tui/core/nebula/src/persistence.ts.
 /**
  * Storage is caller-owned — layouts serialize to and from strings and this
  * module never touches the filesystem. (A `storagePath` field used to be

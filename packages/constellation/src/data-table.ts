@@ -1,5 +1,5 @@
-import { selectListRange } from '@celestial/core';
-import type { Color, SemanticTheme, StateToken, TableTheme, ThemeInput, TokenContract, TypographyToken } from '@celestial/core/corona';
+import { selectListRange } from '@celestial-tui/core';
+import type { Color, SemanticTheme, StateToken, TableTheme, ThemeInput, TokenContract, TypographyToken } from '@celestial-tui/core/corona';
 import {
   alignmentForType,
   autoSizeColumns,
@@ -8,10 +8,10 @@ import {
   ensureReadableColor,
   formatCell as coronaFormatCell,
   style,
-} from '@celestial/core/corona';
-import type { Msg, ThemeContext, VNode } from '@celestial/core/nebula';
-import { box, Cmd, column, event, row, Sub, setVNodeMeta, text } from '@celestial/core/nebula';
-import { padCellText } from '@celestial/rosetta';
+} from '@celestial-tui/core/corona';
+import type { Msg, ThemeContext, VNode } from '@celestial-tui/core/nebula';
+import { box, Cmd, column, event, row, Sub, setVNodeMeta, text } from '@celestial-tui/core/nebula';
+import { padCellText } from '@celestial-tui/rosetta';
 import { generateFocusGroupId } from './focus-group.js';
 import { boundedInteger, MAX_RENDER_CELLS, positiveInteger, wheelDirection } from './internal.js';
 import { applyState, applyTypography, useTokens } from './theme.js';

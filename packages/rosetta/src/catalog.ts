@@ -1,5 +1,5 @@
 /**
- * @celestial/rosetta — Reactive message catalog helpers.
+ * @celestial-tui/rosetta — Reactive message catalog helpers.
  *
  * Provides a tiny observable store for locale message catalogs so apps
  * can swap translations at runtime and trigger a re-render.

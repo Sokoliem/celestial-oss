@@ -3,7 +3,7 @@
 - Status: Accepted
 - Date: 2026-07-27
 - Donor reference: `celestial@d2d23c79d14aba1e7214cf9c459d40dd06cdf328`
-- Public package: `@celestial/ui`
+- Public package: `@celestial-tui/ui`
 
 ## Context
 
@@ -73,7 +73,7 @@ state without improving the core scrolling contract.
 
 ## Consequences and gates
 
-- `@celestial/ui` grows by two builders and receives a minor changeset.
+- `@celestial-tui/ui` grows by two builders and receives a minor changeset.
 - The Flight Deck data-structures page must demonstrate both builders through
   public APIs and expose live offset/selection receipts.
 - Unit tests must cover non-finite and oversized geometry, empty and

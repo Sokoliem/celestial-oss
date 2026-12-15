@@ -1,5 +1,5 @@
 import { fileURLToPath } from 'node:url';
-import { createPtyHarness } from '@celestial/test/pty';
+import { createPtyHarness } from '@celestial-tui/test/pty';
 import { describe, expect, it } from 'vitest';
 
 describe('Celestial Flight Deck PTY', () => {
@@ -35,7 +35,7 @@ describe('Celestial Flight Deck PTY', () => {
       harness.write('l');
       await harness.waitForText('Locale scope |');
       harness.write('g');
-      await harness.waitForText('@celestial/atlas');
+      await harness.waitForText('@celestial-tui/atlas');
       harness.write('2');
       await harness.waitForText('Run headless checks');
       harness.write(']');

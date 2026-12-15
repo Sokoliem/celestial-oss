@@ -13,8 +13,8 @@ import type {
   KeyEvent,
   KeyModifiers,
   ResolvedAction,
-  Sub as Subscription, TaskState, TaskStatus } from '@celestial/core/nebula';
-import { isActionRegistry, resolveAction, Sub, subKind } from '@celestial/core/nebula';
+  Sub as Subscription, TaskState, TaskStatus } from '@celestial-tui/core/nebula';
+import { isActionRegistry, resolveAction, Sub, subKind } from '@celestial-tui/core/nebula';
 import {
   actionCommands,
   actionKeyBindings,

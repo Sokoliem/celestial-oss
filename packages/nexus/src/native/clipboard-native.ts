@@ -1,5 +1,5 @@
 /**
- * Native clipboard shell-out for `@celestial/nexus/native`.
+ * Native clipboard shell-out for `@celestial-tui/nexus/native`.
  *
  * Ported from `apps/claude-wrapper/src/native-clipboard.ts` (the PRD-cited
  * baseline implementation) with:

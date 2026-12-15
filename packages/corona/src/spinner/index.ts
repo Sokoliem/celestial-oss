@@ -1,15 +1,15 @@
 /**
- * Spinner engine for @celestial/corona.
+ * Spinner engine for @celestial-tui/corona.
  *
  * Two APIs:
  *
  * 1. Pure functions (framework authors):
- *    import { resolve, renderAt, spinners } from '@celestial/corona';
+ *    import { resolve, renderAt, spinners } from '@celestial-tui/corona';
  *    const s = resolve(spinners.dots);
  *    console.log(renderAt(s, elapsed));
  *
  * 2. Convenience runner (CLI apps):
- *    import { createSpinner } from '@celestial/corona';
+ *    import { createSpinner } from '@celestial-tui/corona';
  *    const s = createSpinner('dots', { text: 'Loading...' });
  *    s.start();
  *    s.succeed('Done!');

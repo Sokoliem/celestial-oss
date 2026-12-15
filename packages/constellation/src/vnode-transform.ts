@@ -1,4 +1,4 @@
-import type { VNode } from '@celestial/core/nebula';
+import type { VNode } from '@celestial-tui/core/nebula';
 
 /**
  * Transform a VNode tree without dropping deferred or layered descendants.

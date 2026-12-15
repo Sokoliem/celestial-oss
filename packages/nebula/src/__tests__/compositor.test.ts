@@ -1,4 +1,4 @@
-import { color, style as coronaStyle } from '@celestial/corona';
+import { color, style as coronaStyle } from '@celestial-tui/corona';
 import { describe, expect, it } from 'vitest';
 import { createCompositor } from '../compositor.js';
 import { overlay, text } from '../elements.js';

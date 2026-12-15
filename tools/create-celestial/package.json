@@ -53,9 +53,9 @@
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
   },
   "devDependencies": {
-    "@celestial/core": "workspace:*",
-    "@celestial/test": "workspace:*",
-    "@celestial/ui": "workspace:*",
+    "@celestial-tui/core": "workspace:*",
+    "@celestial-tui/test": "workspace:*",
+    "@celestial-tui/ui": "workspace:*",
     "@types/node": "^25.5.0",
     "tsup": "^8.3.0",
     "typescript": "^5.9.3",

@@ -317,14 +317,14 @@ export interface RenderOptions {
   onCopy?: (info: { code: string; language: string }) => void;
   /**
    * Highlight theme name (e.g. `'monokai'`, `'github'`) or full theme
-   * object forwarded to `@celestial/spectrum`. Defaults to spectrum's
+   * object forwarded to `@celestial-tui/spectrum`. Defaults to spectrum's
    * built-in default when unset.
    *
    * Typed as `unknown` here so this types module stays free of a
    * spectrum import; the renderer narrows it via spectrum's signature.
    */
   highlightTheme?: unknown;
-  /** Enable bidi/RTL reordering via @celestial/rosetta */
+  /** Enable bidi/RTL reordering via @celestial-tui/rosetta */
   bidi?: boolean;
   /** Search matches whose containing blocks should receive the mark style. */
   searchHighlights?: readonly MarkdownSearchMatch[];

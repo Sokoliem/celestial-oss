@@ -1,4 +1,4 @@
-import type { EasingFn } from '@celestial/aurora';
+import type { EasingFn } from '@celestial-tui/aurora';
 
 export function finiteNumber(value: number | undefined, fallback: number): number {
   return value !== undefined && Number.isFinite(value) ? value : fallback;

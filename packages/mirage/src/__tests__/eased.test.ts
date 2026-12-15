@@ -1,5 +1,5 @@
-import { easing } from '@celestial/aurora';
-import { color } from '@celestial/corona';
+import { easing } from '@celestial-tui/aurora';
+import { color } from '@celestial-tui/corona';
 import { describe, expect, it } from 'vitest';
 import { animatedGradient, easedBreathe, easedColorCycle, easedShimmer } from '../eased.js';
 

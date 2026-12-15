@@ -17,8 +17,8 @@ function makeColor(r: number, g: number, b: number) {
   };
 }
 
-vi.mock('@celestial/corona', async (importOriginal) => {
-  const actual = await importOriginal<typeof import('@celestial/corona')>();
+vi.mock('@celestial-tui/corona', async (importOriginal) => {
+  const actual = await importOriginal<typeof import('@celestial-tui/corona')>();
   const rgb = (r: number, g: number, b: number) => makeColor(r, g, b);
   return {
     ...actual,
@@ -51,7 +51,7 @@ vi.mock('@celestial/corona', async (importOriginal) => {
 const { spotlight } = await import('../spotlight.js');
 const { stencil } = await import('../stencil.js');
 const { underlineWave } = await import('../underline-wave.js');
-const { color } = await import('@celestial/corona');
+const { color } = await import('@celestial-tui/corona');
 
 function stripAnsi(value: string): string {
   // eslint-disable-next-line no-control-regex

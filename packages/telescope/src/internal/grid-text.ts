@@ -1,5 +1,5 @@
-import type { CellGrid } from '@celestial/core/nebula';
-import { visualWidth } from '@celestial/core/corona';
+import type { CellGrid } from '@celestial-tui/core/nebula';
+import { visualWidth } from '@celestial-tui/core/corona';
 
 export function gridToPlainLines(grid: CellGrid): string[] {
   const lines: string[] = [];

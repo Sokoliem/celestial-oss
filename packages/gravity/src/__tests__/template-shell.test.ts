@@ -1,4 +1,4 @@
-import type { BoxNode, ColumnNode, RowNode, VNode } from '@celestial/nebula';
+import type { BoxNode, ColumnNode, RowNode, VNode } from '@celestial-tui/nebula';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { analyzeGrid } from '../grid.js';
 import { gridItem, parseTemplate, setTerminalSize, templateShell } from '../index.js';

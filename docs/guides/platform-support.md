@@ -15,7 +15,7 @@ Node.js 22 or newer is required everywhere.
 
 ## Terminal capabilities
 
-Atlas (`@celestial/atlas`) produces an immutable capability snapshot at
+Atlas (`@celestial-tui/atlas`) produces an immutable capability snapshot at
 startup: color level, Unicode level, mouse, bracketed paste, focus events,
 kitty keyboard, image protocols, synchronized output, performance class, and
 the user's reduced-motion preference. The framework consumes it through
@@ -37,7 +37,7 @@ policy helpers rather than per-app guessing.
   layout, borders, and interaction still work.
 - `TERM=dumb` → color `none`, mouse/paste/focus protocols disabled.
 - `CI=true` does not change rendering; apps decide their own CI behavior.
-  `@celestial/test` exists for headless runs.
+  `@celestial-tui/test` exists for headless runs.
 - `FORCE_COLOR` is intentionally not an override for capability policy;
   styling honors the detected level.
 

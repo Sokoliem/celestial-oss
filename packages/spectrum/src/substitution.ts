@@ -1,5 +1,5 @@
-import { color, style } from '@celestial/corona';
-import { text, type VNode } from '@celestial/nebula';
+import { color, style } from '@celestial-tui/corona';
+import { text, type VNode } from '@celestial-tui/nebula';
 import { registerLanguage } from './grammars.js';
 import { substitutionGrammar } from './substitution-grammar.js';
 import type { LanguageGrammar } from './types.js';

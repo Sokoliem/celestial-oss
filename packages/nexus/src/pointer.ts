@@ -1,6 +1,6 @@
 // ─── Types ───────────────────────────────────────────────────────────────
 
-import { isPointerCursor, type PointerCursor } from '@celestial/nebula';
+import { isPointerCursor, type PointerCursor } from '@celestial-tui/nebula';
 import type { HitRegion } from './hitmap.js';
 
 export type CursorType = PointerCursor;

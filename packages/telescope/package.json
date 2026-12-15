@@ -1,5 +1,5 @@
 {
-  "name": "@celestial/test",
+  "name": "@celestial-tui/test",
   "version": "0.1.0-preview.2",
   "description": "Headless and PTY testing utilities for Celestial terminal applications",
   "keywords": [
@@ -61,7 +61,7 @@
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
   },
   "dependencies": {
-    "@celestial/core": "workspace:*"
+    "@celestial-tui/core": "workspace:*"
   },
   "peerDependencies": {
     "node-pty": ">=1.1.0 <2",

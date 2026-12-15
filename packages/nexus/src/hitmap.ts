@@ -1,4 +1,4 @@
-import type { PointerCursor } from '@celestial/nebula';
+import type { PointerCursor } from '@celestial-tui/nebula';
 
 export interface HitRegion<M> {
   x: number;

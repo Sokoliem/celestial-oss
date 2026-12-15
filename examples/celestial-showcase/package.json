@@ -1,5 +1,5 @@
 {
-  "name": "@celestial/demo-showcase",
+  "name": "@celestial-tui/demo-showcase",
   "version": "0.0.1-preview.0",
   "private": true,
   "description": "Flagship Celestial open-source preview capability showcase",
@@ -13,20 +13,20 @@
     "test:pty": "vitest run src/__tests__/pty.test.ts"
   },
   "dependencies": {
-    "@celestial/compass": "workspace:*",
-    "@celestial/core": "workspace:*",
-    "@celestial/horizon": "workspace:*",
-    "@celestial/mirage": "workspace:*",
-    "@celestial/nova": "workspace:*",
-    "@celestial/orbit": "workspace:*",
-    "@celestial/pulsar": "workspace:*",
-    "@celestial/rosetta": "workspace:*",
-    "@celestial/spectrum": "workspace:*",
-    "@celestial/stellar": "workspace:*",
-    "@celestial/ui": "workspace:*"
+    "@celestial-tui/compass": "workspace:*",
+    "@celestial-tui/core": "workspace:*",
+    "@celestial-tui/horizon": "workspace:*",
+    "@celestial-tui/mirage": "workspace:*",
+    "@celestial-tui/nova": "workspace:*",
+    "@celestial-tui/orbit": "workspace:*",
+    "@celestial-tui/pulsar": "workspace:*",
+    "@celestial-tui/rosetta": "workspace:*",
+    "@celestial-tui/spectrum": "workspace:*",
+    "@celestial-tui/stellar": "workspace:*",
+    "@celestial-tui/ui": "workspace:*"
   },
   "devDependencies": {
-    "@celestial/test": "workspace:*",
+    "@celestial-tui/test": "workspace:*",
     "@types/node": "^25.5.0",
     "tsup": "^8.3.0",
     "tsx": "^4.0.0",

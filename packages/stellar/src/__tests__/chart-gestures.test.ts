@@ -1,4 +1,4 @@
-import { HitMap } from '@celestial/nexus';
+import { HitMap } from '@celestial-tui/nexus';
 import { describe, expect, it } from 'vitest';
 import {
   type ChartCoordinateMap,

@@ -1,4 +1,4 @@
-import { createTestApp, type TestAppHandle } from '@celestial/test';
+import { createTestApp, type TestAppHandle } from '@celestial-tui/test';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { createApiInspectorApp, type ApiInspectorModel, type ApiInspectorMsg } from '../app.js';
 import { createApiRuntime, type ApiResponse, type ApiRuntime } from '../server.js';

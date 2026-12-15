@@ -6,10 +6,10 @@
  * geometry or descriptions.
  */
 
-import type { Color, SemanticTheme, ThemeInput, TokenContract, TypographyToken } from '@celestial/corona';
-import { color, ensureReadableColor, hexToRgb as coronaHexToRgb, rgbToHex as coronaRgbToHex, style } from '@celestial/corona';
-import type { Msg, ThemeContext, VNode } from '@celestial/nebula';
-import { Cmd, column, event, row, Sub, text } from '@celestial/nebula';
+import type { Color, SemanticTheme, ThemeInput, TokenContract, TypographyToken } from '@celestial-tui/corona';
+import { color, ensureReadableColor, hexToRgb as coronaHexToRgb, rgbToHex as coronaRgbToHex, style } from '@celestial-tui/corona';
+import type { Msg, ThemeContext, VNode } from '@celestial-tui/nebula';
+import { Cmd, column, event, row, Sub, text } from '@celestial-tui/nebula';
 import { generateFocusGroupId } from './focus-group.js';
 import { boundedInteger, clampRange, finiteNumber } from './internal.js';
 import { useTokens } from './theme.js';

@@ -1,5 +1,5 @@
 /**
- * @celestial/rosetta — Type definitions for i18n, RTL, and bidi text support.
+ * @celestial-tui/rosetta — Type definitions for i18n, RTL, and bidi text support.
  */
 
 /** Text flow direction. */

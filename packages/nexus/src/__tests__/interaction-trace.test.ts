@@ -1,4 +1,4 @@
-import type { HitRegionInfo } from '@celestial/nebula';
+import type { HitRegionInfo } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import { createInteractionTraceRecorder, recordInteractionTrace, recordRegionRouteTrace } from '../interaction-trace.js';
 import { createRegionRouter } from '../region-router.js';

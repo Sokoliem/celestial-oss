@@ -6,7 +6,7 @@
  * layouts: equal columns, equal rows, and grids.
  */
 
-import type { VNode } from '@celestial/core/nebula';
+import type { VNode } from '@celestial-tui/core/nebula';
 import { splitPane } from './split.js';
 
 /** A tiling layout is either a leaf (content) or a binary split */

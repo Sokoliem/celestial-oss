@@ -7,9 +7,9 @@
  * - Sextant: 2×3 blocks per cell using U+1FB00-U+1FB3B. Gap-free solid fills
  *   with slightly lower vertical resolution.
  */
-import type { Color } from '@celestial/corona';
-import type { VNode } from '@celestial/nebula';
-import { column, text as textNode } from '@celestial/nebula';
+import type { Color } from '@celestial-tui/corona';
+import type { VNode } from '@celestial-tui/nebula';
+import { column, text as textNode } from '@celestial-tui/nebula';
 import { type CanvasMode, type CellCodec, getCodec } from './codec.js';
 import { ColorMap } from './color-map.js';
 import { drawCircle, drawCircleCorrect, drawLine, drawRect, drawText, fillCircle, fillCircleCorrect, fillRect } from './draw.js';

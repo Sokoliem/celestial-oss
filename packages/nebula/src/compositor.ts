@@ -6,7 +6,7 @@
  * Aurora tween or spring animations.
  */
 
-import { type Animation, type EasingFn, spring, tween } from '@celestial/aurora';
+import { type Animation, type EasingFn, spring, tween } from '@celestial-tui/aurora';
 import type { LayoutEntry, LayoutPlan, LayoutRect } from './vdom.js';
 
 export interface LayoutTransitionConfig {

@@ -9,11 +9,11 @@ export default defineConfig({
   },
   resolve: {
     alias: {
-      '@celestial/ui': path.join(repoPackagesRoot, 'constellation/src/index.ts'),
-      '@celestial/corona': path.join(repoPackagesRoot, 'corona/src/index.ts'),
-      '@celestial/nebula': path.join(repoPackagesRoot, 'nebula/src/index.ts'),
-      '@celestial/nexus': path.join(repoPackagesRoot, 'nexus/src/index.ts'),
-      '@celestial/rosetta': path.join(repoPackagesRoot, 'rosetta/src/index.ts'),
+      '@celestial-tui/ui': path.join(repoPackagesRoot, 'constellation/src/index.ts'),
+      '@celestial-tui/corona': path.join(repoPackagesRoot, 'corona/src/index.ts'),
+      '@celestial-tui/nebula': path.join(repoPackagesRoot, 'nebula/src/index.ts'),
+      '@celestial-tui/nexus': path.join(repoPackagesRoot, 'nexus/src/index.ts'),
+      '@celestial-tui/rosetta': path.join(repoPackagesRoot, 'rosetta/src/index.ts'),
     },
   },
 });

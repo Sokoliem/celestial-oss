@@ -1,5 +1,5 @@
 // Preview data comes from docs-site/previews.js, which docs-site/generate.mjs
-// regenerates from the real built @celestial packages. The terminal panes are
+// regenerates from the real built @celestial-tui packages. The terminal panes are
 // actual framework renders; the snippets are the typechecked files in
 // docs-site/snippets/. Nothing here is hand-drawn markup.
 const PREVIEWS = window.CELESTIAL_PREVIEWS ?? {};

@@ -1,5 +1,5 @@
-import { type Color, createTheme, resolveComponentTokens, style, type ThemeInput, type TokenContract, truncate, visualWidth } from '@celestial/core/corona';
-import { box, column, empty, event, focus, row, type ThemeContext, text, type VNode } from '@celestial/core/nebula';
+import { type Color, createTheme, resolveComponentTokens, style, type ThemeInput, type TokenContract, truncate, visualWidth } from '@celestial-tui/core/corona';
+import { box, column, empty, event, focus, row, type ThemeContext, text, type VNode } from '@celestial-tui/core/nebula';
 import { isSafeRecordKey, positiveInteger } from './internal.js';
 import { encodeWindowEventId, getMinimizedWindows, type ManagedWindow, type WindowManager } from './windows.js';
 

@@ -1,4 +1,4 @@
-import type { HitRegionInfo } from '@celestial/nebula';
+import type { HitRegionInfo } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import { createRegionRouter, resolveRegionHandler } from '../region-router.js';
 

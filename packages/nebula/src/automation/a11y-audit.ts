@@ -1,4 +1,4 @@
-import { color } from '@celestial/corona';
+import { color } from '@celestial-tui/corona';
 import { isInteractive } from '../a11y.js';
 import { parseAnsiToRgb } from '../shader.js';
 import { parseAnsiLine } from '../vdom/paint.js';

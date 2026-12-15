@@ -1,4 +1,4 @@
-import { getVNodeMeta, setVNodeMeta, type VNode, type VNodeMeta } from '@celestial/core/nebula';
+import { getVNodeMeta, setVNodeMeta, type VNode, type VNodeMeta } from '@celestial-tui/core/nebula';
 
 export type { VNodeMeta };
 

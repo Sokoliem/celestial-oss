@@ -114,7 +114,7 @@ const componentBuilders = [
 
 const excludedBuilders = ['fileExplorer', 'markdownViewer', 'terminal', 'kanbanBoard', 'imageViewer', 'notificationCenter'] as const;
 
-describe('@celestial/ui preview surface', () => {
+describe('@celestial-tui/ui preview surface', () => {
   it('exports the curated 49 component builders', () => {
     expect(componentBuilders).toHaveLength(49);
     for (const builder of componentBuilders) expect(builder).toBeTypeOf('function');

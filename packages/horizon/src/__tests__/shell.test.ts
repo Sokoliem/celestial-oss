@@ -1,4 +1,4 @@
-import { Cmd } from '@celestial/core/nebula';
+import { Cmd } from '@celestial-tui/core/nebula';
 import { describe, expect, it } from 'vitest';
 import { createShellModel, getRegion, type ShellMsg, type ShellUpdaters, shellUpdate } from '../shell.js';
 

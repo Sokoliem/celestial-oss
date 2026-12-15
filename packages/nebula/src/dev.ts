@@ -194,7 +194,7 @@ export function withStateRecovery<Model, M>(init: () => [Model, Cmd<M>]): () => 
  * safe to include in production builds.
  *
  * ```ts
- * import { devPlugin, withPlugins, withStateRecovery } from '@celestial/nebula';
+ * import { devPlugin, withPlugins, withStateRecovery } from '@celestial-tui/nebula';
  *
  * const config = withPlugins(myApp, [
  *   devPlugin({ watch: ['./src'] }),

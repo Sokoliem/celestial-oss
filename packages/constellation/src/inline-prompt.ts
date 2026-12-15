@@ -4,12 +4,12 @@
  * scrollback history is preserved when the prompt finishes.
  *
  * These are for standalone CLI flows. For prompts inside a running Celestial
- * app, use the form and wizard builders from `@celestial/orbit` instead —
+ * app, use the form and wizard builders from `@celestial-tui/orbit` instead —
  * opening a raw inline prompt over a live app would fight its renderer.
  */
 
 import process from 'node:process';
-import { color, style } from '@celestial/core/corona';
+import { color, style } from '@celestial-tui/core/corona';
 import {
   type AppConfig,
   type AppHandle,
@@ -19,9 +19,9 @@ import {
   row,
   Sub,
   text,
-} from '@celestial/core/nebula';
-import type { KeyEvent } from '@celestial/core/nebula';
-import { graphemeLength, graphemeSlice } from '@celestial/rosetta';
+} from '@celestial-tui/core/nebula';
+import type { KeyEvent } from '@celestial-tui/core/nebula';
+import { graphemeLength, graphemeSlice } from '@celestial-tui/rosetta';
 
 /** Rejection reason when a prompt is cancelled with Escape or Ctrl+C. */
 export class PromptCancelledError extends Error {
@@ -78,7 +78,7 @@ function isNonInteractive(): boolean {
  * headless-testing seam.
  */
 export interface InlinePromptAdvancedOptions {
-  terminal?: import('@celestial/core/nebula').TerminalBackend;
+  terminal?: import('@celestial-tui/core/nebula').TerminalBackend;
 }
 
 /**

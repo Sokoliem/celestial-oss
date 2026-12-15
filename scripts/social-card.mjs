@@ -13,8 +13,8 @@ import { writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { PNG } from 'pngjs';
-import { planLayout, rasterize } from '@celestial/core/nebula';
-import { createTestApp } from '@celestial/test';
+import { planLayout, rasterize } from '@celestial-tui/core/nebula';
+import { createTestApp } from '@celestial-tui/test';
 import { createCelestialShowcaseApp } from '../examples/celestial-showcase/src/app.js';
 import { createCanvas, drawText, fillRect, hexToRgb, rasterizeFrame } from './lib/terminal-raster.mjs';
 

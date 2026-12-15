@@ -5,9 +5,9 @@
  * Includes a semantic theme bridge for corona SemanticTheme integration.
  */
 
-import type { SemanticTheme } from '@celestial/corona';
-import { applyVariant, color, defaultTheme as defaultSemanticTheme, diffTokens, lightVariant, resolveDomainTokens, style } from '@celestial/corona';
-import { measureTextWidth, truncateText } from '@celestial/rosetta';
+import type { SemanticTheme } from '@celestial-tui/corona';
+import { applyVariant, color, defaultTheme as defaultSemanticTheme, diffTokens, lightVariant, resolveDomainTokens, style } from '@celestial-tui/corona';
+import { measureTextWidth, truncateText } from '@celestial-tui/rosetta';
 import { markdownGlyph } from './markdown-glyphs.js';
 import type { AdmonitionKind, MarkdownTheme } from './types.js';
 

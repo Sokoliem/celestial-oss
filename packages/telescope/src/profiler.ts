@@ -7,5 +7,5 @@
  *   const wrapped = profilerPlugin(profiler).wrap(config);
  */
 
-export type { FrameProfile, Profiler, ProfilerOptions, ProfilerStats, ProfileSample, RenderTracer, RenderTraceSpan } from '@celestial/core/nebula';
-export { createProfiler, createRenderTracer, measureDiff, measureLayout, measureRender, profilerPlugin } from '@celestial/core/nebula';
+export type { FrameProfile, Profiler, ProfilerOptions, ProfilerStats, ProfileSample, RenderTracer, RenderTraceSpan } from '@celestial-tui/core/nebula';
+export { createProfiler, createRenderTracer, measureDiff, measureLayout, measureRender, profilerPlugin } from '@celestial-tui/core/nebula';

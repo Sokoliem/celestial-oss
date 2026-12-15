@@ -18,8 +18,8 @@
  *   const frame = tx.render('old view', 'new view');
  */
 
-import type { SpringConfig, SpringPreset } from '@celestial/aurora';
-import { spring as createSpring, type SpringAnimation } from '@celestial/aurora';
+import type { SpringConfig, SpringPreset } from '@celestial-tui/aurora';
+import { spring as createSpring, type SpringAnimation } from '@celestial-tui/aurora';
 import { type MotionPreference, shouldReduceMotion } from './motion.js';
 import { applyStrategy } from './strategies/dispatch.js';
 import type { FlipAxis } from './strategies/flip.js';

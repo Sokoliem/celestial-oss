@@ -1,6 +1,6 @@
 /** Render validated JSON chart fences through the public Stellar package. */
 
-import { chart } from '@celestial/stellar';
+import { chart } from '@celestial-tui/stellar';
 import type { FenceRenderContext } from '../types.js';
 import { wrapFenceBlock } from './layout.js';
 

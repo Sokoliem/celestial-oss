@@ -1,5 +1,5 @@
-import type { HitRegionInfo, MouseEventData, RegionIntent, RegionMetadata } from '@celestial/nebula';
-import { resolveMouseHandler } from '@celestial/nebula';
+import type { HitRegionInfo, MouseEventData, RegionIntent, RegionMetadata } from '@celestial-tui/nebula';
+import { resolveMouseHandler } from '@celestial-tui/nebula';
 
 export type RegionRoutePhase = 'capture' | 'target';
 

@@ -1,4 +1,4 @@
-import { createScreen, createTestApp, type TestAppHandle } from '@celestial/test';
+import { createScreen, createTestApp, type TestAppHandle } from '@celestial-tui/test';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { createHorizonWorkbenchApp, type HorizonWorkbenchModel, type HorizonWorkbenchMsg } from '../app.js';
 

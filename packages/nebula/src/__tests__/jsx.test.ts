@@ -1,4 +1,4 @@
-import { color, style } from '@celestial/corona';
+import { color, style } from '@celestial-tui/corona';
 import { describe, expect, it } from 'vitest';
 import {
   Badge,

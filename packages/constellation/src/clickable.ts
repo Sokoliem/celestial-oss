@@ -5,8 +5,8 @@
  * events and accessibility metadata so hosts do not have to wrap a visual in
  * a second, inconsistent event node.
  */
-import type { ThemeInput, Tone } from '@celestial/core/corona';
-import type { ThemeContext, VNode } from '@celestial/core/nebula';
+import type { ThemeInput, Tone } from '@celestial-tui/core/corona';
+import type { ThemeContext, VNode } from '@celestial-tui/core/nebula';
 import { actionControl, type ActionControlVariant } from './primitives.js';
 
 export type ButtonVariant = ActionControlVariant;

@@ -15,7 +15,7 @@ import {
   Sub,
   text,
   type VNode,
-} from '@celestial/core';
+} from '@celestial-tui/core';
 import {
   alert,
   badge,
@@ -32,7 +32,7 @@ import {
   textInput,
   type TextInputModel,
   type TextInputMsg,
-} from '@celestial/ui';
+} from '@celestial-tui/ui';
 import { createApiRuntime, type ApiRequest, type ApiResponse, type ApiRuntime, type ApiRuntimeEvent } from './server.js';
 
 export interface HistoryEntry {

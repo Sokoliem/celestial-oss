@@ -6,10 +6,10 @@
  * highlights the last tag, and a second Backspace removes it.
  */
 
-import type { Color, SemanticTheme, StateToken, ThemeInput, TokenContract, TypographyToken } from '@celestial/corona';
-import { ensureReadableColor, style, visualWidth } from '@celestial/corona';
-import type { KeyEvent, Msg, ThemeContext, VNode } from '@celestial/nebula';
-import { Cmd, event, focus, row, Sub, setVNodeMeta, text } from '@celestial/nebula';
+import type { Color, SemanticTheme, StateToken, ThemeInput, TokenContract, TypographyToken } from '@celestial-tui/corona';
+import { ensureReadableColor, style, visualWidth } from '@celestial-tui/corona';
+import type { KeyEvent, Msg, ThemeContext, VNode } from '@celestial-tui/nebula';
+import { Cmd, event, focus, row, Sub, setVNodeMeta, text } from '@celestial-tui/nebula';
 import { applySingleLineKey, graphemes, insertSingleLinePaste, replaceSelection } from './editable-text.js';
 import { generateFocusGroupId } from './focus-group.js';
 import { nonNegativeInteger } from './internal.js';

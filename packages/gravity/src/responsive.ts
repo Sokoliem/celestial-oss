@@ -1,4 +1,4 @@
-import type { BreakpointContext } from '@celestial/nebula';
+import type { BreakpointContext } from '@celestial-tui/nebula';
 import { DEFAULT_BREAKPOINT_THRESHOLDS, getBreakpointDefinition, getBreakpointOrder, normalizeBreakpointName, resolveBreakpointName } from './breakpoints.js';
 import { getTerminalSize } from './context.js';
 import { getActiveMediaContract, matchTier } from './media-contract.js';

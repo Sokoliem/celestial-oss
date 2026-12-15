@@ -11,7 +11,7 @@ cd my-app && pnpm install && pnpm dev
 Or add Celestial to an existing Node 22+ project:
 
 ```bash
-pnpm add @celestial/core@preview @celestial/ui@preview
+pnpm add @celestial-tui/core@preview @celestial-tui/ui@preview
 ```
 
 ## 1. The shape of every app
@@ -19,7 +19,7 @@ pnpm add @celestial/core@preview @celestial/ui@preview
 Celestial apps are state machines. Four functions describe everything:
 
 ```ts
-import { app, Cmd, column, Sub, text } from '@celestial/core';
+import { app, Cmd, column, Sub, text } from '@celestial-tui/core';
 
 app({
   init: () => [{ count: 0 }, Cmd.none()],
@@ -45,7 +45,7 @@ arrives as a message and flows through the same `update`.
 Compose `text`, `row`, `column`, and `box`:
 
 ```ts
-import { border, box, color, column, row, style, text } from '@celestial/core';
+import { border, box, color, column, row, style, text } from '@celestial-tui/core';
 
 const card = box(
   column(
@@ -58,7 +58,7 @@ const card = box(
 
 `box` accepts width/height (`Responsive<number>` — numbers or
 breakpoint-tiered values), `fit: 'content' | 'fill'`, and overflow policies.
-Flex and grid live in `column`/`row` and `@celestial/core/gravity`
+Flex and grid live in `column`/`row` and `@celestial-tui/core/gravity`
 (`flex`, `grid`, `responsive`) for breakpoint-driven layouts. Terminal cells
 are integer, half-open geometry — the framework clamps, never produces NaN or
 negative sizes.
@@ -79,7 +79,7 @@ Mouse interaction is element-scoped. Wrap a region with `event` and route its
 handler tags through `Sub.elementMouse`:
 
 ```ts
-import { event } from '@celestial/core';
+import { event } from '@celestial-tui/core';
 
 const clickable = event('save-button', text('[ Save ]'), { onClick: 'save' });
 
@@ -87,7 +87,7 @@ const clickable = event('save-button', text('[ Save ]'), { onClick: 'save' });
 Sub.elementMouse((e) => (e.handlerTag === 'save' ? { type: 'save' } : { type: 'noop' }))
 ```
 
-The curated builders in `@celestial/ui` (buttons, tables, modals, …) own this
+The curated builders in `@celestial-tui/ui` (buttons, tables, modals, …) own this
 wiring themselves — you thread their typed messages through your update
 instead. SGR 1006 mouse tracking is negotiated automatically; terminals
 without mouse support simply never emit these events, and keyboard fallbacks
@@ -116,11 +116,11 @@ for cancellable managed work.
 
 ```jsonc
 // tsconfig.json
-{ "compilerOptions": { "jsx": "react-jsx", "jsxImportSource": "@celestial/core" } }
+{ "compilerOptions": { "jsx": "react-jsx", "jsxImportSource": "@celestial-tui/core" } }
 ```
 
 ```tsx
-import { Box, Button, Text } from '@celestial/core/jsx';
+import { Box, Button, Text } from '@celestial-tui/core/jsx';
 
 const view = (model) => (
   <Box border="rounded" padding={1}>
@@ -135,11 +135,11 @@ See [ADR 0005](../decisions/0005-jsx-layer.md).
 
 ## 6. Components that own their state
 
-The 52 builders in `@celestial/ui` are descriptors with their own
+The 52 builders in `@celestial-tui/ui` are descriptors with their own
 `init`/`update`/`view`/`subscriptions`. Compose one per feature:
 
 ```ts
-import { checkbox, type CheckboxModel, type CheckboxMsg } from '@celestial/ui';
+import { checkbox, type CheckboxModel, type CheckboxMsg } from '@celestial-tui/ui';
 
 const headlessChecks = checkbox({ label: 'Run headless checks', checked: true });
 

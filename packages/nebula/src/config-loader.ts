@@ -6,7 +6,7 @@
  * variables, browser storage, or an in-memory test adapter.
  */
 
-import { segmentGraphemes } from '@celestial/rosetta';
+import { segmentGraphemes } from '@celestial-tui/rosetta';
 
 const UNSAFE_SINGLE_LINE_TEXT = /[\u0000-\u001f\u007f-\u009f\u061c\u200e\u200f\u2028-\u202e\u2066-\u2069\uD800-\uDFFF]/u;
 const UNSAFE_DIAGNOSTIC_TEXT =

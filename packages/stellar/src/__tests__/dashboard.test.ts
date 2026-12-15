@@ -1,4 +1,4 @@
-import { text as textNode } from '@celestial/nebula';
+import { text as textNode } from '@celestial-tui/nebula';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { type EmbeddedChart, embedChart } from '../chart-component.js';
 import {

@@ -139,8 +139,8 @@ jobs:
           cache: pnpm
 
       - run: pnpm install --frozen-lockfile
-      - run: pnpm exec turbo run build --filter=@celestial/nebula
-      - run: pnpm --filter @celestial/nebula exec vitest run --shard=${{ matrix.shard }}/2
+      - run: pnpm exec turbo run build --filter=@celestial-tui/nebula
+      - run: pnpm --filter @celestial-tui/nebula exec vitest run --shard=${{ matrix.shard }}/2
 
   pty-smoke:
     name: PTY smoke (${{ matrix.os }})
@@ -164,7 +164,7 @@ jobs:
           cache: pnpm
 
       - run: pnpm install --frozen-lockfile
-      - run: pnpm exec turbo run build --filter=@celestial/test
+      - run: pnpm exec turbo run build --filter=@celestial-tui/test
       - run: pnpm run demos:build
       - run: pnpm run preview:test:pty
       - run: pnpm run demos:test:pty

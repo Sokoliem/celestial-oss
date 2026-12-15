@@ -4,7 +4,7 @@
  * Register these via `options.fenceRenderers`:
  *
  *   ```ts
- *   import { mermaidFenceRenderer } from '@celestial/pulsar/fence-renderers';
+ *   import { mermaidFenceRenderer } from '@celestial-tui/pulsar/fence-renderers';
  *   markdown(source, {
  *     fenceRenderers: { mermaid: mermaidFenceRenderer },
  *   })

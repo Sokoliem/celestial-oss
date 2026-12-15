@@ -1,4 +1,4 @@
-import { easing } from '@celestial/aurora';
+import { easing } from '@celestial-tui/aurora';
 import { describe, expect, it } from 'vitest';
 import { animateBarChart, animateData, animateLineChart } from '../animate.js';
 import { chart } from '../chart.js';

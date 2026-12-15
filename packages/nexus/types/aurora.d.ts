@@ -1,4 +1,4 @@
-declare module '@celestial/aurora' {
+declare module '@celestial-tui/aurora' {
   export interface DecayAnimation {
     tick(now: number): void;
     value(): number;

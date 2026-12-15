@@ -18,7 +18,7 @@ import {
   shouldAnimate,
   text,
   type VNode,
-} from '@celestial/core';
+} from '@celestial-tui/core';
 import {
   createWindowManagerPointerState,
   createPip,
@@ -42,9 +42,9 @@ import {
   withFloatingWindows,
   withPip,
   workspaceUpdate,
-} from '@celestial/horizon';
-import type { ComponentDescriptor, MenuItem } from '@celestial/ui';
-import type { SemanticTheme } from '@celestial/core/corona';
+} from '@celestial-tui/horizon';
+import type { ComponentDescriptor, MenuItem } from '@celestial-tui/ui';
+import type { SemanticTheme } from '@celestial-tui/core/corona';
 import {
   badge,
   button,
@@ -56,7 +56,7 @@ import {
   interactiveRow,
   progressBar,
   themedRoot,
-} from '@celestial/ui';
+} from '@celestial-tui/ui';
 import {
   APP_SHELL_LAB_TASK_OWNER,
   appShellLabHasBlockingSurface,
@@ -869,7 +869,7 @@ export function createCelestialShowcaseApp(options: CelestialShowcaseOptions = {
       previousTier: viewportTier(nextSize.cols),
       evidence,
       completed: completedFromEvidence(evidence),
-      lastAction: 'Flight Deck initialized through @celestial/core.',
+      lastAction: 'Flight Deck initialized via the core facade.',
       corePage: 'foundations',
       localeIndex: 0,
       ledgerPage: 0,

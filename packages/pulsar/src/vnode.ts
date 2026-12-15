@@ -17,8 +17,8 @@
  * consumer needs to make markdown content interactive.
  */
 
-import type { ComponentRenderContext } from '@celestial/nebula';
-import { measureTextWidth, padCellText, truncateCellText } from '@celestial/rosetta';
+import type { ComponentRenderContext } from '@celestial-tui/nebula';
+import { measureTextWidth, padCellText, truncateCellText } from '@celestial-tui/rosetta';
 import { highlight } from './highlight.js';
 import { renderImage } from './image-render.js';
 import { createRenderContext } from './internal/context.js';

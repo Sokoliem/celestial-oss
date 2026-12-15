@@ -1,4 +1,4 @@
-import { column, flex, planLayout, text, type VNode } from '@celestial/core/nebula';
+import { column, flex, planLayout, text, type VNode } from '@celestial-tui/core/nebula';
 import { describe, expect, it } from 'vitest';
 import { floating } from '../stack.js';
 

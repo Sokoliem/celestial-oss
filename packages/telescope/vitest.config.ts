@@ -9,10 +9,10 @@ export default defineConfig({
   },
   resolve: {
     alias: {
-      '@celestial/aurora': path.join(repoPackagesRoot, 'aurora/src/index.ts'),
-      '@celestial/atlas': path.join(repoPackagesRoot, 'atlas/src/index.ts'),
-      '@celestial/corona': path.join(repoPackagesRoot, 'corona/src/index.ts'),
-      '@celestial/nebula': path.join(repoPackagesRoot, 'nebula/src/index.ts'),
+      '@celestial-tui/aurora': path.join(repoPackagesRoot, 'aurora/src/index.ts'),
+      '@celestial-tui/atlas': path.join(repoPackagesRoot, 'atlas/src/index.ts'),
+      '@celestial-tui/corona': path.join(repoPackagesRoot, 'corona/src/index.ts'),
+      '@celestial-tui/nebula': path.join(repoPackagesRoot, 'nebula/src/index.ts'),
     },
   },
 });

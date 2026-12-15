@@ -4,10 +4,10 @@
  * Provides both a semi-circular arc gauge and a horizontal bar gauge
  * to show a single value within a range.
  */
-import type { Color } from '@celestial/corona';
-import { cellWidth, color as coronaColor, sanitizeTerminalText, sliceCells, stripAnsi } from '@celestial/corona';
-import type { VNode } from '@celestial/nebula';
-import { column, text as textNode } from '@celestial/nebula';
+import type { Color } from '@celestial-tui/corona';
+import { cellWidth, color as coronaColor, sanitizeTerminalText, sliceCells, stripAnsi } from '@celestial-tui/corona';
+import type { VNode } from '@celestial-tui/nebula';
+import { column, text as textNode } from '@celestial-tui/nebula';
 import { type CanvasMode, canvas } from './canvas.js';
 import { boundedPositiveInteger, chartSize, finiteNumber, rangeRatio } from './validation.js';
 

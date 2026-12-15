@@ -1,4 +1,4 @@
-import type { CellShader, NeighborFn, ShaderCell, ShaderUniforms } from '@celestial/nebula';
+import type { CellShader, NeighborFn, ShaderCell, ShaderUniforms } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import { annotation, arrow, circle, highlight, InkLayer, pen, rect } from '../ink.js';
 

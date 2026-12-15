@@ -1,4 +1,4 @@
-/** @celestial/test — deterministic headless testing for Celestial TUIs. */
+/** @celestial-tui/test — deterministic headless testing for Celestial TUIs. */
 
 export { auditA11y } from './a11y-audit.js';
 export {

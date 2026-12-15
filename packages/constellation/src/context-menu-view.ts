@@ -31,9 +31,9 @@ import {
   type ThemeInput,
   type TokenContract,
   visualWidth,
-} from '@celestial/corona';
-import { stack } from '@celestial/gravity';
-import { box, event, overlay, row, text, type ThemeContext, type VNode } from '@celestial/nebula';
+} from '@celestial-tui/corona';
+import { stack } from '@celestial-tui/gravity';
+import { box, event, overlay, row, text, type ThemeContext, type VNode } from '@celestial-tui/nebula';
 import { type ContextMenuState, MAX_CONTEXT_MENU_ITEMS, type MenuItem } from './context-menu.js';
 import { nonNegativeInteger, positiveInteger } from './internal.js';
 import { resolveTheme, useTokens } from './theme.js';

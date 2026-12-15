@@ -1,4 +1,4 @@
-import type { LayoutRect } from '@celestial/core/nebula';
+import type { LayoutRect } from '@celestial-tui/core/nebula';
 
 export interface Rect {
   readonly x: number;

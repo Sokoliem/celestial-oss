@@ -32,7 +32,7 @@ Orbit's schema core currently supports these baseline field kinds:
 Use `validateArgSchema(...)` when accepting arbitrary JSON-like input:
 
 ```typescript
-import { validateArgSchema } from '@celestial/orbit';
+import { validateArgSchema } from '@celestial-tui/orbit';
 
 const result = validateArgSchema(schemaLikeValue);
 if (!result.success) {
@@ -45,7 +45,7 @@ if (!result.success) {
 Use `parseArgSchema(...)` when invalid schemas should fail fast:
 
 ```typescript
-import { parseArgSchema } from '@celestial/orbit';
+import { parseArgSchema } from '@celestial-tui/orbit';
 
 const schema = parseArgSchema(schemaLikeValue);
 ```
@@ -55,7 +55,7 @@ const schema = parseArgSchema(schemaLikeValue);
 Custom schema fields resolve through `FieldTypeRegistry` descriptors:
 
 ```typescript
-import { createFieldTypeRegistry } from '@celestial/orbit';
+import { createFieldTypeRegistry } from '@celestial-tui/orbit';
 
 const registry = createFieldTypeRegistry();
 
@@ -77,7 +77,7 @@ The renderer hook `renderInput(...)` is part of the descriptor shape already and
 `resolveForm(...)` produces the normalized values plus validation and prompt-template previews:
 
 ```typescript
-import { resolveForm } from '@celestial/orbit';
+import { resolveForm } from '@celestial-tui/orbit';
 
 const preview = resolveForm(schema, rawValues, {
   fieldTypeRegistry: registry,
@@ -98,7 +98,7 @@ console.log(preview.resolvedTemplate);
 The default store is in-memory, deduplicates by value, and keeps a bounded recency ring per key:
 
 ```typescript
-import { createInMemoryRecentValueStore } from '@celestial/orbit';
+import { createInMemoryRecentValueStore } from '@celestial-tui/orbit';
 
 const store = createInMemoryRecentValueStore();
 store.record('branch-history', 'main');

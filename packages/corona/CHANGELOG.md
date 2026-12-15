@@ -1,4 +1,4 @@
-# @celestial/corona
+# @celestial-tui/corona
 
 ## 0.1.0-preview.2
 
@@ -15,4 +15,4 @@
 - a723fb0: Expand the focused public preview with Unicode-safe text handling, resize-resilient surfaces, 46 curated UI builders, schema-driven workflows with a package-neutral event-ledger contract, syntax highlighting, accessible effects and transitions, terminal charts, and Markdown rendering.
 - 2776d8b: Harden managed-window lifecycle, workspace isolation and reassignment, inset-aware geometry, persistence migration, diagnostic outcomes, and minimized-window recovery with a labeled taskbar-style shelf. Align Corona glyph resolution with Atlas Unicode capability tiers and guarantee non-empty lower-tier fallbacks.
 - Updated dependencies [062aeae]
-  - @celestial/atlas@0.1.0-preview.2
+  - @celestial-tui/atlas@0.1.0-preview.2

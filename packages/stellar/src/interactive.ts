@@ -10,8 +10,8 @@
 
 // ── Types ────────────────────────────────────────────────────────────────
 
-import { sanitizeTerminalText, stripAnsi } from '@celestial/corona';
-import { HitMap } from '@celestial/nexus';
+import { sanitizeTerminalText, stripAnsi } from '@celestial-tui/corona';
+import { HitMap } from '@celestial-tui/nexus';
 import { safeMax, safeMin } from './math-utils.js';
 import { finiteNumber, finiteValues, nonNegativeInteger, rangeRatio } from './validation.js';
 

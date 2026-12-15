@@ -1,5 +1,5 @@
-import { cellWidth, graphemeCellWidth, sanitizeTerminalText, stripAnsi as stripTerminalFormatting, tokenizeTerminalText } from '@celestial/corona';
-import { segmentGraphemes } from '@celestial/rosetta';
+import { cellWidth, graphemeCellWidth, sanitizeTerminalText, stripAnsi as stripTerminalFormatting, tokenizeTerminalText } from '@celestial-tui/corona';
+import { segmentGraphemes } from '@celestial-tui/rosetta';
 
 // Retained for compatibility. Internal parsing uses Corona's complete terminal
 // tokenizer so OSC, DCS, CSI, and C0/C1 controls cannot leak through effects.

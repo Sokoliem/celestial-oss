@@ -1,12 +1,12 @@
-import type { VNode } from '@celestial/nebula';
+import type { VNode } from '@celestial-tui/nebula';
 import { describe, expect, it, vi } from 'vitest';
 
 // ---------------------------------------------------------------------------
 // Mocks
 // ---------------------------------------------------------------------------
 
-vi.mock('@celestial/corona', async (importOriginal) => {
-  const actual = await importOriginal<typeof import('@celestial/corona')>();
+vi.mock('@celestial-tui/corona', async (importOriginal) => {
+  const actual = await importOriginal<typeof import('@celestial-tui/corona')>();
   function rgb(r: number, g: number, b: number) {
     return {
       fg: () => `\x1b[38;2;${r};${g};${b}m`,
@@ -47,7 +47,7 @@ vi.mock('@celestial/corona', async (importOriginal) => {
   };
 });
 
-vi.mock('@celestial/aurora', () => {
+vi.mock('@celestial-tui/aurora', () => {
   return {
     easing: {
       linear: (t: number) => t,
@@ -64,14 +64,14 @@ vi.mock('@celestial/aurora', () => {
   };
 });
 
-vi.mock('@celestial/nebula', () => ({}));
+vi.mock('@celestial-tui/nebula', () => ({}));
 
 // ---------------------------------------------------------------------------
 // Imports (after mocks)
 // ---------------------------------------------------------------------------
 
 const { perGlyph, ease, cellProgress } = await import('../per-glyph.js');
-const { color } = await import('@celestial/corona');
+const { color } = await import('@celestial-tui/corona');
 
 // ---------------------------------------------------------------------------
 // Helpers

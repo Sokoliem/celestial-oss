@@ -1,4 +1,4 @@
-import type { ComponentRenderContext } from '@celestial/nebula';
+import type { ComponentRenderContext } from '@celestial-tui/nebula';
 import { getTerminalSize } from './context.js';
 import { type ResponsiveEnvironmentOptions, resolveResponsiveEnvironment, responsiveEnvironmentToMeasurementContext } from './responsive-env.js';
 import { useSafeAreaInsets } from './safe-area.js';

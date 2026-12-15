@@ -3,7 +3,7 @@
  *
  * These tests verify that spinnerSub produces correct Sub data structures
  * and properly integrates with the spinner engine. The Sub.stream factory
- * is imported from @celestial/nebula, which is a peer dependency.
+ * is imported from @celestial-tui/nebula, which is a peer dependency.
  */
 
 import { beforeAll, describe, expect, it, vi } from 'vitest';

@@ -1,4 +1,4 @@
-import type { MouseEventData, PointerCursor } from '@celestial/core/nebula';
+import type { MouseEventData, PointerCursor } from '@celestial-tui/core/nebula';
 import {
   createHorizonMouseModel,
   horizonMouseUpdate,

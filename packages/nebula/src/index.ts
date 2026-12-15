@@ -1,7 +1,7 @@
-import * as aurora from '@celestial/aurora';
+import * as aurora from '@celestial-tui/aurora';
 
-export { spring } from '@celestial/aurora';
-export type { A11yLevel, ThemeA11yReport } from '@celestial/corona';
+export { spring } from '@celestial-tui/aurora';
+export type { A11yLevel, ThemeA11yReport } from '@celestial-tui/corona';
 export type {
   AccessibilityRuntime,
   AccessibilitySink,

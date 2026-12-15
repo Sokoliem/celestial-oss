@@ -3,7 +3,7 @@
  * focus() wrappers and never collides with application key subscriptions.
  */
 
-import { type AppConfig, box, Cmd, column, focus, Sub, text } from '@celestial/core/nebula';
+import { type AppConfig, box, Cmd, column, focus, Sub, text } from '@celestial-tui/core/nebula';
 import { afterEach, describe, expect, it } from 'vitest';
 import { createTestApp, type TestAppHandle } from '../test-app.js';
 

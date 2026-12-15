@@ -1,5 +1,5 @@
 /**
- * @celestial/spectrum
+ * @celestial-tui/spectrum
  *
  * State-machine syntax highlighting engine for the Celestial TUI framework.
  * Supports 42 languages, 12 built-in themes, document helpers, and extensible grammars.

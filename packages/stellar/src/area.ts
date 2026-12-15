@@ -3,8 +3,8 @@
  *
  * Supports single series and stacked series with per-series colors.
  */
-import type { Color } from '@celestial/corona';
-import type { VNode } from '@celestial/nebula';
+import type { Color } from '@celestial-tui/corona';
+import type { VNode } from '@celestial-tui/nebula';
 import { type CanvasMode, canvas } from './canvas.js';
 import { safeMax } from './math-utils.js';
 import { chartSize, finiteNumber, finiteValues, rangeRatio } from './validation.js';

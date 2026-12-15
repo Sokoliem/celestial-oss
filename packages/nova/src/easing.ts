@@ -1,5 +1,5 @@
 /**
- * Easing presets re-exported from `@celestial/aurora`.
+ * Easing presets re-exported from `@celestial-tui/aurora`.
  *
  * Every nova controller's `easing` option accepts a `(t: number) => number`
  * function. Aurora ships the canonical implementations (eased / quad / cubic /
@@ -8,9 +8,9 @@
  * extra dependency on aurora just to import an easing curve.
  *
  * Usage:
- *   import { easing, type EasingFn } from '@celestial/nova';
+ *   import { easing, type EasingFn } from '@celestial-tui/nova';
  *   const controller = createTransition({ type: 'slide', easing: easing.easeOutBack });
  */
 
-export type { EasingFn } from '@celestial/aurora';
-export { easing } from '@celestial/aurora';
+export type { EasingFn } from '@celestial-tui/aurora';
+export { easing } from '@celestial-tui/aurora';

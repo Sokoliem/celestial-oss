@@ -1,4 +1,4 @@
-# `@celestial/orbit` Spec
+# `@celestial-tui/orbit` Spec
 
 ## Scope
 
@@ -13,7 +13,7 @@ This release covers:
 - `resolveForm(...)`
 - additive wizard composition
 - structural lifecycle-event ledgers
-- mouse-first curated controls with keyboard focus routing through `@celestial/nexus`
+- mouse-first curated controls with keyboard focus routing through `@celestial-tui/nexus`
 
 ## Current Behavior
 

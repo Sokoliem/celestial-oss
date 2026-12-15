@@ -1,4 +1,4 @@
-import { color } from '@celestial/corona';
+import { color } from '@celestial-tui/corona';
 import type { HitRegionInfo } from './hit-regions.js';
 import type { CellGrid } from './vdom.js';
 

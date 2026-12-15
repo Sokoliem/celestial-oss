@@ -16,25 +16,25 @@ export interface ShowcaseBuilderCoverage {
 }
 
 export const SHOWCASE_PACKAGE_COVERAGE = [
-  { packageName: '@celestial/atlas', lab: 'Core', evidence: 'live', capabilities: ['capabilities', 'terminal size', 'motion policy'] },
-  { packageName: '@celestial/aurora', lab: 'Core', evidence: 'live', capabilities: ['tween', 'spring', 'easing'] },
-  { packageName: '@celestial/compass', lab: 'App shell', evidence: 'live', capabilities: ['local URLs', 'route matching', 'history', 'modal-safe screens'] },
-  { packageName: '@celestial/core', lab: 'Core', evidence: 'live', capabilities: ['facade', 'Elm runtime', 'namespaces'] },
-  { packageName: '@celestial/corona', lab: 'Core', evidence: 'live', capabilities: ['theme contrast', 'glyphs', 'terminal text'] },
-  { packageName: '@celestial/gravity', lab: 'Core', evidence: 'live', capabilities: ['flex', 'responsive tiers', 'density'] },
-  { packageName: '@celestial/horizon', lab: 'Windows', evidence: 'live', capabilities: ['workspaces', 'windows', 'shelf', 'snap', 'tiling', 'session'] },
-  { packageName: '@celestial/mirage', lab: 'Visuals', evidence: 'live', capabilities: ['gradient', 'shimmer', 'effects'] },
-  { packageName: '@celestial/nebula', lab: 'Core/Layers/App shell', evidence: 'live', capabilities: ['Elm loop', 'VDOM', 'signals', 'layers', 'explicit config loading', 'config diagnostics'] },
-  { packageName: '@celestial/nexus', lab: 'Mouse', evidence: 'live', capabilities: ['HitMap', 'drag and drop', 'context routing'] },
-  { packageName: '@celestial/nova', lab: 'Visuals', evidence: 'live', capabilities: ['fade', 'slide', 'morph'] },
-  { packageName: '@celestial/orbit', lab: 'Workflows', evidence: 'live', capabilities: ['schema form', 'wizard', 'validation', 'schema parsing', 'prompts'] },
-  { packageName: '@celestial/pulsar', lab: 'Visuals', evidence: 'live', capabilities: ['Markdown', 'streaming', 'search', 'TOC'] },
-  { packageName: '@celestial/rosetta', lab: 'Core/Locale', evidence: 'live', capabilities: ['locale format', 'bidi', 'graphemes'] },
-  { packageName: '@celestial/spectrum', lab: 'Visuals', evidence: 'live', capabilities: ['highlighting', 'language detection', 'tokenization'] },
-  { packageName: '@celestial/stellar', lab: 'Visuals', evidence: 'live', capabilities: ['line', 'area', 'heatmap', 'sparkline'] },
-  { packageName: '@celestial/test', lab: 'Smoke', evidence: 'test', capabilities: ['headless app', 'screen queries', 'PTY harness'] },
+  { packageName: '@celestial-tui/atlas', lab: 'Core', evidence: 'live', capabilities: ['capabilities', 'terminal size', 'motion policy'] },
+  { packageName: '@celestial-tui/aurora', lab: 'Core', evidence: 'live', capabilities: ['tween', 'spring', 'easing'] },
+  { packageName: '@celestial-tui/compass', lab: 'App shell', evidence: 'live', capabilities: ['local URLs', 'route matching', 'history', 'modal-safe screens'] },
+  { packageName: '@celestial-tui/core', lab: 'Core', evidence: 'live', capabilities: ['facade', 'Elm runtime', 'namespaces'] },
+  { packageName: '@celestial-tui/corona', lab: 'Core', evidence: 'live', capabilities: ['theme contrast', 'glyphs', 'terminal text'] },
+  { packageName: '@celestial-tui/gravity', lab: 'Core', evidence: 'live', capabilities: ['flex', 'responsive tiers', 'density'] },
+  { packageName: '@celestial-tui/horizon', lab: 'Windows', evidence: 'live', capabilities: ['workspaces', 'windows', 'shelf', 'snap', 'tiling', 'session'] },
+  { packageName: '@celestial-tui/mirage', lab: 'Visuals', evidence: 'live', capabilities: ['gradient', 'shimmer', 'effects'] },
+  { packageName: '@celestial-tui/nebula', lab: 'Core/Layers/App shell', evidence: 'live', capabilities: ['Elm loop', 'VDOM', 'signals', 'layers', 'explicit config loading', 'config diagnostics'] },
+  { packageName: '@celestial-tui/nexus', lab: 'Mouse', evidence: 'live', capabilities: ['HitMap', 'drag and drop', 'context routing'] },
+  { packageName: '@celestial-tui/nova', lab: 'Visuals', evidence: 'live', capabilities: ['fade', 'slide', 'morph'] },
+  { packageName: '@celestial-tui/orbit', lab: 'Workflows', evidence: 'live', capabilities: ['schema form', 'wizard', 'validation', 'schema parsing', 'prompts'] },
+  { packageName: '@celestial-tui/pulsar', lab: 'Visuals', evidence: 'live', capabilities: ['Markdown', 'streaming', 'search', 'TOC'] },
+  { packageName: '@celestial-tui/rosetta', lab: 'Core/Locale', evidence: 'live', capabilities: ['locale format', 'bidi', 'graphemes'] },
+  { packageName: '@celestial-tui/spectrum', lab: 'Visuals', evidence: 'live', capabilities: ['highlighting', 'language detection', 'tokenization'] },
+  { packageName: '@celestial-tui/stellar', lab: 'Visuals', evidence: 'live', capabilities: ['line', 'area', 'heatmap', 'sparkline'] },
+  { packageName: '@celestial-tui/test', lab: 'Smoke', evidence: 'test', capabilities: ['headless app', 'screen queries', 'PTY harness'] },
   {
-    packageName: '@celestial/ui',
+    packageName: '@celestial-tui/ui',
     lab: 'Components/Layers/App shell',
     evidence: 'live',
     capabilities: ['52 builders', 'context menu helper', 'responsive surfaces', 'headless app shell'],
@@ -97,7 +97,7 @@ export const UI_BUILDER_COVERAGE = [
 ] as const satisfies readonly ShowcaseBuilderCoverage[];
 
 /**
- * Public `@celestial/ui` runtime exports that are deliberately NOT curated
+ * Public `@celestial-tui/ui` runtime exports that are deliberately NOT curated
  * component builders: theme contracts, validators, layout measurers, hit-test
  * helpers, app-shell composition primitives, context-menu helpers, and the
  * inline-prompt app factories. The export surface is verified against
@@ -251,7 +251,7 @@ export const UI_BUILDER_COUNT = UI_BUILDER_COVERAGE.length;
 
 /**
  * Structural self-checks only. The ledger's counts are verified against the workspace
- * packages on disk and the real `@celestial/ui` export surface in `app.test.ts`;
+ * packages on disk and the real `@celestial-tui/ui` export surface in `app.test.ts`;
  * restating them as literals here would just add a second copy free to drift.
  */
 export function validateShowcaseCoverage(): string[] {

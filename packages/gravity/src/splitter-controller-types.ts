@@ -21,7 +21,7 @@ export interface SplitterSnapshot<TId extends string = string> {
  * Reactive controller for a `splitter()` instance. Holds the current
  * weight + collapsed state per pane, normalizes weights to sum to 1, and
  * notifies subscribers on change. Drag wiring is host-driven: the host
- * runs `resizeHandleUpdate` from `@celestial/nexus` and feeds the result
+ * runs `resizeHandleUpdate` from `@celestial-tui/nexus` and feeds the result
  * back through `setWeight` / `setCollapsed`.
  *
  * Persistence is the host's responsibility — the controller exposes

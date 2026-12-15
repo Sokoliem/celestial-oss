@@ -1,7 +1,7 @@
-import { style } from '@celestial/corona';
-import type { Msg, VNode } from '@celestial/nebula';
-import { Cmd, column, empty, focus, Sub, text } from '@celestial/nebula';
-import { formField } from '@celestial/ui';
+import { style } from '@celestial-tui/corona';
+import type { Msg, VNode } from '@celestial-tui/nebula';
+import { Cmd, column, empty, focus, Sub, text } from '@celestial-tui/nebula';
+import { formField } from '@celestial-tui/ui';
 import { type FormFieldTypeRegistry, getDefaultFormFieldRegistry } from './field-registry.js';
 import { tr } from './i18n.js';
 import { boundedInteger, MAX_FORM_FIELDS, nextSequence, normalizePromptOptions } from './internal.js';

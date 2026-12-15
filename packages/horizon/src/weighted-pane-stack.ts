@@ -23,8 +23,8 @@
  * consuming app can be wired through the same `nexus` paths used elsewhere.
  */
 
-import { type Style, style } from '@celestial/core/corona';
-import { box, type ColumnNode, type FlexNode, type RowNode, text, type VNode } from '@celestial/core/nebula';
+import { type Style, style } from '@celestial-tui/core/corona';
+import { box, type ColumnNode, type FlexNode, type RowNode, text, type VNode } from '@celestial-tui/core/nebula';
 import { MAX_LAYOUT_ITEMS, nonNegativeInteger } from './internal.js';
 
 // ─── Types ────────────────────────────────────────────────────────────────

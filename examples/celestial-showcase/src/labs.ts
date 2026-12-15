@@ -16,8 +16,8 @@ import {
   tween,
   type VNode,
   validateThemeContrast,
-} from '@celestial/core';
-import type { SemanticTheme } from '@celestial/core/corona';
+} from '@celestial-tui/core';
+import type { SemanticTheme } from '@celestial-tui/core/corona';
 import {
   applySnapZone,
   computeSnapZones,
@@ -35,9 +35,9 @@ import {
   columns as tileColumns,
   rows as tileRows,
   type WorkspaceSession,
-} from '@celestial/horizon';
-import { glow, gradient, shimmer, underlineWave } from '@celestial/mirage';
-import { fadeTransition, morphTransition, slideTransition } from '@celestial/nova';
+} from '@celestial-tui/horizon';
+import { glow, gradient, shimmer, underlineWave } from '@celestial-tui/mirage';
+import { fadeTransition, morphTransition, slideTransition } from '@celestial-tui/nova';
 import {
   confirmPrompt,
   email,
@@ -49,7 +49,7 @@ import {
   runRules,
   selectPrompt,
   validateArgSchema,
-} from '@celestial/orbit';
+} from '@celestial-tui/orbit';
 import {
   createMarkdownStream,
   extractFrontmatter,
@@ -58,11 +58,11 @@ import {
   fromSemanticTheme as markdownTheme,
   parseMarkdown,
   renderMarkdown,
-} from '@celestial/pulsar';
-import { createLocaleContext, detectDirection, formatList, formatRelativeTime, measureTextWidth, segmentGraphemes } from '@celestial/rosetta';
-import { detectLanguage, fromSemanticTheme as spectrumTheme, highlightCode, tokenizeCode } from '@celestial/spectrum';
-import { areaChart, chart, heatmap, sparkline } from '@celestial/stellar';
-import { badge, button, interactiveRow, progressBar, surfaceFrame } from '@celestial/ui';
+} from '@celestial-tui/pulsar';
+import { createLocaleContext, detectDirection, formatList, formatRelativeTime, measureTextWidth, segmentGraphemes } from '@celestial-tui/rosetta';
+import { detectLanguage, fromSemanticTheme as spectrumTheme, highlightCode, tokenizeCode } from '@celestial-tui/spectrum';
+import { areaChart, chart, heatmap, sparkline } from '@celestial-tui/stellar';
+import { badge, button, interactiveRow, progressBar, surfaceFrame } from '@celestial-tui/ui';
 import { type ShowcaseComponents, UI_BUILDER_COUNT } from './components.js';
 import { SHOWCASE_PACKAGE_COVERAGE } from './coverage.js';
 import {
@@ -276,7 +276,7 @@ function renderFoundationsLab(model: CelestialShowcaseModel, caps: AtlasCapabili
   ];
 
   return column(
-    row(text('CORE FACADE', headingStyle), text('  @celestial/core', mutedStyle)),
+    row(text('CORE FACADE', headingStyle), text('  @celestial-tui/core', mutedStyle)),
     text('One understandable entry point; namespaces stay available when precision matters.', mutedStyle, { wrap: true }),
     layout.flex({ direction: 'row', gap: 1, alignItems: 'stretch' }, ...coreCards.map((node) => layout.flexItem(node, { grow: 1, basis: 34, minSize: 30 }))),
   );
@@ -1137,7 +1137,7 @@ export function renderSmokeLab(model: CelestialShowcaseModel): VNode {
     ...SMOKE_STEPS.map((step) => smokeNode(model, step, model.completed.has(step.id))),
     text(''),
     completeCount === SMOKE_STEPS.length
-      ? text('Interactive smoke complete. Run pnpm --filter @celestial/demo-showcase test and test:pty for automated receipts.', successStyle, { wrap: true })
+      ? text('Interactive smoke complete. Run pnpm --filter @celestial-tui/demo-showcase test and test:pty for automated receipts.', successStyle, { wrap: true })
       : text('Manual and automated smoke instructions live in examples/celestial-showcase/README.md.', mutedStyle, { wrap: true }),
   );
 }

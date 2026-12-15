@@ -1,6 +1,6 @@
 /** CSV smart fence renderer with quoted-field parsing and cell-width layout. */
 
-import { measureTextWidth, padCellText, truncateCellText } from '@celestial/rosetta';
+import { measureTextWidth, padCellText, truncateCellText } from '@celestial-tui/rosetta';
 import type { FenceRenderContext } from '../types.js';
 
 const MAX_CSV_ROWS = 100_000;

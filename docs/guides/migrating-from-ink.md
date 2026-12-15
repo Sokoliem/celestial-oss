@@ -27,8 +27,8 @@ render(<Counter />);
 ```
 
 ```tsx
-// Celestial — tsconfig: "jsx": "react-jsx", "jsxImportSource": "@celestial/core"
-import { app, Cmd, Sub } from '@celestial/core';
+// Celestial — tsconfig: "jsx": "react-jsx", "jsxImportSource": "@celestial-tui/core"
+import { app, Cmd, Sub } from '@celestial-tui/core';
 
 type Model = { count: number };
 type Msg = { type: 'inc' } | { type: 'quit' };
@@ -51,12 +51,12 @@ app<Model, Msg>({
 | Ink | Celestial | Notes |
 | --- | --- | --- |
 | `render(<App />)` | `app(config)` | Returns an `AppHandle` (`dispatch`, `stop`, `model`, `getLayoutPlan()`, `getHitRegions()`). |
-| `useState` | The model + `update` | No per-component state at the view layer. Reusable stateful widgets are *descriptors* (`init`/`update`/`view`/`subscriptions`) — all 52 `@celestial/ui` builders work this way, and you compose their model/messages through your `update`. |
+| `useState` | The model + `update` | No per-component state at the view layer. Reusable stateful widgets are *descriptors* (`init`/`update`/`view`/`subscriptions`) — all 52 `@celestial-tui/ui` builders work this way, and you compose their model/messages through your `update`. |
 | `useInput((input, key) => …)` | `Sub.key`, `Sub.keyEvent`, `Sub.keyWithModifiers` | Input is data (messages), not callbacks inside components. `useInput`'s `key.ctrl/meta/shift` → `Sub.keyWithModifiers('d', { ctrl: true }, msg)`. |
 | `useApp().exit()` | `Cmd.quit()` | Commands are values returned from `update`. |
 | `useEffect` / data fetching | `Cmd.async` / `Cmd.attempt` / `Cmd.fetch` | Side effects are values the runtime executes, with `AbortSignal` cancellation and success/error message mapping. |
 | Timers (`setInterval` in hooks) | `Sub.timer(ms, msg)` | Ticks arrive as messages; `Cmd.debounce`/`Cmd.throttle` cover rate limiting. |
-| `<Box>` Yoga flexbox | `<Box>`, `row`, `column`, `flex`, `grid` | Cell-exact integer geometry; `border="rounded"` ≈ `borderStyle="round"`. Advanced layouts: `@celestial/core/gravity`. |
+| `<Box>` Yoga flexbox | `<Box>`, `row`, `column`, `flex`, `grid` | Cell-exact integer geometry; `border="rounded"` ≈ `borderStyle="round"`. Advanced layouts: `@celestial-tui/core/gravity`. |
 | `<Text bold color="cyan">` | `<Text bold color={color.brightCyan}>` | Colors are typed values, not strings — themes and capability fallbacks apply automatically. |
 | `<Spacer>` | `flex` grow/shrink in Gravity | |
 | `useFocus` / `useFocusManager` | `focus(id, child)` nodes, `Sub.focus`, focus groups | Focus is discoverable state, not a hook. |
@@ -84,7 +84,7 @@ message log.
 Ink tests render to strings. Celestial tests drive the real app:
 
 ```ts
-import { createTestApp } from '@celestial/test';
+import { createTestApp } from '@celestial-tui/test';
 
 const handle = createTestApp(config, { cols: 80, rows: 24 });
 handle.pressKey('+');
@@ -102,6 +102,6 @@ and contrast — the same gate the framework's own 52 builders pass.
 Capability-driven degradation (NO_COLOR, dumb terminals, ConPTY, reduced
 motion handled at the framework layer), grapheme-safe text everywhere
 (emoji/CJK/bidi survive resize and animation), 52 audited builders with theme
-contracts, window management (`@celestial/horizon` beta), and a packaging
+contracts, window management (`@celestial-tui/horizon` beta), and a packaging
 story (SEA/Bun single binaries) — with one runtime dependency (`zod`, in the
 forms package only).

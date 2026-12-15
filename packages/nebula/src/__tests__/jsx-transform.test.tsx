@@ -1,5 +1,5 @@
 /** @jsxRuntime automatic */
-/** @jsxImportSource @celestial/nebula */
+/** @jsxImportSource @celestial-tui/nebula */
 import { describe, expect, it, vi } from 'vitest';
 import { type AppConfig, app } from '../app.js';
 import type { TerminalBackend } from '../terminal.js';
@@ -20,7 +20,7 @@ function createMockTerminal(): TerminalBackend {
 }
 
 // A function component written in real TSX, compiled by the automatic
-// transform against @celestial/nebula/jsx-runtime.
+// transform against @celestial-tui/nebula/jsx-runtime.
 function Greeting({ name }: { name: string }) {
   return (
     <box border="rounded" padding={1}>

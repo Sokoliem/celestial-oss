@@ -18,8 +18,8 @@
  * directly unless they're authoring a new surface type.
  */
 
-import { type Color, elevationTokens, resolveDomainTokens, style, type ThemeInput } from '@celestial/core/corona';
-import { box, Cmd, column, event, flex, focus, type Msg, row, Sub, setVNodeMeta, type ThemeContext, text, type VNode } from '@celestial/core/nebula';
+import { type Color, elevationTokens, resolveDomainTokens, style, type ThemeInput } from '@celestial-tui/core/corona';
+import { box, Cmd, column, event, flex, focus, type Msg, row, Sub, setVNodeMeta, type ThemeContext, text, type VNode } from '@celestial-tui/core/nebula';
 import { assignFocusGroup, generateFocusGroupId } from './focus-group.js';
 import { positiveInteger } from './internal.js';
 import { statusIcon } from './status-icon.js';
@@ -363,7 +363,7 @@ export function surfaceContractSubs<M>(opts: SurfaceContractSubOptions<M>): Sub<
  * existing builders during phase-1 migration so they can satisfy the
  * "always opaque" invariant without depending on theme variable scope.
  */
-export function resolveSurfaceOpaqueBackground(theme: import('@celestial/core/corona').SemanticTheme, override?: Color): Color {
+export function resolveSurfaceOpaqueBackground(theme: import('@celestial-tui/core/corona').SemanticTheme, override?: Color): Color {
   if (override) return override;
   const elevation = resolveDomainTokens(elevationTokens, theme);
   return elevation.level5.background ?? theme.colors.surfaceRaised;

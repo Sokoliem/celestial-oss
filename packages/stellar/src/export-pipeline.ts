@@ -10,8 +10,8 @@
  *
  * Uses corona's stripAllStyles() for ANSI removal — no duplication.
  */
-import type { Color } from '@celestial/corona';
-import { sanitizeTerminalText, stripAllStyles } from '@celestial/corona';
+import type { Color } from '@celestial-tui/corona';
+import { sanitizeTerminalText, stripAllStyles } from '@celestial-tui/corona';
 import type { BrailleCanvas } from './canvas.js';
 import type { CellCodec } from './codec.js';
 import { cssStyleToString, escapeHtml, parseAnsiString } from './html-export.js';

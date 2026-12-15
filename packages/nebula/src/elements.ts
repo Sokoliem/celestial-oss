@@ -14,7 +14,7 @@ import {
   type StyleEffects,
   truncate,
   visualWidth,
-} from '@celestial/corona';
+} from '@celestial-tui/corona';
 import { extractNodeText, getVNodeMeta, setVNodeMeta } from './automation.js';
 import type {
   BoxNode,

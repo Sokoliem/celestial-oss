@@ -1,8 +1,8 @@
-import type { Color } from '@celestial/corona';
-import { style } from '@celestial/corona';
-import type { VNode } from '@celestial/nebula';
-import { column, row, text } from '@celestial/nebula';
-import type { LocaleLike } from '@celestial/rosetta';
+import type { Color } from '@celestial-tui/corona';
+import { style } from '@celestial-tui/corona';
+import type { VNode } from '@celestial-tui/nebula';
+import { column, row, text } from '@celestial-tui/nebula';
+import type { LocaleLike } from '@celestial-tui/rosetta';
 import { type OrbitMessages, tr } from './i18n.js';
 import { feedbackColor, formColor, orbitToneColor, type ThemedConfig } from './theme.js';
 import type { FieldMap, FormModel, SubmitState } from './types.js';

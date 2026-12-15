@@ -1,5 +1,5 @@
 {
-  "name": "@celestial/demo-horizon-workbench",
+  "name": "@celestial-tui/demo-horizon-workbench",
   "version": "0.0.1-preview.0",
   "private": true,
   "description": "Supported Celestial preview demo for the Horizon beta window manager",
@@ -13,12 +13,12 @@
     "test:pty": "vitest run src/__tests__/pty.test.ts"
   },
   "dependencies": {
-    "@celestial/core": "workspace:*",
-    "@celestial/horizon": "workspace:*",
-    "@celestial/ui": "workspace:*"
+    "@celestial-tui/core": "workspace:*",
+    "@celestial-tui/horizon": "workspace:*",
+    "@celestial-tui/ui": "workspace:*"
   },
   "devDependencies": {
-    "@celestial/test": "workspace:*",
+    "@celestial-tui/test": "workspace:*",
     "@types/node": "^25.5.0",
     "tsup": "^8.3.0",
     "tsx": "^4.0.0",
