@@ -60,7 +60,7 @@ app<Model, CounterMsg>({
 The fastest way to a runnable project is the scaffolder:
 
 ```bash
-npm create celestial@latest my-app
+npm create celestial@preview my-app
 ```
 
 ## Declarative TSX

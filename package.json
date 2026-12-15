@@ -41,6 +41,7 @@
     "bundle:bun": "node scripts/bundle-bun.mjs",
     "record": "pnpm tsx scripts/record-demo.mjs",
     "preview:publish:dry-run": "node scripts/publish-preview.mjs",
+    "preview:publish": "node scripts/publish-preview.mjs --confirm",
     "preview:validate": "pnpm run preview:boundary && pnpm run preview:licenses && pnpm run preview:lint && pnpm run preview:build && pnpm run preview:typecheck && pnpm run preview:test && pnpm run demos:typecheck && pnpm run demos:build && pnpm run demos:test && pnpm run preview:test:pty && pnpm run demos:test:pty && pnpm run preview:pack:check"
   },
   "devDependencies": {
