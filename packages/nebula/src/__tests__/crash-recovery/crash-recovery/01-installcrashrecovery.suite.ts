@@ -77,7 +77,7 @@ function createMockProcess(): { mockProcess: MockProcessState; cleanup: () => vo
   const originalExit = process.exit.bind(process);
 
   // Track handlers registered by our code
-  const trackedEvents = new Set(['uncaughtException', 'unhandledRejection', 'SIGINT', 'SIGTERM']);
+  const trackedEvents = new Set(['uncaughtException', 'unhandledRejection', 'SIGINT', 'SIGTERM', 'exit']);
 
   process.on = vi.fn(((event: string, handler: ProcessHandler) => {
     if (trackedEvents.has(event)) {
@@ -320,6 +320,67 @@ describe('crash-recovery', () => {
 
       expect(mockProcess.exited).toBe(true);
       expect(mockProcess.exitCode).toBe(143); // Standard SIGTERM exit code
+    });
+  });
+
+  describe('process.exit backstop', () => {
+    it('registers an exit handler', async () => {
+      const { mockProcess, cleanup } = createMockProcess();
+      cleanupProcess = cleanup;
+
+      const { installCrashRecovery } = await import('../../../crash-recovery.js');
+      const { terminal } = createMockTerminal();
+      installCrashRecovery({ terminal });
+
+      expect(mockProcess.handlers.get('exit')?.size).toBe(1);
+    });
+
+    it('restores mouse tracking and raw mode when process.exit runs directly (hot-reload restart path)', async () => {
+      const { mockProcess, cleanup } = createMockProcess();
+      cleanupProcess = cleanup;
+
+      const { installCrashRecovery } = await import('../../../crash-recovery.js');
+      const { terminal, state } = createMockTerminal();
+      state.rawMode = true;
+      installCrashRecovery({ terminal });
+
+      const handler = [...mockProcess.handlers.get('exit')!][0]!;
+      handler(75);
+
+      const output = state.writes.join('');
+      expect(output).toContain('\x1b[?1000l');
+      expect(output).toContain('\x1b[?1002l');
+      expect(output).toContain('\x1b[?1003l');
+      expect(output).toContain('\x1b[?1006l');
+      expect(output).toContain('\x1b[?1049l');
+      expect(state.rawMode).toBe(false);
+    });
+
+    it('does not write again on exit after a signal already restored the terminal', async () => {
+      const { mockProcess, cleanup } = createMockProcess();
+      cleanupProcess = cleanup;
+
+      const { installCrashRecovery } = await import('../../../crash-recovery.js');
+      const { terminal, state } = createMockTerminal();
+      installCrashRecovery({ terminal });
+
+      [...mockProcess.handlers.get('SIGTERM')!][0]!();
+      const writesAfterSignal = state.writes.length;
+      [...mockProcess.handlers.get('exit')!][0]!(143);
+
+      expect(state.writes.length).toBe(writesAfterSignal);
+    });
+
+    it('uninstall removes the exit handler so normal shutdown does not double-write', async () => {
+      const { mockProcess, cleanup } = createMockProcess();
+      cleanupProcess = cleanup;
+
+      const { installCrashRecovery } = await import('../../../crash-recovery.js');
+      const { terminal } = createMockTerminal();
+      const guard = installCrashRecovery({ terminal });
+      guard.uninstall();
+
+      expect(mockProcess.handlers.get('exit')?.size ?? 0).toBe(0);
     });
   });
 
