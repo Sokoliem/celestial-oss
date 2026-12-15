@@ -168,7 +168,7 @@ All four demos import only the supported preview packages. They use bundled/loca
 
 Tooling publishes alongside the framework packages: `create-celestial` (project scaffolder, `npm create celestial@latest`), the TSX layer (`jsxImportSource: "@celestial-tui/core"`), the plugin-wired DevTools inspector (F12/Ctrl+D), and Node SEA / Bun single-binary bundlers (`pnpm bundle:sea`, `pnpm bundle:bun`) for shipping apps as standalone executables. The interactive documentation site lives at [sokoliem.github.io/celestial-oss](https://sokoliem.github.io/celestial-oss/) with framework-rendered component previews.
 
-Guides: [Getting started](docs/guides/getting-started.md) · [Migrating from Ink](docs/guides/migrating-from-ink.md) · [Platform support](docs/guides/platform-support.md) · [Troubleshooting](docs/guides/troubleshooting.md)
+Guides: [Getting started](docs/guides/getting-started.md) · [Migrating from Ink](docs/guides/migrating-from-ink.md) · [Platform support](docs/guides/platform-support.md) · [Performance](docs/guides/performance.md) · [Troubleshooting](docs/guides/troubleshooting.md)
 
 ## Curated UI
 
