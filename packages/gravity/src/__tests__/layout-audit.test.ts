@@ -1,4 +1,4 @@
-import { box, empty, overlay, region, text } from '@celestial/nebula';
+import { box, empty, overlay, region, text } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import { auditVNodeLayout } from '../layout-audit.js';
 

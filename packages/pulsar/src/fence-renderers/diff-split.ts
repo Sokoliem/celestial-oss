@@ -12,7 +12,7 @@
  *   old | new with aligned hunks.
  */
 
-import { padCellText } from '@celestial/rosetta';
+import { padCellText } from '@celestial-tui/rosetta';
 import type { FenceRenderContext } from '../types.js';
 
 interface DiffLine {

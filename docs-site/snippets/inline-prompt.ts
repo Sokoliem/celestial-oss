@@ -1,4 +1,4 @@
-import { inlinePrompt, PromptCancelledError } from '@celestial/ui';
+import { inlinePrompt, PromptCancelledError } from '@celestial-tui/ui';
 
 /**
  * Inline prompts are small Celestial apps that run without the alternate

@@ -1,10 +1,10 @@
 /**
  * Compatibility loader for the one optional integration promoted into the
- * public preview. New code can import `@celestial/stellar` directly.
+ * public preview. New code can import `@celestial-tui/stellar` directly.
  */
 
 export interface PeerRegistry {
-  stellar?: typeof import('@celestial/stellar');
+  stellar?: typeof import('@celestial-tui/stellar');
 }
 
 const cache: Partial<Record<keyof PeerRegistry, unknown>> = {};
@@ -13,7 +13,7 @@ export async function loadPeer<K extends keyof PeerRegistry>(name: K): Promise<P
   if (cache[name] !== undefined) return (cache[name] as PeerRegistry[K]) ?? null;
 
   try {
-    const module = await import('@celestial/stellar');
+    const module = await import('@celestial-tui/stellar');
     cache.stellar = module;
     return module as unknown as PeerRegistry[K];
   } catch {

@@ -1,4 +1,4 @@
-# @celestial/pulsar
+# @celestial-tui/pulsar
 
 Unicode-aware terminal Markdown parser and renderer for the Celestial TUI ecosystem. Pulsar combines CommonMark and GFM-oriented parsing, syntax highlighting, safe width-aware rendering, streaming snapshots, and Elm-architecture VNode composability.
 
@@ -24,8 +24,8 @@ If you want to use the returned tree inside a Nebula app or annotate against Neb
 - **ANSI-Preserving Word Wrap** — Wraps styled text correctly across line boundaries
 - **Cross-Platform Input** — Normalizes LF, CRLF, and legacy carriage-return Markdown without parser stalls
 - **Custom Themes** — Full theme system with semantic theme bridge and admonition overrides
-- **OSC 8 Hyperlinks** — Terminal hyperlinks via `@celestial/nexus`
-- **Bidi/RTL Support** — Unicode-aware text direction via `@celestial/rosetta`
+- **OSC 8 Hyperlinks** — Terminal hyperlinks via `@celestial-tui/nexus`
+- **Bidi/RTL Support** — Unicode-aware text direction via `@celestial-tui/rosetta`
 - **VNode Integration** — Render markdown as nebula VNode tree for Elm-architecture apps
 - **Interaction Tags** — Links, footnote refs, task toggles, and copy affordances carry `PulsarNodeData` so consumers can wire hitmaps without re-parsing
 - **Streaming** — Incremental parsing for real-time markdown rendering with shimmer-ready token tracking
@@ -37,7 +37,7 @@ If you want to use the returned tree inside a Nebula app or annotate against Neb
 ### Basic Rendering
 
 ```typescript
-import { renderMarkdown } from '@celestial/pulsar';
+import { renderMarkdown } from '@celestial-tui/pulsar';
 
 const output = renderMarkdown(`
 # Hello World
@@ -60,18 +60,18 @@ console.log(output);
 ### As VNode (Nebula Integration)
 
 ```typescript
-import { markdown } from '@celestial/pulsar';
+import { markdown } from '@celestial-tui/pulsar';
 
 const view = markdown('# Hello\n\nSome **bold** text.', { width: 80 });
 ```
 
-`markdown()` returns plain VNode-shaped objects, so it can be passed directly into nebula view functions without adding a runtime dependency on `@celestial/nebula`.
+`markdown()` returns plain VNode-shaped objects, so it can be passed directly into nebula view functions without adding a runtime dependency on `@celestial-tui/nebula`.
 
 ### With Elm Architecture
 
 ```typescript
-import { app, Cmd, Sub } from '@celestial/nebula';
-import { markdown } from '@celestial/pulsar';
+import { app, Cmd, Sub } from '@celestial-tui/nebula';
+import { markdown } from '@celestial-tui/pulsar';
 
 interface Model {
   content: string;
@@ -96,7 +96,7 @@ app<Model, AppMsg>({
 ### Inline Images
 
 ```typescript
-import { renderMarkdown } from '@celestial/pulsar';
+import { renderMarkdown } from '@celestial-tui/pulsar';
 
 const md = '![Screenshot](https://example.com/screenshot.png "App screenshot")';
 
@@ -108,7 +108,7 @@ The focused public preview always renders a styled placeholder. It never embeds 
 ### Math Unicode
 
 ```typescript
-import { renderMarkdown, mathToUnicode } from '@celestial/pulsar';
+import { renderMarkdown, mathToUnicode } from '@celestial-tui/pulsar';
 
 const md = 'The energy equation is $E = mc^2$ and the fraction is $\\frac{1}{2}$.';
 
@@ -134,7 +134,7 @@ Mermaid fences intentionally fall back to syntax-highlighted source in the focus
 Register the built-in chart renderer for validated JSON chart specs:
 
 ```typescript
-import { chartFenceRenderer, renderMarkdown } from '@celestial/pulsar';
+import { chartFenceRenderer, renderMarkdown } from '@celestial-tui/pulsar';
 
 const source = `\`\`\`chart
 {"type":"bar","data":[3,7,4,9],"height":6}
@@ -151,7 +151,7 @@ Supported `type` values are `line`, `bar`, `scatter`, and `stacked-bar`. Request
 ### Frontmatter
 
 ```typescript
-import { extractFrontmatter, renderMarkdown } from '@celestial/pulsar';
+import { extractFrontmatter, renderMarkdown } from '@celestial-tui/pulsar';
 
 const input = `---
 title: Hello
@@ -209,7 +209,7 @@ A standalone wiki-link on its own line becomes a block token:
 ### Custom Theme from Colors
 
 ```typescript
-import { renderMarkdown, createMarkdownTheme } from '@celestial/pulsar';
+import { renderMarkdown, createMarkdownTheme } from '@celestial-tui/pulsar';
 
 const md = '# Themed\n\nCustom colors.';
 
@@ -229,8 +229,8 @@ const output = renderMarkdown(md, { theme });
 ### Semantic Theme Bridge
 
 ```typescript
-import { fromSemanticTheme, renderMarkdown } from '@celestial/pulsar';
-import type { SemanticTheme } from '@celestial/corona';
+import { fromSemanticTheme, renderMarkdown } from '@celestial-tui/pulsar';
+import type { SemanticTheme } from '@celestial-tui/corona';
 
 const md = '## Semantic\n\nStyled from your app theme.';
 const mySemanticTheme = {} as SemanticTheme;
@@ -242,7 +242,7 @@ const output = renderMarkdown(md, { theme });
 ### Syntax Highlighting
 
 ```typescript
-import { highlightCode, highlight } from '@celestial/pulsar';
+import { highlightCode, highlight } from '@celestial-tui/pulsar';
 
 const result = highlightCode('const x = 1;', {
   language: 'typescript',
@@ -255,7 +255,7 @@ const result2 = highlight('def greet():\n  print("hi")', 'python', 'dracula');
 ### Streaming Markdown
 
 ```typescript
-import { createMarkdownStream } from '@celestial/pulsar';
+import { createMarkdownStream } from '@celestial-tui/pulsar';
 
 const stream = createMarkdownStream({ width: 80 });
 
@@ -274,7 +274,7 @@ stream.reset();
 ### Scrollable Overlays
 
 ```typescript
-import { overlayRenderer } from '@celestial/pulsar/overlay';
+import { overlayRenderer } from '@celestial-tui/pulsar/overlay';
 
 const overlay = overlayRenderer({
   content: '# Help\n\nLine 1\n\nLine 2\n\nLine 3',
@@ -295,7 +295,7 @@ const vnode = overlay.vnode();
 ### GFM Extensions
 
 ```typescript
-import { renderMarkdown } from '@celestial/pulsar';
+import { renderMarkdown } from '@celestial-tui/pulsar';
 
 const md = `
 ## Task List
@@ -333,7 +333,7 @@ console.log(renderMarkdown(md, { width: 80 }));
 ### OSC 8 Hyperlinks
 
 ```typescript
-import { renderMarkdown } from '@celestial/pulsar';
+import { renderMarkdown } from '@celestial-tui/pulsar';
 
 const output = renderMarkdown('[Click here](https://example.com)', {
   hyperlinks: true,
@@ -343,7 +343,7 @@ const output = renderMarkdown('[Click here](https://example.com)', {
 ### Custom Language Registration
 
 ```typescript
-import { registerLanguage, highlight } from '@celestial/pulsar';
+import { registerLanguage, highlight } from '@celestial-tui/pulsar';
 
 registerLanguage({
   name: 'hcl',
@@ -364,7 +364,7 @@ const result = highlight('resource "aws_instance" "web" {}', 'hcl');
 ### Parsing Without Rendering
 
 ```typescript
-import { parseMarkdown, parseInline } from '@celestial/pulsar';
+import { parseMarkdown, parseInline } from '@celestial-tui/pulsar';
 
 const tokens = parseMarkdown('# Hello\n\nSome **bold** text.');
 const inlines = parseInline('Some **bold** and *italic* text.');
@@ -373,7 +373,7 @@ const inlines = parseInline('Some **bold** and *italic* text.');
 ### Interaction Wiring
 
 ```typescript
-import { markdown, wireMarkdownInteractions } from '@celestial/pulsar';
+import { markdown, wireMarkdownInteractions } from '@celestial-tui/pulsar';
 
 const vnode = markdown('[Click me](https://example.com)');
 
@@ -569,7 +569,7 @@ interface LanguageGrammar {
 - `markdown()` returns VNode-shaped objects; interactive elements carry `data` tags (`PulsarNodeData`) so consumers can wire hitmaps without re-parsing.
 - `bidi` currently applies to paragraph text in string rendering.
 - Images and Mermaid diagrams use deterministic public-preview fallbacks: styled placeholders and syntax-highlighted source, respectively.
-- Chart fences call the included `@celestial/stellar` dependency directly; consumers do not need to preload it.
+- Chart fences call the included `@celestial-tui/stellar` dependency directly; consumers do not need to preload it.
 - Frontmatter is emitted as a `frontmatter` token and renders as empty in string mode. Use `extractFrontmatter()` if you only need the metadata.
 
 ### Supported Languages
@@ -592,13 +592,13 @@ Each language can be referenced by name or alias (e.g., `'ts'` for TypeScript, `
 
 | Package | Role | Required |
 |---------|------|----------|
-| `@celestial/aurora` | Spring motion for anchor and snap-scroll controllers | Yes |
-| `@celestial/corona` | Styling, colors, semantic themes | Yes |
-| `@celestial/nebula` | Overlay virtualization and VNode integration | Yes |
-| `@celestial/nexus` | OSC 8 hyperlinks | Yes |
-| `@celestial/rosetta` | Bidi/RTL text, grapheme support | Yes |
-| `@celestial/spectrum` | Stateful syntax highlighting and language grammars | Yes |
-| `@celestial/stellar` | Braille chart rendering for chart fences | Yes |
+| `@celestial-tui/aurora` | Spring motion for anchor and snap-scroll controllers | Yes |
+| `@celestial-tui/corona` | Styling, colors, semantic themes | Yes |
+| `@celestial-tui/nebula` | Overlay virtualization and VNode integration | Yes |
+| `@celestial-tui/nexus` | OSC 8 hyperlinks | Yes |
+| `@celestial-tui/rosetta` | Bidi/RTL text, grapheme support | Yes |
+| `@celestial-tui/spectrum` | Stateful syntax highlighting and language grammars | Yes |
+| `@celestial-tui/stellar` | Braille chart rendering for chart fences | Yes |
 
 ## License
 

@@ -1,4 +1,4 @@
-import { cellWidth, charWidth, sliceCells, wrapCells } from '@celestial/corona';
+import { cellWidth, charWidth, sliceCells, wrapCells } from '@celestial-tui/corona';
 
 export { charWidth };
 

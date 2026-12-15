@@ -1,4 +1,4 @@
-import { app } from '@celestial/core';
+import { app } from '@celestial-tui/core';
 import { createTaskConsoleApp } from './app.js';
 
 app(createTaskConsoleApp(), {

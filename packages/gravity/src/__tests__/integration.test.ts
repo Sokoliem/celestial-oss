@@ -1,4 +1,4 @@
-import type { BoxNode, ColumnNode, RowNode, VNode } from '@celestial/nebula';
+import type { BoxNode, ColumnNode, RowNode, VNode } from '@celestial-tui/nebula';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { flex, flexItem, grid, gridItem, responsive, setTerminalSize } from '../index.js';
 

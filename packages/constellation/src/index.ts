@@ -1,5 +1,5 @@
 /**
- * @celestial/ui
+ * @celestial-tui/ui
  *
  * The curated component surface for the Celestial open-source preview.
  * Unlisted components are outside this focused repository and are intentionally

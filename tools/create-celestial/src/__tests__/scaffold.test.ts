@@ -55,8 +55,8 @@ describe('create-celestial scaffolding', () => {
       expect(written.some((path) => path.startsWith('src/'))).toBe(true);
 
       const manifest = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8'));
-      expect(manifest.dependencies['@celestial/core']).toBeDefined();
-      expect(manifest.dependencies['@celestial/ui']).toBeDefined();
+      expect(manifest.dependencies['@celestial-tui/core']).toBeDefined();
+      expect(manifest.dependencies['@celestial-tui/ui']).toBeDefined();
 
       const { status, output } = typecheck(root);
       expect(status, `tsc failed for ${templateKey}:\n${output}`).toBe(0);

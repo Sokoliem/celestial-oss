@@ -1,7 +1,7 @@
-import type { Color, SemanticTheme, StateToken, ThemeInput, TokenContract, TypographyToken } from '@celestial/core/corona';
-import { style } from '@celestial/core/corona';
-import type { Msg, ThemeContext, VNode } from '@celestial/core/nebula';
-import { Cmd, column, event, row, Sub, setVNodeMeta, text } from '@celestial/core/nebula';
+import type { Color, SemanticTheme, StateToken, ThemeInput, TokenContract, TypographyToken } from '@celestial-tui/core/corona';
+import { style } from '@celestial-tui/core/corona';
+import type { Msg, ThemeContext, VNode } from '@celestial-tui/core/nebula';
+import { Cmd, column, event, row, Sub, setVNodeMeta, text } from '@celestial-tui/core/nebula';
 import { generateFocusGroupId } from './focus-group.js';
 import { positiveInteger, wheelDirection } from './internal.js';
 import { applyState, applyTypography, useTokens } from './theme.js';

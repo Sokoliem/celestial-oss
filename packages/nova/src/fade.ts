@@ -11,8 +11,8 @@
  * the original RGB values rather than replacing them with grayscale.
  */
 
-import { sanitizeTerminalText, stripAnsi as stripTerminalFormatting, tokenizeTerminalText } from '@celestial/corona';
-import { segmentGraphemes } from '@celestial/rosetta';
+import { sanitizeTerminalText, stripAnsi as stripTerminalFormatting, tokenizeTerminalText } from '@celestial-tui/corona';
+import { segmentGraphemes } from '@celestial-tui/rosetta';
 
 const RESET = '\x1b[0m';
 

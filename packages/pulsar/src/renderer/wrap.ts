@@ -7,7 +7,7 @@
  * final character or bisect an emoji/combining sequence.
  */
 
-import { segmentGraphemes } from '@celestial/rosetta';
+import { segmentGraphemes } from '@celestial-tui/rosetta';
 import { type AnsiSpan, extractAnsiCodes, hyperlinkCloseCode } from './ansi.js';
 import { visualWidth } from './width.js';
 

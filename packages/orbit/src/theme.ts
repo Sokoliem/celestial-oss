@@ -1,5 +1,5 @@
-import { type Color, createTheme, defaultTheme, resolveToneColor, type SemanticTheme, type ThemeInput, type Tone } from '@celestial/corona';
-import type { ThemeContext } from '@celestial/nebula';
+import { type Color, createTheme, defaultTheme, resolveToneColor, type SemanticTheme, type ThemeInput, type Tone } from '@celestial-tui/corona';
+import type { ThemeContext } from '@celestial-tui/nebula';
 
 /**
  * Shared themed-config slot mixed into Form/Wizard/SchemaForm/Prompt configs.

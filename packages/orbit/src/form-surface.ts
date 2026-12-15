@@ -1,7 +1,7 @@
-import type { Color, GlyphLevel, ThemeInput } from '@celestial/corona';
-import { resolveGlyph, statusGlyphTokens, style } from '@celestial/corona';
-import type { Cmd, Msg, Sub, ThemeContext, VNode } from '@celestial/nebula';
-import { column, empty, event, Cmd as NebulaCmd, Sub as NebulaSub, row, text } from '@celestial/nebula';
+import type { Color, GlyphLevel, ThemeInput } from '@celestial-tui/corona';
+import { resolveGlyph, statusGlyphTokens, style } from '@celestial-tui/corona';
+import type { Cmd, Msg, Sub, ThemeContext, VNode } from '@celestial-tui/nebula';
+import { column, empty, event, Cmd as NebulaCmd, Sub as NebulaSub, row, text } from '@celestial-tui/nebula';
 import { nextInteractionId } from './internal.js';
 import { feedbackColor, formColor, resolveOrbitTheme } from './theme.js';
 

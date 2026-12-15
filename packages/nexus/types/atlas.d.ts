@@ -1,4 +1,4 @@
-declare module '@celestial/atlas' {
+declare module '@celestial-tui/atlas' {
   export interface AtlasCapabilities {
     terminalName: string;
   }

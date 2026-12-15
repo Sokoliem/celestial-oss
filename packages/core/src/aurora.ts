@@ -1,1 +1,1 @@
-export * from '@celestial/aurora';
+export * from '@celestial-tui/aurora';

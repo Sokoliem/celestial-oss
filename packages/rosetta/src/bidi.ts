@@ -1,5 +1,5 @@
 /**
- * @celestial/rosetta — Unicode Bidirectional Algorithm (UAX #9)
+ * @celestial-tui/rosetta — Unicode Bidirectional Algorithm (UAX #9)
  *
  * Implements levels 1-3 of the Unicode Bidi Algorithm:
  * 1. Paragraph level detection (P1-P3)

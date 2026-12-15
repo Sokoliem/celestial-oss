@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { border, style } from '@celestial/corona';
+import { border, style } from '@celestial-tui/corona';
 import { describe, expect, it } from 'vitest';
 import { box, text } from '../../elements.js';
 

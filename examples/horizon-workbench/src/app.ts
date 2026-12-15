@@ -1,4 +1,4 @@
-import { type AppConfig, Cmd, column, defaultTheme, event, getTerminalSize, row, runtime, style, Sub, text, type VNode } from '@celestial/core';
+import { type AppConfig, Cmd, column, defaultTheme, event, getTerminalSize, row, runtime, style, Sub, text, type VNode } from '@celestial-tui/core';
 import {
   createTabBar,
   createWindowManager,
@@ -13,8 +13,8 @@ import {
   type WorkspaceModel,
   workspaceUpdate,
   withFloatingWindows,
-} from '@celestial/horizon';
-import { badge, type Command, commandPalette, type CommandPaletteModel, type CommandPaletteMsg, drawer, progressBar } from '@celestial/ui';
+} from '@celestial-tui/horizon';
+import { badge, type Command, commandPalette, type CommandPaletteModel, type CommandPaletteMsg, drawer, progressBar } from '@celestial-tui/ui';
 
 export type WorkspaceId = 'build' | 'observe' | 'review';
 

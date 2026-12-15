@@ -3,7 +3,7 @@ import { style } from '../style.js';
 import type { FormatterFn, LogEntry, LogLevel } from './types.js';
 
 /**
- * ANSI-styled pretty formatter using @celestial/corona.
+ * ANSI-styled pretty formatter using @celestial-tui/corona.
  *
  * Colors by level:
  *   trace  = dim gray

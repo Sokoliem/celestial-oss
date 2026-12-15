@@ -1,5 +1,5 @@
-import type { VNode } from '@celestial/nebula';
-import { Cmd, text } from '@celestial/nebula';
+import type { VNode } from '@celestial-tui/nebula';
+import { Cmd, text } from '@celestial-tui/nebula';
 import { describe, expect, it, vi } from 'vitest';
 import { wizard } from '../wizard.js';
 

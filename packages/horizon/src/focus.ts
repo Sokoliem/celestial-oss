@@ -7,7 +7,7 @@
  * All functions are pure — the original model is never mutated.
  */
 
-import type { LayoutPlan, LayoutRect } from '@celestial/core/nebula';
+import type { LayoutPlan, LayoutRect } from '@celestial-tui/core/nebula';
 import type { PaneGeometry } from './primitives/geometry.js';
 import { type StateUpdateResult, stateUpdateResult } from './state/update.js';
 

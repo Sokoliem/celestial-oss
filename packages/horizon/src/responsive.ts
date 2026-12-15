@@ -1,5 +1,5 @@
-import { getTerminalSize } from '@celestial/core/gravity';
-import type { BreakpointName as CanonicalBreakpointName, VNode } from '@celestial/core/nebula';
+import { getTerminalSize } from '@celestial-tui/core/gravity';
+import type { BreakpointName as CanonicalBreakpointName, VNode } from '@celestial-tui/core/nebula';
 import { clampFinite, MAX_LAYOUT_ITEMS, nonNegativeInteger } from './internal.js';
 
 export interface BreakpointConfig {

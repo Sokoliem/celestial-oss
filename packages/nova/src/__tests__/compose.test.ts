@@ -1,4 +1,4 @@
-import { tween } from '@celestial/aurora';
+import { tween } from '@celestial-tui/aurora';
 import { describe, expect, it } from 'vitest';
 import { compose, composeParallel, composeSequence, composeStagger } from '../compose.js';
 import { styleEffect, transitionEffect, valueEffect } from '../effects.js';

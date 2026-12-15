@@ -1,4 +1,4 @@
-# @celestial/atlas
+# @celestial-tui/atlas
 
 ## 0.1.0-preview.2
 

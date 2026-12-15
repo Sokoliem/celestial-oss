@@ -94,9 +94,9 @@ function assertPackedReferences(packageName, tarball, result) {
     const content = run('tar', ['-xOf', tarball, `package/${path}`]);
     let cursor = 0;
     while (cursor < content.length) {
-      const start = content.indexOf('@celestial/', cursor);
+      const start = content.indexOf('@celestial-tui/', cursor);
       if (start < 0) break;
-      const match = /^@celestial\/[a-z0-9_-]+/i.exec(content.slice(start));
+      const match = /^@celestial-tui\/[a-z0-9_-]+/i.exec(content.slice(start));
       if (!match) throw new Error(`${packageName} ${path} contains an unresolved or computed Celestial package reference.`);
       if (!previewPackageSet.has(match[0])) throw new Error(`${packageName} ${path} leaks unpublished package ${match[0]}.`);
       cursor = start + match[0].length;
@@ -112,7 +112,7 @@ function assertPackedPackage(packageName, result, manifest) {
 
   for (const section of ['dependencies', 'optionalDependencies', 'peerDependencies', 'devDependencies']) {
     for (const dependencyName of Object.keys(manifest[section] ?? {})) {
-      if (dependencyName.startsWith('@celestial/') && !previewPackageSet.has(dependencyName)) {
+      if (dependencyName.startsWith('@celestial-tui/') && !previewPackageSet.has(dependencyName)) {
         throw new Error(`${packageName} ${section} leaks unpublished package ${dependencyName}.`);
       }
     }
@@ -344,7 +344,7 @@ try {
   if (packedPackages.length === 0) throw new Error('No preview packages were packed.');
   const tarballs = packedPackages.map(({ tarball }) => tarball);
   const moduleSpecifiers = packedPackages.flatMap(({ manifest, name }) => exportSpecifiers(name, manifest));
-  const runtimeModuleSpecifiers = moduleSpecifiers.filter((specifier) => specifier !== '@celestial/test/vitest');
+  const runtimeModuleSpecifiers = moduleSpecifiers.filter((specifier) => specifier !== '@celestial-tui/test/vitest');
 
   mkdirSync(fixtureDirectory, { recursive: true });
   writeFileSync(
@@ -358,20 +358,20 @@ try {
   writeFileSync(
     join(fixtureDirectory, 'smoke.mjs'),
     `for (const specifier of ${JSON.stringify(runtimeModuleSpecifiers)}) await import(specifier);
-const core = await import('@celestial/core');
-const compass = await import('@celestial/compass');
-const nebula = await import('@celestial/nebula');
-const gravity = await import('@celestial/gravity');
-const ui = await import('@celestial/ui');
-const test = await import('@celestial/test');
-const horizon = await import('@celestial/horizon');
-await import('@celestial/core/atlas');
-await import('@celestial/core/corona');
-await import('@celestial/core/aurora');
-await import('@celestial/core/nebula');
-await import('@celestial/core/gravity');
-await import('@celestial/core/nexus');
-await import('@celestial/test/pty');
+const core = await import('@celestial-tui/core');
+const compass = await import('@celestial-tui/compass');
+const nebula = await import('@celestial-tui/nebula');
+const gravity = await import('@celestial-tui/gravity');
+const ui = await import('@celestial-tui/ui');
+const test = await import('@celestial-tui/test');
+const horizon = await import('@celestial-tui/horizon');
+await import('@celestial-tui/core/atlas');
+await import('@celestial-tui/core/corona');
+await import('@celestial-tui/core/aurora');
+await import('@celestial-tui/core/nebula');
+await import('@celestial-tui/core/gravity');
+await import('@celestial-tui/core/nexus');
+await import('@celestial-tui/test/pty');
 const esmExports = {
   'core.app': core.app,
   'compass.createHistory': compass.createHistory,
@@ -444,15 +444,15 @@ ${uiGoldenPathRuntimeSmoke('ESM')}
   writeFileSync(
     join(fixtureDirectory, 'smoke.cjs'),
     `for (const specifier of ${JSON.stringify(runtimeModuleSpecifiers)}) require(specifier);
-const core = require('@celestial/core');
-const compass = require('@celestial/compass');
-const nebula = require('@celestial/nebula');
-const gravity = require('@celestial/gravity');
-const ui = require('@celestial/ui');
-const test = require('@celestial/test');
-const horizon = require('@celestial/horizon');
-require('@celestial/core/nebula');
-require('@celestial/test/pty');
+const core = require('@celestial-tui/core');
+const compass = require('@celestial-tui/compass');
+const nebula = require('@celestial-tui/nebula');
+const gravity = require('@celestial-tui/gravity');
+const ui = require('@celestial-tui/ui');
+const test = require('@celestial-tui/test');
+const horizon = require('@celestial-tui/horizon');
+require('@celestial-tui/core/nebula');
+require('@celestial-tui/test/pty');
 const cjsExports = {
   'core.app': core.app,
   'compass.createHistory': compass.createHistory,
@@ -529,8 +529,8 @@ ${uiGoldenPathRuntimeSmoke('CommonJS')}
   writeFileSync(
     join(fixtureDirectory, 'smoke.ts'),
     `${moduleSpecifiers.map((specifier, index) => `import * as packedModule${index} from '${specifier}';`).join('\n')}
-import { type AppConfig, Cmd, Sub, text } from '@celestial/core';
-import { type AriaAttrs, createActionRegistry } from '@celestial/core/nebula';
+import { type AppConfig, Cmd, Sub, text } from '@celestial-tui/core';
+import { type AriaAttrs, createActionRegistry } from '@celestial-tui/core/nebula';
 import {
   createHistory,
   createRouter,
@@ -540,8 +540,8 @@ import {
   parseUrl,
   screenStackUpdate,
   type RouterConfig,
-} from '@celestial/compass';
-import { auditInteractionTree, event, loadConfig, type ConfigValidation } from '@celestial/nebula';
+} from '@celestial-tui/compass';
+import { auditInteractionTree, event, loadConfig, type ConfigValidation } from '@celestial-tui/nebula';
 import {
   actionCommands,
   actionKeyBindings,
@@ -556,10 +556,10 @@ import {
   statusBar,
   virtualList,
   type KeyBinding,
-} from '@celestial/ui';
-import { createTestApp } from '@celestial/test';
-import '@celestial/test/vitest';
-import * as horizon from '@celestial/horizon';
+} from '@celestial-tui/ui';
+import { createTestApp } from '@celestial-tui/test';
+import '@celestial-tui/test/vitest';
+import * as horizon from '@celestial-tui/horizon';
 
 type Message = { type: 'quit' };
 const config: AppConfig<null, Message> = {

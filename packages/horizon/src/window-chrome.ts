@@ -10,8 +10,8 @@ import {
   type TokenContract,
   truncate,
   visualWidth,
-} from '@celestial/core/corona';
-import { box, column, event, flex, row, type ThemeContext, text, type VNode } from '@celestial/core/nebula';
+} from '@celestial-tui/core/corona';
+import { box, column, event, flex, row, type ThemeContext, text, type VNode } from '@celestial-tui/core/nebula';
 import { floatingWindowResizeCursor, type FloatingWindowHitTestOptions, hitTestFloatingWindowTitleBar } from './floating-window-drag.js';
 import type { DesktopWindowState, WindowChromeControl, WindowChromeHoverTarget, WindowCommand } from './window-lifecycle.js';
 import type { FloatGeometry } from './primitives/geometry.js';

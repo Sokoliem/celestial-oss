@@ -26,7 +26,7 @@
  * morph animation rather than being replaced with grayscale.
  */
 
-import { cellWidth } from '@celestial/corona';
+import { cellWidth } from '@celestial-tui/corona';
 import { fadeStyledChar, parseStyledChars, type StyledChar } from './fade.js';
 import { safeContent } from './strategies/text.js';
 import { clampUnit, easedProgress, finiteNumber, nonNegativeNumber } from './validation.js';

@@ -6,9 +6,9 @@
  * tick/done/reset/progress API suitable for composition.
  */
 
-import type { Animation } from '@celestial/aurora';
-import { color as coronaColor } from '@celestial/corona';
-import { breathe, colorCycle, glow, shimmer } from '@celestial/mirage';
+import type { Animation } from '@celestial-tui/aurora';
+import { color as coronaColor } from '@celestial-tui/corona';
+import { breathe, colorCycle, glow, shimmer } from '@celestial-tui/mirage';
 import { type MotionPreference, shouldReduceMotion } from './motion.js';
 import { applyStrategy } from './strategies/dispatch.js';
 import type { FlipAxis } from './strategies/flip.js';

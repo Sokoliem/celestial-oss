@@ -1,1 +1,1 @@
-export * from '@celestial/nebula/jsx';
+export * from '@celestial-tui/nebula/jsx';

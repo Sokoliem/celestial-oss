@@ -2,7 +2,7 @@
  * Pre-configured terminal presets for common testing scenarios.
  */
 
-import type { AppConfig } from '@celestial/core/nebula';
+import type { AppConfig } from '@celestial-tui/core/nebula';
 import { createScreen, type Screen } from './screen.js';
 import { createTestApp, type TestAppHandle, type TestAppOptions } from './test-app.js';
 import type { TerminalPreset } from './types.js';

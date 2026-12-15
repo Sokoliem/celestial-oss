@@ -1,4 +1,4 @@
-# @celestial/horizon
+# @celestial-tui/horizon
 
 ## 0.1.0-preview.2
 
@@ -43,7 +43,7 @@
   PiP surfaces, context menus, toasts, application-shell layers, and the Flight
   Deck to exercise the same framework contract.
 
-- aea524d: Export the state-persistence serializers from `@celestial/nebula`. `serializeForStorage`, `deserializeFromStorage`, `migrateData`, `PersistenceConfig`, and `PersistedData` were implemented and unit-tested but never re-exported from the package barrel, so no consumer could reach them.
+- aea524d: Export the state-persistence serializers from `@celestial-tui/nebula`. `serializeForStorage`, `deserializeFromStorage`, `migrateData`, `PersistenceConfig`, and `PersistedData` were implemented and unit-tested but never re-exported from the package barrel, so no consumer could reach them.
 
   Report a corrupt stored payload instead of silently discarding it. `deserializeFromStorage` still returns the fresh model so a damaged save cannot crash an app, but it now writes to stderr — previously a corrupt or truncated payload was indistinguishable from "nothing was ever saved", and a user whose state was thrown away had no signal. This matches the reporting the sibling version-skew branch already did.
 
@@ -64,4 +64,4 @@
 - Updated dependencies [5a8168a]
 - Updated dependencies
 - Updated dependencies [062aeae]
-  - @celestial/core@0.1.0-preview.2
+  - @celestial-tui/core@0.1.0-preview.2

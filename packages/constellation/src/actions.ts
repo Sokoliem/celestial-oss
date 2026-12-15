@@ -7,8 +7,8 @@
  * recompute it whenever action availability or active scope changes.
  */
 
-import type { ActionRegistry, ActionScope, KeyModifiers, ResolvedAction } from '@celestial/core/nebula';
-import { getAvailableActions, isActionRegistry } from '@celestial/core/nebula';
+import type { ActionRegistry, ActionScope, KeyModifiers, ResolvedAction } from '@celestial-tui/core/nebula';
+import { getAvailableActions, isActionRegistry } from '@celestial-tui/core/nebula';
 import { formatKeyBinding, isKeyBindingRepresentable, type KeyBinding, normalizeKeyBindingKey } from './keyboard.js';
 import type { Command } from './palette.js';
 

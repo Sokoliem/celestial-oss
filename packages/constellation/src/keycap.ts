@@ -1,7 +1,7 @@
-import type { Color, SemanticTheme, TokenContract, TypographyToken } from '@celestial/core/corona';
-import { style } from '@celestial/core/corona';
-import type { ThemeContext, VNode } from '@celestial/core/nebula';
-import { row, text } from '@celestial/core/nebula';
+import type { Color, SemanticTheme, TokenContract, TypographyToken } from '@celestial-tui/core/corona';
+import { style } from '@celestial-tui/core/corona';
+import type { ThemeContext, VNode } from '@celestial-tui/core/nebula';
+import { row, text } from '@celestial-tui/core/nebula';
 import { type ConstellationThemedOptions, normalizeTone, resolveTheme, useTokens } from './theme.js';
 
 // ─── Token contract ─────────────────────────────────────────────────────────

@@ -141,7 +141,7 @@ export type EmitProtocol =
  *
  * @example
  * ```ts
- * import { detectCapabilities, canEmit } from '@celestial/atlas';
+ * import { detectCapabilities, canEmit } from '@celestial-tui/atlas';
  * const caps = detectCapabilities();
  * if (canEmit(caps, 'kitty-graphics')) {
  *   process.stdout.write(kittyEscape);

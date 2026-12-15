@@ -1,6 +1,6 @@
 // ── Core ────────────────────────────────────────────────────────────────
 
-export type { TokenizerState } from '@celestial/spectrum';
+export type { TokenizerState } from '@celestial-tui/spectrum';
 // ── AI Admonition Themes (C8) ───────────────────────────────────────────
 export { aiAdmonitionTheme } from './ai-admonition.js';
 // ── Anchors / spring scroll ─────────────────────────────────────────────
@@ -29,7 +29,7 @@ export {
 } from './fence-renderers/index.js';
 // ── Frontmatter (A4) ────────────────────────────────────────────────────
 export { extractFrontmatter } from './frontmatter.js';
-// Highlight types re-exported from @celestial/spectrum via highlight.ts
+// Highlight types re-exported from @celestial-tui/spectrum via highlight.ts
 export type {
   HighlightTheme,
   HighlightThemeName,

@@ -1,4 +1,4 @@
-import { column, focus, text, type VNode } from '@celestial/core/nebula';
+import { column, focus, text, type VNode } from '@celestial-tui/core/nebula';
 import { describe, expect, it } from 'vitest';
 import { auditA11y } from '../a11y-audit.js';
 import { a11y } from '../queries.js';

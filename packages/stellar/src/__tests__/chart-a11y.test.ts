@@ -1,4 +1,4 @@
-import { color, createTheme } from '@celestial/corona';
+import { color, createTheme } from '@celestial-tui/corona';
 import { afterEach, describe, expect, it } from 'vitest';
 import { embedChart } from '../chart-component.js';
 import {

@@ -1,4 +1,4 @@
-import type { BoxNode, RowNode, VNode } from '@celestial/nebula';
+import type { BoxNode, RowNode, VNode } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import { carousel, carouselUpdate, createCarouselModel, getCarouselOffset, isCarouselAnimating } from '../index.js';
 

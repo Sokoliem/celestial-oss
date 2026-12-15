@@ -6,8 +6,8 @@
  * automatic chart resizing when container dimensions change.
  */
 
-import type { VNode } from '@celestial/nebula';
-import { Sub } from '@celestial/nebula';
+import type { VNode } from '@celestial-tui/nebula';
+import { Sub } from '@celestial-tui/nebula';
 import { type BarChartOpts, chart, type LineChartOpts, type ScatterChartOpts } from './chart.js';
 import { boundedPositiveInteger, positiveNumber } from './validation.js';
 

@@ -5,7 +5,7 @@
 Your output stream isn't a TTY, or a wrapper (another terminal multiplexer,
 some IDE consoles, `node > out.txt`) is swallowing the escapes. Check
 `process.stdout.isTTY`. For logs, run the app inline
-(`app(config, { inline: true })`) or capture frames with `@celestial/test`
+(`app(config, { inline: true })`) or capture frames with `@celestial-tui/test`
 instead of scraping stdout.
 
 ## Colors are missing or wrong
@@ -15,7 +15,7 @@ instead of scraping stdout.
   Check what Atlas detected:
 
 ```ts
-import { getCapabilities } from '@celestial/atlas';
+import { getCapabilities } from '@celestial-tui/atlas';
 console.log(getCapabilities().colorLevel); // 'none' | '16' | '256' | 'truecolor'
 ```
 
@@ -64,7 +64,7 @@ things settle," that's `Cmd.debounce`.
 
 ## TSX doesn't compile
 
-- `jsxImportSource` must be `@celestial/core` (or `@celestial/nebula`), and
+- `jsxImportSource` must be `@celestial-tui/core` (or `@celestial-tui/nebula`), and
   `jsx` must be `react-jsx`.
 - Only the thirteen intrinsics exist (`box`, `text`, `row`, `column`,
   `scroll`, `focus`, `divider`, `badge`, `button`, `textInput`,
@@ -99,11 +99,11 @@ In a non-TTY environment prompts resolve their documented defaults
 
 ## Getting a deterministic repro
 
-`@celestial/test` runs your whole app headlessly. Ninety percent of "works on
+`@celestial-tui/test` runs your whole app headlessly. Ninety percent of "works on
 my machine" reports become a five-line repro:
 
 ```ts
-import { createTestApp } from '@celestial/test';
+import { createTestApp } from '@celestial-tui/test';
 
 const handle = createTestApp(config, { cols: 80, rows: 24 });
 handle.pressKey('x');

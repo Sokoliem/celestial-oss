@@ -1,4 +1,4 @@
-# @celestial/nebula
+# @celestial-tui/nebula
 
 ## 0.1.0-preview.2
 
@@ -65,14 +65,14 @@
   cursors, pointer capture, cancellation, keyboard parity, invalid inputs,
   constraints, persistence boundaries, and accessible separator metadata through
   framework-owned APIs.
-- Add a TSX/JSX layer with deterministic event ids, an honest intrinsic map, and automatic-transform runtimes (`./jsx`, `./jsx-runtime`, `./jsx-dev-runtime`) on both `@celestial/nebula` and `@celestial/core`; add the plugin-wired DevTools inspector (F12/Ctrl+D) with `AppHandle.getLayoutPlan()`/`getHitRegions()`; add `createStore`; make `Cmd.throttle` a true leading-edge throttle and document `Cmd.async`.
+- Add a TSX/JSX layer with deterministic event ids, an honest intrinsic map, and automatic-transform runtimes (`./jsx`, `./jsx-runtime`, `./jsx-dev-runtime`) on both `@celestial-tui/nebula` and `@celestial-tui/core`; add the plugin-wired DevTools inspector (F12/Ctrl+D) with `AppHandle.getLayoutPlan()`/`getHitRegions()`; add `createStore`; make `Cmd.throttle` a true leading-edge throttle and document `Cmd.async`.
 - 8914391: Make caught render errors observable instead of silent. The runtime still keeps an app running after an error thrown from update, view, subscriptions, or a lifecycle hook, but it now writes the message and stack to stderr when no `onRenderError` handler is supplied — previously the only trace was a single truncated terminal row that the next repaint erased. Opt out with the new `AppOptions.renderErrorReporting: 'silent'`.
 
   `createTestApp` now forwards `onRenderError`, exposes `handle.renderErrors()` / `handle.clearRenderErrors()`, and by default fails the test when the runtime catches an error. Previously the harness supplied no handler at all, so every test silently tolerated a broken update or view and could only fail if an assertion happened to cover the affected text. Pass `renderErrors: 'collect'` for tests that drive a failure on purpose.
 
   Add `PtyHarness.mark()` and `waitForText(match, { since })`. `waitForText` scans the whole accumulated transcript, so waiting on a string the program has already printed resolved immediately and synchronised nothing; marking first makes the wait mean "a new occurrence", which removes the need for unanchored sleeps in scenario tests.
 
-- aea524d: Export the state-persistence serializers from `@celestial/nebula`. `serializeForStorage`, `deserializeFromStorage`, `migrateData`, `PersistenceConfig`, and `PersistedData` were implemented and unit-tested but never re-exported from the package barrel, so no consumer could reach them.
+- aea524d: Export the state-persistence serializers from `@celestial-tui/nebula`. `serializeForStorage`, `deserializeFromStorage`, `migrateData`, `PersistenceConfig`, and `PersistedData` were implemented and unit-tested but never re-exported from the package barrel, so no consumer could reach them.
 
   Report a corrupt stored payload instead of silently discarding it. `deserializeFromStorage` still returns the fresh model so a damaged save cannot crash an app, but it now writes to stderr — previously a corrupt or truncated payload was indistinguishable from "nothing was ever saved", and a user whose state was thrown away had no signal. This matches the reporting the sibling version-skew branch already did.
 
@@ -87,7 +87,7 @@
 - Updated dependencies [2776d8b]
 - Updated dependencies [9407abc]
 - Updated dependencies [062aeae]
-  - @celestial/corona@0.1.0-preview.2
-  - @celestial/rosetta@0.1.0-preview.2
-  - @celestial/atlas@0.1.0-preview.2
-  - @celestial/aurora@0.1.0-preview.2
+  - @celestial-tui/corona@0.1.0-preview.2
+  - @celestial-tui/rosetta@0.1.0-preview.2
+  - @celestial-tui/atlas@0.1.0-preview.2
+  - @celestial-tui/aurora@0.1.0-preview.2

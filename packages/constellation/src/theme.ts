@@ -2,7 +2,7 @@
  * Constellation Theme — thin wrapper around corona's canonical theme system.
  *
  * All theme types, defaults, and resolution functions are re-exported from
- * @celestial/core/corona. Constellation adds only component-specific style helpers
+ * @celestial-tui/core/corona. Constellation adds only component-specific style helpers
  * (resolveTextStyle, resolveMutedStyle, resolveBorderStyle) and backward-
  * compatible type aliases for the deprecated Constellation* names.
  */
@@ -26,19 +26,19 @@ import {
   type TokenContract,
   type Tone,
   type TypographyToken,
-} from '@celestial/core/corona';
-import type { ThemeContext } from '@celestial/core/nebula';
+} from '@celestial-tui/core/corona';
+import type { ThemeContext } from '@celestial-tui/core/nebula';
 import { positiveInteger } from './internal.js';
 
 // ─── Backward-compatible type aliases ───────────────────────────────────────
 
-/** @deprecated Use `Tone` from `@celestial/core/corona` */
+/** @deprecated Use `Tone` from `@celestial-tui/core/corona` */
 export type ConstellationTone = Tone;
-/** @deprecated Use `Size` from `@celestial/core/corona` */
+/** @deprecated Use `Size` from `@celestial-tui/core/corona` */
 export type ConstellationSize = Size;
-/** @deprecated Use `SemanticTheme` from `@celestial/core/corona` */
+/** @deprecated Use `SemanticTheme` from `@celestial-tui/core/corona` */
 export type ConstellationTheme = SemanticTheme;
-/** @deprecated Use `ThemeInput` from `@celestial/core/corona` */
+/** @deprecated Use `ThemeInput` from `@celestial-tui/core/corona` */
 export type ConstellationThemeInput = ThemeInput;
 
 export interface ConstellationThemedOptions {
@@ -51,10 +51,10 @@ export interface ConstellationThemedOptions {
 
 export const defaultConstellationTheme = defaultTheme;
 
-/** @deprecated Use `createTheme` from `@celestial/core/corona` */
+/** @deprecated Use `createTheme` from `@celestial-tui/core/corona` */
 export const createConstellationTheme = createTheme;
 
-/** @deprecated Use `createTheme` from `@celestial/core/corona` */
+/** @deprecated Use `createTheme` from `@celestial-tui/core/corona` */
 export const resolveConstellationTheme = createTheme;
 
 const TONES: ReadonlySet<string> = new Set(['neutral', 'accent', 'info', 'success', 'warning', 'danger']);
@@ -103,8 +103,8 @@ export function clampWidth(width: number | undefined, fallback: number): number 
 
 // ─── Token resolution bridge ──────────────────────────────────────────────
 
-export type { StateToken, TokenContract, TypographyToken } from '@celestial/core/corona';
-export type { ThemeContext } from '@celestial/core/nebula';
+export type { StateToken, TokenContract, TypographyToken } from '@celestial-tui/core/corona';
+export type { ThemeContext } from '@celestial-tui/core/nebula';
 
 /**
  * Resolve a component's token contract against the current theme.
@@ -153,7 +153,7 @@ export function resolveScale(config: { themeCtx?: ThemeContext; theme?: ThemeInp
   return theme.scales[normalizeTone(tone)];
 }
 
-export type { ColorScale } from '@celestial/core/corona';
+export type { ColorScale } from '@celestial-tui/core/corona';
 
 // ─── Typography & State helpers ─────────────────────────────────────────
 

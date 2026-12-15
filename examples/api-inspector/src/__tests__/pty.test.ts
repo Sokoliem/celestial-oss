@@ -1,5 +1,5 @@
 import { fileURLToPath } from 'node:url';
-import { createPtyHarness } from '@celestial/test/pty';
+import { createPtyHarness } from '@celestial-tui/test/pty';
 import { describe, expect, it } from 'vitest';
 
 describe('API inspector PTY', () => {

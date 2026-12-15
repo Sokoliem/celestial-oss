@@ -32,7 +32,7 @@ export const TEMPLATES: Record<string, TemplateDefinition> = {
     name: 'Counter (Classic Elm Architecture)',
     description: 'Clean TEA starter with model, update, view, and keyboard subscriptions',
     files: {
-      'src/app.ts': `import { type AppConfig, Cmd, color, column, style, Sub, text } from '@celestial/core';
+      'src/app.ts': `import { type AppConfig, Cmd, color, column, style, Sub, text } from '@celestial-tui/core';
 
 export interface Model {
   count: number;
@@ -70,12 +70,12 @@ export const config: AppConfig<Model, CounterMsg> = {
     ),
 };
 `,
-      'src/index.ts': `import { app } from '@celestial/core';
+      'src/index.ts': `import { app } from '@celestial-tui/core';
 import { config } from './app.js';
 
 app(config);
 `,
-      'src/app.test.ts': `import { createTestApp } from '@celestial/test';
+      'src/app.test.ts': `import { createTestApp } from '@celestial-tui/test';
 import { describe, expect, it } from 'vitest';
 import { config } from './app.js';
 
@@ -119,8 +119,8 @@ jobs:
     name: 'Declarative TSX / JSX App',
     description: 'Modern TSX starter with <Box>, <Text>, <Button>, and clickable buttons',
     files: {
-      'src/app.tsx': `import { type AppConfig, Cmd, color, Sub } from '@celestial/core';
-import { Box, Button, Divider, Row, Text } from '@celestial/core/jsx';
+      'src/app.tsx': `import { type AppConfig, Cmd, color, Sub } from '@celestial-tui/core';
+import { Box, Button, Divider, Row, Text } from '@celestial-tui/core/jsx';
 
 export interface Model {
   count: number;
@@ -178,12 +178,12 @@ export const config: AppConfig<Model, AppMsg> = {
     ),
 };
 `,
-      'src/index.tsx': `import { app } from '@celestial/core';
+      'src/index.tsx': `import { app } from '@celestial-tui/core';
 import { config } from './app.js';
 
 app(config);
 `,
-      'src/app.test.tsx': `import { createTestApp } from '@celestial/test';
+      'src/app.test.tsx': `import { createTestApp } from '@celestial-tui/test';
 import { describe, expect, it } from 'vitest';
 import { config } from './app.js';
 
@@ -227,8 +227,8 @@ jobs:
     name: 'AI Coding Assistant TUI',
     description: 'AI chat interface with a tool execution card and syntax-highlighted diff viewer',
     files: {
-      'src/app.ts': `import { type AppConfig, Cmd, color, column, style, Sub, text } from '@celestial/core';
-import { diffViewer, toolCall, type ToolCallModel, type ToolCallMsg } from '@celestial/ui';
+      'src/app.ts': `import { type AppConfig, Cmd, color, column, style, Sub, text } from '@celestial-tui/core';
+import { diffViewer, toolCall, type ToolCallModel, type ToolCallMsg } from '@celestial-tui/ui';
 
 // Interactive components are constructed once; the host app threads their
 // model and messages through its own update loop.
@@ -299,12 +299,12 @@ export const config: AppConfig<Model, AgentMsg> = {
     ),
 };
 `,
-      'src/index.ts': `import { app } from '@celestial/core';
+      'src/index.ts': `import { app } from '@celestial-tui/core';
 import { config } from './app.js';
 
 app(config);
 `,
-      'src/app.test.ts': `import { createTestApp } from '@celestial/test';
+      'src/app.test.ts': `import { createTestApp } from '@celestial-tui/test';
 import { describe, expect, it } from 'vitest';
 import { config } from './app.js';
 
@@ -348,7 +348,7 @@ jobs:
     name: 'Minimal Prompt CLI (Clack / Inquirer style)',
     description: 'Interactive CLI that prompts the user and cleanly exits to stdout',
     files: {
-      'src/index.ts': `import { inlinePrompt, PromptCancelledError } from '@celestial/ui';
+      'src/index.ts': `import { inlinePrompt, PromptCancelledError } from '@celestial-tui/ui';
 
 async function main() {
   console.log('\\x1b[1m\\x1b[36m┌  Welcome to your CLI Tool\\x1b[0m\\n');
@@ -389,7 +389,7 @@ main().catch((error) => {
   process.exitCode = 1;
 });
 `,
-      'src/index.test.ts': `import { inlinePrompt, PromptCancelledError } from '@celestial/ui';
+      'src/index.test.ts': `import { inlinePrompt, PromptCancelledError } from '@celestial-tui/ui';
 import { describe, expect, it } from 'vitest';
 
 describe('inlinePrompt in non-interactive environments (CI, pipes)', () => {
@@ -464,11 +464,11 @@ export function scaffoldProject(options: ScaffoldOptions): string[] {
       test: 'vitest run',
     },
     dependencies: {
-      '@celestial/core': '^0.1.0-preview.1',
-      '@celestial/ui': '^0.1.0-preview.1',
+      '@celestial-tui/core': '^0.1.0-preview.1',
+      '@celestial-tui/ui': '^0.1.0-preview.1',
     },
     devDependencies: {
-      '@celestial/test': '^0.1.0-preview.1',
+      '@celestial-tui/test': '^0.1.0-preview.1',
       tsup: '^8.3.0',
       tsx: '^4.19.0',
       typescript: '^5.9.3',
@@ -488,7 +488,7 @@ export function scaffoldProject(options: ScaffoldOptions): string[] {
       module: 'NodeNext',
       moduleResolution: 'NodeNext',
       jsx: 'react-jsx',
-      jsxImportSource: '@celestial/core',
+      jsxImportSource: '@celestial-tui/core',
       strict: true,
       esModuleInterop: true,
       skipLibCheck: true,

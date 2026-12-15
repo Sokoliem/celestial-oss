@@ -3,7 +3,7 @@
 /**
  * Deterministic offline demo recorder.
  *
- * Drives the supported demos headlessly through @celestial/test, rasterizes
+ * Drives the supported demos headlessly through @celestial-tui/test, rasterizes
  * the framework's own styled cell grids with the vendored public-domain
  * unscii-16 bitmap font (scripts/vendor/unscii-16-subset.bin), and writes
  * animated GIFs to docs/media/. No terminal, PTY, ffmpeg, or network needed —
@@ -16,8 +16,8 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { planLayout, rasterize } from '@celestial/core/nebula';
-import { createTestApp } from '@celestial/test';
+import { planLayout, rasterize } from '@celestial-tui/core/nebula';
+import { createTestApp } from '@celestial-tui/test';
 import { createCelestialShowcaseApp } from '../examples/celestial-showcase/src/app.js';
 import { createTaskConsoleApp } from '../examples/task-console/src/app.js';
 import { createApiInspectorApp } from '../examples/api-inspector/src/app.js';

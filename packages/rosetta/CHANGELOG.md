@@ -1,4 +1,4 @@
-# @celestial/rosetta
+# @celestial-tui/rosetta
 
 ## 0.1.0-preview.2
 
@@ -11,4 +11,4 @@
 - Updated dependencies [a723fb0]
 - Updated dependencies [2776d8b]
 - Updated dependencies [9407abc]
-  - @celestial/corona@0.1.0-preview.2
+  - @celestial-tui/corona@0.1.0-preview.2

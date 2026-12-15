@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import { renderMarkdown } from '../renderer.js';
 
-vi.mock('@celestial/nexus', () => ({
+vi.mock('@celestial-tui/nexus', () => ({
   hyperlink: (text: string, url: string) => `\x1b]8;;${url}\x07${text}\x1b]8;;\x07`,
 }));
 

@@ -1,11 +1,11 @@
 /**
  * Pulsar Syntax Highlighter
  *
- * Thin wrapper around @celestial/spectrum's state-machine highlighting engine.
+ * Thin wrapper around @celestial-tui/spectrum's state-machine highlighting engine.
  * Preserves pulsar's public API for backward compatibility.
  */
 
-import type { HighlightTheme, HighlightThemeName, LanguageGrammar, TokenizerState } from '@celestial/spectrum';
+import type { HighlightTheme, HighlightThemeName, LanguageGrammar, TokenizerState } from '@celestial-tui/spectrum';
 import {
   createTheme,
   getTheme,
@@ -16,7 +16,7 @@ import {
   initialState as spectrumInitialState,
   listLanguages as spectrumListLanguages,
   registerLanguage as spectrumRegisterLanguage,
-} from '@celestial/spectrum';
+} from '@celestial-tui/spectrum';
 
 // ── Re-export types for backward compatibility ─────────────────────────
 export type { HighlightTheme, HighlightThemeName, LanguageGrammar };

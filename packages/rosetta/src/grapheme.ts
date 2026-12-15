@@ -1,5 +1,5 @@
 /**
- * @celestial/rosetta — Grapheme cluster segmentation.
+ * @celestial-tui/rosetta — Grapheme cluster segmentation.
  *
  * Provides utilities for splitting text into user-perceived characters
  * (grapheme clusters), which is essential for correct cursor movement,
@@ -9,7 +9,7 @@
  * environments without it.
  */
 
-import { graphemeCellWidth } from '@celestial/corona';
+import { graphemeCellWidth } from '@celestial-tui/corona';
 
 // ── Segmenter availability ──────────────────────────────────────────────
 

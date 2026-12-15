@@ -1,4 +1,4 @@
-import { type AppConfig, Cmd, Sub, text } from '@celestial/core/nebula';
+import { type AppConfig, Cmd, Sub, text } from '@celestial-tui/core/nebula';
 import { afterEach, describe, expect, it } from 'vitest';
 import { createInteractionRecorder } from '../interactions.js';
 import { createTestApp, type TestAppHandle } from '../test-app.js';

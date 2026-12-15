@@ -11,7 +11,7 @@
  *   renderMarkdown(source, { aiAdmonitionThemes: { 'ai-thinking': aiAdmonitionTheme('ai-thinking') } });
  */
 
-import { color, style } from '@celestial/corona';
+import { color, style } from '@celestial-tui/corona';
 import { markdownGlyph } from './markdown-glyphs.js';
 import type { AdmonitionKind, AdmonitionThemeOverride } from './types.js';
 

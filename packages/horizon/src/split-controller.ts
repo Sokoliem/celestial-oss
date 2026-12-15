@@ -5,8 +5,8 @@ import {
   type SplitterDirection,
   type SplitterPaneSpec,
   type SplitterSnapshot,
-} from '@celestial/core/gravity';
-import type { ComponentNode } from '@celestial/core/nebula';
+} from '@celestial-tui/core/gravity';
+import type { ComponentNode } from '@celestial-tui/core/nebula';
 
 export type {
   SplitterController,
@@ -14,7 +14,7 @@ export type {
   SplitterPaneSpec,
   SplitterSnapshot,
 };
-export type { SplitterPaneSnapshot } from '@celestial/core/gravity';
+export type { SplitterPaneSnapshot } from '@celestial-tui/core/gravity';
 
 export interface HorizonSplitControllerOptions<TId extends string = string> {
   direction: SplitterDirection;

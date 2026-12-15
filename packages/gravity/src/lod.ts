@@ -9,8 +9,8 @@
  * adapts the *semantic content* shown.
  */
 
-import type { VNode } from '@celestial/nebula';
-import { column, row } from '@celestial/nebula';
+import type { VNode } from '@celestial-tui/nebula';
+import { column, row } from '@celestial-tui/nebula';
 
 // ─── Types ──────────────────────────────────────────────────────────────────
 

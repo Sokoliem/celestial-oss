@@ -1,4 +1,4 @@
-# @celestial/demo-showcase
+# @celestial-tui/demo-showcase
 
 ## 0.0.1-preview.0
 
@@ -24,14 +24,14 @@
 - Updated dependencies [062aeae]
 - Updated dependencies [9407abc]
 - Updated dependencies [5a8168a]
-  - @celestial/ui@0.1.0-preview.2
-  - @celestial/rosetta@0.1.0-preview.2
-  - @celestial/orbit@0.1.0-preview.2
-  - @celestial/spectrum@0.1.0-preview.2
-  - @celestial/mirage@0.1.0-preview.2
-  - @celestial/nova@0.1.0-preview.2
-  - @celestial/stellar@0.1.0-preview.2
-  - @celestial/pulsar@0.1.0-preview.2
-  - @celestial/core@0.1.0-preview.2
-  - @celestial/horizon@0.1.0-preview.2
-  - @celestial/compass@0.1.0-preview.2
+  - @celestial-tui/ui@0.1.0-preview.2
+  - @celestial-tui/rosetta@0.1.0-preview.2
+  - @celestial-tui/orbit@0.1.0-preview.2
+  - @celestial-tui/spectrum@0.1.0-preview.2
+  - @celestial-tui/mirage@0.1.0-preview.2
+  - @celestial-tui/nova@0.1.0-preview.2
+  - @celestial-tui/stellar@0.1.0-preview.2
+  - @celestial-tui/pulsar@0.1.0-preview.2
+  - @celestial-tui/core@0.1.0-preview.2
+  - @celestial-tui/horizon@0.1.0-preview.2
+  - @celestial-tui/compass@0.1.0-preview.2

@@ -5,14 +5,14 @@ import {
   Sub,
   subKind,
   type VNode,
-} from '@celestial/core/nebula';
-import { measureTextWidth } from '@celestial/rosetta';
+} from '@celestial-tui/core/nebula';
+import { measureTextWidth } from '@celestial-tui/rosetta';
 import {
   assertMouseKeyboardParity,
   auditA11y,
   createTestApp,
   renderToLines,
-} from '@celestial/test';
+} from '@celestial-tui/test';
 import { describe, expect, it } from 'vitest';
 import { MAX_RENDER_CELLS } from '../internal.js';
 import {

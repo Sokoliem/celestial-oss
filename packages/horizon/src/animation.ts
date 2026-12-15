@@ -1,4 +1,4 @@
-import { type Animation, spring as createSpring, easing, type SpringConfig, type TweenConfig } from '@celestial/core/aurora';
+import { type Animation, spring as createSpring, easing, type SpringConfig, type TweenConfig } from '@celestial-tui/core/aurora';
 import { clampFinite, MAX_CELL_SIZE } from './internal.js';
 
 interface NumberAnimation extends Animation<number> {

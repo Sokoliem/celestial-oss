@@ -1,5 +1,5 @@
-import { createActionRegistry, getVNodeMeta, text } from '@celestial/core/nebula';
-import { auditA11y, renderToText } from '@celestial/test';
+import { createActionRegistry, getVNodeMeta, text } from '@celestial-tui/core/nebula';
+import { auditA11y, renderToText } from '@celestial-tui/test';
 import { describe, expect, it } from 'vitest';
 import { createAppShell } from '../app-shell.js';
 import { createAppShellView } from '../app-shell-view.js';

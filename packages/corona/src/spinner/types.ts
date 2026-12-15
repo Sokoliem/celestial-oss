@@ -1,5 +1,5 @@
 /**
- * Core types for the spinner engine used by @celestial/corona.
+ * Core types for the spinner engine used by @celestial-tui/corona.
  *
  * A spinner is defined by its frames and interval. Frames can be static strings
  * or dynamically generated via a function of the current tick. The engine

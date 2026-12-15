@@ -1,4 +1,4 @@
-import type { ComponentRenderContext } from '@celestial/nebula';
+import type { ComponentRenderContext } from '@celestial-tui/nebula';
 import { getTerminalSize } from './context.js';
 import { useSafeAreaInsets } from './safe-area.js';
 import type {

@@ -109,7 +109,9 @@ function moduleReferences(file, { rejectComputedImports }) {
 }
 
 function celestialPackageName(specifier) {
-  return /^(@celestial\/[^/]+)/.exec(specifier)?.[1];
+  // Matches the published scope and the legacy private @celestial/ scope, so
+  // any leftover import of a private monorepo package is still rejected.
+  return /^(@celestial(?:-tui)?\/[^/]+)/.exec(specifier)?.[1];
 }
 
 function isTestFile(file) {
@@ -229,7 +231,7 @@ for (const entry of manifests) {
 
   for (const section of ['dependencies', 'optionalDependencies', 'peerDependencies', 'devDependencies']) {
     for (const dependencyName of Object.keys(manifest[section] ?? {})) {
-      if (dependencyName.startsWith('@celestial/') && !previewPackageSet.has(dependencyName)) {
+      if (/^@celestial(?:-tui)?\//.test(dependencyName) && !previewPackageSet.has(dependencyName)) {
         errors.push(`${manifest.name} ${section} references private package ${dependencyName}`);
       }
     }
@@ -252,12 +254,12 @@ for (const [demoName, definition] of Object.entries(previewDemos)) {
   if (manifest.publishConfig !== undefined) errors.push(`${demoName} must not define publishConfig`);
 
   for (const dependencyName of Object.keys(manifest.dependencies ?? {})) {
-    if (dependencyName.startsWith('@celestial/') && !allowedRuntimeImports.has(dependencyName)) {
+    if (dependencyName.startsWith('@celestial-tui/') && !allowedRuntimeImports.has(dependencyName)) {
       errors.push(`${demoName} dependencies references unsupported package ${dependencyName}`);
     }
   }
   for (const dependencyName of Object.keys(manifest.devDependencies ?? {})) {
-    if (dependencyName.startsWith('@celestial/') && dependencyName !== '@celestial/test' && !allowedRuntimeImports.has(dependencyName)) {
+    if (dependencyName.startsWith('@celestial-tui/') && dependencyName !== '@celestial-tui/test' && !allowedRuntimeImports.has(dependencyName)) {
       errors.push(`${demoName} devDependencies references unsupported package ${dependencyName}`);
     }
   }
@@ -266,17 +268,17 @@ for (const [demoName, definition] of Object.entries(previewDemos)) {
     for (const { specifier, location } of moduleReferences(file, { rejectComputedImports: true })) {
       const packageName = celestialPackageName(specifier);
       if (!packageName) continue;
-      const allowed = allowedRuntimeImports.has(packageName) || (isTestFile(file) && packageName === '@celestial/test');
+      const allowed = allowedRuntimeImports.has(packageName) || (isTestFile(file) && packageName === '@celestial-tui/test');
       if (!allowed) errors.push(`${location} imports unsupported preview surface ${specifier}`);
     }
   }
 }
 
-const horizon = byName.get('@celestial/horizon')?.manifest;
+const horizon = byName.get('@celestial-tui/horizon')?.manifest;
 if (horizon && horizon.private !== true) {
-  const celestialRuntimeDependencies = Object.keys(horizon.dependencies ?? {}).filter((name) => name.startsWith('@celestial/'));
-  if (celestialRuntimeDependencies.length !== 1 || celestialRuntimeDependencies[0] !== '@celestial/core') {
-    errors.push('@celestial/horizon may be public only when its sole Celestial runtime dependency is @celestial/core');
+  const celestialRuntimeDependencies = Object.keys(horizon.dependencies ?? {}).filter((name) => name.startsWith('@celestial-tui/'));
+  if (celestialRuntimeDependencies.length !== 1 || celestialRuntimeDependencies[0] !== '@celestial-tui/core') {
+    errors.push('@celestial-tui/horizon may be public only when its sole Celestial runtime dependency is @celestial-tui/core');
   }
 }
 

@@ -1,8 +1,8 @@
-import type { Color, SemanticTheme, ThemeInput, TokenContract } from '@celestial/core/corona';
-import { border, sanitizeTerminalText, style } from '@celestial/core/corona';
-import type { Sub as Subscription, ThemeContext, VNode } from '@celestial/core/nebula';
-import { box, column, empty, event, focus, measure, row, Sub, scroll, setVNodeMeta, text } from '@celestial/core/nebula';
-import { padCellText, wrapCellText } from '@celestial/rosetta';
+import type { Color, SemanticTheme, ThemeInput, TokenContract } from '@celestial-tui/core/corona';
+import { border, sanitizeTerminalText, style } from '@celestial-tui/core/corona';
+import type { Sub as Subscription, ThemeContext, VNode } from '@celestial-tui/core/nebula';
+import { box, column, empty, event, focus, measure, row, Sub, scroll, setVNodeMeta, text } from '@celestial-tui/core/nebula';
+import { padCellText, wrapCellText } from '@celestial-tui/rosetta';
 import { generateFocusGroupId } from './focus-group.js';
 import { MAX_RENDER_CELLS } from './internal.js';
 import {

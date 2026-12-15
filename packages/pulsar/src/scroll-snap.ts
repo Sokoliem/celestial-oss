@@ -17,7 +17,7 @@
  *   overlay.scrollTo(line);
  */
 
-import { spring as createSpring } from '@celestial/aurora';
+import { spring as createSpring } from '@celestial-tui/aurora';
 
 export interface BlockBoundary {
   readonly startLine: number;

@@ -6,14 +6,14 @@
  * On release, a spring animation commits (→ 1) or cancels (→ 0) based on
  * velocity and distance thresholds.
  *
- * This bridges @celestial/nexus (gesture producer) → @celestial/nova
- * (transition renderer) → @celestial/aurora (spring physics for settle).
+ * This bridges @celestial-tui/nexus (gesture producer) → @celestial-tui/nova
+ * (transition renderer) → @celestial-tui/aurora (spring physics for settle).
  *
  * Pure state machine — no side effects, no subscriptions, no mutation.
  */
 
-import type { SpringPreset } from '@celestial/aurora';
-import { spring as createSpring, type SpringAnimation } from '@celestial/aurora';
+import type { SpringPreset } from '@celestial-tui/aurora';
+import { spring as createSpring, type SpringAnimation } from '@celestial-tui/aurora';
 import { type MotionPreference, shouldReduceMotion } from './motion.js';
 import { applyStrategy } from './strategies/dispatch.js';
 import type { FlipAxis } from './strategies/flip.js';

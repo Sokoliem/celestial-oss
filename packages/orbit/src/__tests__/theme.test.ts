@@ -1,5 +1,5 @@
-import { color, defaultTheme } from '@celestial/corona';
-import { createThemeContext } from '@celestial/nebula';
+import { color, defaultTheme } from '@celestial-tui/corona';
+import { createThemeContext } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import { feedbackColor, formColor, orbitToneColor, resolveOrbitTheme } from '../theme.js';
 

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import * as test from '../index.js';
 
-describe('@celestial/test preview surface', () => {
+describe('@celestial-tui/test preview surface', () => {
   it('provides deterministic headless helpers', () => {
     expect(test.MockTerminal).toBeTypeOf('function');
     expect(test.createTestApp).toBeTypeOf('function');

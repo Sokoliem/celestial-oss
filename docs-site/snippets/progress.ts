@@ -1,5 +1,5 @@
-import { color, style } from '@celestial/core/corona';
-import { column, progressBar, row, spinnerEl, text } from '@celestial/core/nebula';
+import { color, style } from '@celestial-tui/core/corona';
+import { column, progressBar, row, spinnerEl, text } from '@celestial-tui/core/nebula';
 
 /**
  * progressBar takes a 0..1 ratio and renders one text node; spinnerEl renders

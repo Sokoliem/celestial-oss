@@ -1,4 +1,4 @@
-import { extractNodeText } from '@celestial/core/nebula';
+import { extractNodeText } from '@celestial-tui/core/nebula';
 import { describe, expect, it, vi } from 'vitest';
 import { type SelectConfig, type SelectModel, select } from '../select.js';
 
@@ -242,7 +242,7 @@ describe('select', () => {
     const component = select({ options: many, display: 'listbox', maxVisibleOptions: 5 });
     let [model] = component.init();
     // Initial state: first 5 items visible.
-    let labels = (component.view(model) as { kind: 'column'; children: import('@celestial/core/nebula').VNode[] }).children.map(extractNodeText);
+    let labels = (component.view(model) as { kind: 'column'; children: import('@celestial-tui/core/nebula').VNode[] }).children.map(extractNodeText);
     expect(labels.some((l) => l.includes('Item 0'))).toBe(true);
     expect(labels.some((l) => l.includes('Item 4'))).toBe(true);
     expect(labels.some((l) => l.includes('Item 10'))).toBe(false);
@@ -252,7 +252,7 @@ describe('select', () => {
       [model] = component.update({ type: 'down' }, model);
     }
     expect(model.highlighted).toBe(12);
-    labels = (component.view(model) as { kind: 'column'; children: import('@celestial/core/nebula').VNode[] }).children.map(extractNodeText);
+    labels = (component.view(model) as { kind: 'column'; children: import('@celestial-tui/core/nebula').VNode[] }).children.map(extractNodeText);
     expect(labels.some((l) => l.includes('Item 12'))).toBe(true);
     expect(labels.some((l) => l.includes('Item 0'))).toBe(false);
   });

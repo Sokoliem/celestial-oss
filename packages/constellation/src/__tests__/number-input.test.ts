@@ -1,4 +1,4 @@
-import { extractNodeText, subKind, type VNode } from '@celestial/nebula';
+import { extractNodeText, subKind, type VNode } from '@celestial-tui/nebula';
 import { describe, expect, it, vi } from 'vitest';
 import { numberInput } from '../number-input.js';
 

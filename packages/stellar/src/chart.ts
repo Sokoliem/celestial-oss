@@ -4,8 +4,8 @@
  * Provides line, bar, scatter, stacked bar, and sparkline charts
  * rendered via braille-dot pixels on a BrailleCanvas.
  */
-import type { Color } from '@celestial/corona';
-import type { VNode } from '@celestial/nebula';
+import type { Color } from '@celestial-tui/corona';
+import type { VNode } from '@celestial-tui/nebula';
 import { type CanvasMode, canvas } from './canvas.js';
 import { safeMax, safeMin } from './math-utils.js';
 import { boundedPositiveInteger, chartSize, finiteNumber, finiteValues, nonNegativeInteger, rangeRatio } from './validation.js';

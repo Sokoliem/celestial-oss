@@ -4,7 +4,7 @@
  * A tabbed container that shows a tab bar and the active tab's content.
  */
 
-import type { ColumnNode, RowNode, TextNode, VNode } from '@celestial/core/nebula';
+import type { ColumnNode, RowNode, TextNode, VNode } from '@celestial-tui/core/nebula';
 import { boundedInteger, MAX_SPLIT_PANES } from './internal.js';
 
 export interface TabConfig {

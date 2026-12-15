@@ -4,8 +4,8 @@
  * Find elements by visible text, ARIA role, test ID, or label.
  */
 
-import { type AriaAttrs, type AriaRole, type LayoutPlan, planLayout, rasterize, type VNode } from '@celestial/core/nebula';
-import { visualWidth } from '@celestial/core/corona';
+import { type AriaAttrs, type AriaRole, type LayoutPlan, planLayout, rasterize, type VNode } from '@celestial-tui/core/nebula';
+import { visualWidth } from '@celestial-tui/core/corona';
 import { setMeta } from './metadata.js';
 import { collectNodesFromPlan, extractTextRuns, type FoundNode, type FoundNodeSelectorInfo, findFocusNodeFromPlan, type TextRun } from './tree.js';
 import type { QueryResult, TerminalPreset, TextMatch } from './types.js';

@@ -1,4 +1,4 @@
-import type { Color } from '@celestial/corona';
+import type { Color } from '@celestial-tui/corona';
 import type { AriaAttrs, AriaRole } from '../a11y.js';
 import type { CellGrid, LayoutPlan, StyleAttrs, VNode } from '../vdom.js';
 

@@ -1,4 +1,4 @@
-import { getVNodeMeta, text } from '@celestial/core/nebula';
+import { getVNodeMeta, text } from '@celestial-tui/core/nebula';
 import { describe, expect, it, vi } from 'vitest';
 import { virtualList } from '../virtual-list.js';
 

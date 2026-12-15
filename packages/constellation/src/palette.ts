@@ -1,4 +1,4 @@
-import { segmentGraphemes } from '@celestial/rosetta';
+import { segmentGraphemes } from '@celestial-tui/rosetta';
 import { fuzzyFilter } from './fuzzy.js';
 import { moveOptionHighlight } from './option-list-view.js';
 

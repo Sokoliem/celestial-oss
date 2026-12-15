@@ -1,4 +1,4 @@
-import { type AppConfig, box, Cmd, column, component, empty, event, row, Sub, text, type VNode } from '@celestial/core/nebula';
+import { type AppConfig, box, Cmd, column, component, empty, event, row, Sub, text, type VNode } from '@celestial-tui/core/nebula';
 import { afterEach, describe, expect, it } from 'vitest';
 import { MockTerminal } from '../mock-terminal.js';
 import { mockFetch } from '../mocks.js';

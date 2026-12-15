@@ -1,5 +1,5 @@
-import { type Color, color } from '@celestial/core/corona';
-import { column, flex, text, type VNode } from '@celestial/core/nebula';
+import { type Color, color } from '@celestial-tui/core/corona';
+import { column, flex, text, type VNode } from '@celestial-tui/core/nebula';
 import { type PanelStyle, panel } from './panel.js';
 import { splitPane } from './split.js';
 

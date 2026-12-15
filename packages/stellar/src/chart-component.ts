@@ -45,10 +45,10 @@
  * ```
  */
 
-import type { EasingFn } from '@celestial/aurora';
-import { easing as easingLib } from '@celestial/aurora';
-import type { CellShader, Cmd, FrameInfo, LayoutRects, MouseEventData, Sub, VNode } from '@celestial/nebula';
-import { Cmd as CmdNS, Sub as SubNS } from '@celestial/nebula';
+import type { EasingFn } from '@celestial-tui/aurora';
+import { easing as easingLib } from '@celestial-tui/aurora';
+import type { CellShader, Cmd, FrameInfo, LayoutRects, MouseEventData, Sub, VNode } from '@celestial-tui/nebula';
+import { Cmd as CmdNS, Sub as SubNS } from '@celestial-tui/nebula';
 import type { CanvasMode } from './canvas.js';
 import type { ChartLayer } from './layers.js';
 import { composeChart } from './layers.js';

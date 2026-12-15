@@ -1,6 +1,6 @@
-import type { EasingFn } from '@celestial/aurora';
-import { easing as easingLib } from '@celestial/aurora';
-import { type Color, color as coronaColor, highlightColor as defaultHighlightColor } from '@celestial/corona';
+import type { EasingFn } from '@celestial-tui/aurora';
+import { easing as easingLib } from '@celestial-tui/aurora';
+import { type Color, color as coronaColor, highlightColor as defaultHighlightColor } from '@celestial-tui/corona';
 import { colorToHSL, interpolateColor } from './interpolate.js';
 import { type MotionEffectOpts, motionTick } from './motion.js';
 import { positionedGraphemes, RESET, stripAnsi, visualWidth } from './utils.js';

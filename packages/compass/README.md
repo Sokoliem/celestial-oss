@@ -1,4 +1,4 @@
-# @celestial/compass
+# @celestial-tui/compass
 
 Validated, dependency-free navigation primitives for terminal applications.
 Compass provides local URL parsing, deterministic route matching, immutable
@@ -10,7 +10,7 @@ views or own animation.
 Celestial is currently pre-release:
 
 ```bash
-pnpm add @celestial/compass@preview
+pnpm add @celestial-tui/compass@preview
 ```
 
 Contributors using Compass inside this monorepo should reference the workspace
@@ -19,7 +19,7 @@ package instead:
 ```json
 {
   "dependencies": {
-    "@celestial/compass": "workspace:*"
+    "@celestial-tui/compass": "workspace:*"
   }
 }
 ```
@@ -30,7 +30,7 @@ Compass accepts only local URLs beginning with `/`. Parsed queries preserve
 pair order and repeated keys.
 
 ```ts
-import { parseUrl, serializeUrl } from '@celestial/compass';
+import { parseUrl, serializeUrl } from '@celestial-tui/compass';
 
 const location = parseUrl('/users/alice?tab=files&tag=a&tag=b#recent');
 // {
@@ -56,7 +56,7 @@ Routes have stable IDs. Static segments outrank named parameters, which
 outrank a terminal named catch-all, regardless of declaration order.
 
 ```ts
-import { matchRoute } from '@celestial/compass';
+import { matchRoute } from '@celestial-tui/compass';
 
 const routes = [
   { id: 'user', pattern: '/users/:id' },
@@ -87,7 +87,7 @@ import {
   createRouter,
   currentLocation,
   pushHistory,
-} from '@celestial/compass';
+} from '@celestial-tui/compass';
 
 let history = createHistory('/');
 history = pushHistory(history, '/users/alice');
@@ -133,7 +133,7 @@ through `screen:dismiss`, which records a dismissal receipt.
 import {
   createScreenStack,
   screenStackUpdate,
-} from '@celestial/compass';
+} from '@celestial-tui/compass';
 
 let screens = createScreenStack({ id: 'home' });
 screens = screenStackUpdate(

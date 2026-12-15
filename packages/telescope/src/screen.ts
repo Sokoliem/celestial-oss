@@ -5,7 +5,7 @@
  * event simulation, and async utilities — all in one object.
  */
 
-import type { AriaRole, VNode } from '@celestial/core/nebula';
+import type { AriaRole, VNode } from '@celestial-tui/core/nebula';
 import {
   waitFor as asyncWaitFor,
   waitForAnnouncement as asyncWaitForAnnouncement,

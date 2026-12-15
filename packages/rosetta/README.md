@@ -1,4 +1,4 @@
-# @celestial/rosetta
+# @celestial-tui/rosetta
 
 Internationalization, RTL/bidi text support, grapheme segmentation, locale resolution, and locale-aware formatting for the Celestial TUI framework. Uses built-in Intl APIs plus Corona's terminal width tables.
 
@@ -19,7 +19,7 @@ Celestial is pre-release and not published to npm yet. Clone the monorepo, run t
 ## Quick Start
 
 ```typescript
-import { formatCompactMetric, formatDisplayLabel, resolveLocale, truncateText } from '@celestial/rosetta';
+import { formatCompactMetric, formatDisplayLabel, resolveLocale, truncateText } from '@celestial-tui/rosetta';
 
 const locale = resolveLocale('ar-EG', {
   supportedLocales: ['en-US', 'ar-EG'],
@@ -38,7 +38,7 @@ formatDisplayLabel('مرحبا / hello', { width: 12, baseDirection: 'auto', pad
 ### Message Formatting
 
 ```typescript
-import { formatMessage, translateMessage } from '@celestial/rosetta';
+import { formatMessage, translateMessage } from '@celestial-tui/rosetta';
 
 formatMessage('Hello {name}', { name: 'World' });
 formatMessage('{count, plural, one {# item} other {# items}}', { count: 1 }, 'en');
@@ -49,7 +49,7 @@ formatMessage("Escaped: '{not_a_var}'", {});
 ### Message Catalog Translation
 
 ```typescript
-import { translateMessage } from '@celestial/rosetta';
+import { translateMessage } from '@celestial-tui/rosetta';
 
 const catalog = {
   greeting: 'Hello {name}',
@@ -66,7 +66,7 @@ translateMessage(catalog, 'unknownKey');
 ### Direction Detection
 
 ```typescript
-import { detectDirection, isRtlChar, isLtrChar, getCharBidiType } from '@celestial/rosetta';
+import { detectDirection, isRtlChar, isLtrChar, getCharBidiType } from '@celestial-tui/rosetta';
 
 detectDirection('مرحبا');
 detectDirection('Hello');
@@ -78,7 +78,7 @@ getCharBidiType('م'.codePointAt(0)!);
 ### Bidi Reordering
 
 ```typescript
-import { reorderBidi, toBidiVisual } from '@celestial/rosetta';
+import { reorderBidi, toBidiVisual } from '@celestial-tui/rosetta';
 
 const runs = reorderBidi('Hello مرحبا World', 'ltr');
 runs[0];
@@ -88,7 +88,7 @@ toBidiVisual('Hello مرحبا World', 'ltr');
 ### Locale Context
 
 ```typescript
-import { createLocaleContext, resolveLocale } from '@celestial/rosetta';
+import { createLocaleContext, resolveLocale } from '@celestial-tui/rosetta';
 
 const ctx = createLocaleContext({
   lang: 'de-DE',
@@ -128,7 +128,7 @@ import {
   truncateCellText,
   truncateText,
   wrapCellText,
-} from '@celestial/rosetta';
+} from '@celestial-tui/rosetta';
 
 segmentGraphemes('café');
 graphemeLength('👨‍👩‍👧‍👦');
@@ -156,7 +156,7 @@ import {
   formatNumber,
   formatRelativeTime,
   formatUnit,
-} from '@celestial/rosetta';
+} from '@celestial-tui/rosetta';
 
 formatNumber(1234.5, 'de-DE');
 formatNumber(0.85, 'en-US', { style: 'percent' });

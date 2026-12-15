@@ -2,9 +2,9 @@ import {
   color,
   defineThemeVariant,
   type ThemeVariant,
-} from '@celestial/core/corona';
-import type { AtlasCapabilities } from '@celestial/core';
-import type { ThemeContext } from '@celestial/core/nebula';
+} from '@celestial-tui/core/corona';
+import type { AtlasCapabilities } from '@celestial-tui/core';
+import type { ThemeContext } from '@celestial-tui/core/nebula';
 import type { LabId } from './types.js';
 
 export interface ShowcaseLabTheme {

@@ -1,7 +1,7 @@
 # Cross-Terminal Snapshot CI (C7)
 
 This directory houses the cross-terminal rendering validation harness for
-`@celestial/pulsar`. The goal: ensure markdown renders consistently across
+`@celestial-tui/pulsar`. The goal: ensure markdown renders consistently across
 supported terminal emulators.
 
 ## Supported emulators

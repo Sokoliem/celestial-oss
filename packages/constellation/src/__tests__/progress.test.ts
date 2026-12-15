@@ -1,4 +1,4 @@
-import { measureTextWidth } from '@celestial/rosetta';
+import { measureTextWidth } from '@celestial-tui/rosetta';
 import { describe, expect, it } from 'vitest';
 import { indeterminateProgress, progressBar, spinner } from '../progress.js';
 

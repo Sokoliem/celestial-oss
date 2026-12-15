@@ -5,8 +5,8 @@
  * without a real terminal.
  */
 
-import type { TerminalBackend } from '@celestial/core/nebula';
-import { stripAnsi } from '@celestial/core/corona';
+import type { TerminalBackend } from '@celestial-tui/core/nebula';
+import { stripAnsi } from '@celestial-tui/core/corona';
 
 export interface MockTerminalOptions {
   /** Terminal width in columns (default 80) */

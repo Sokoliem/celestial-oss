@@ -1,4 +1,4 @@
-import { createBreakpointContext, type VNode } from '@celestial/nebula';
+import { createBreakpointContext, type VNode } from '@celestial-tui/nebula';
 import { afterEach, describe, expect, it } from 'vitest';
 import {
   breakpoint,

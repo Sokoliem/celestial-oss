@@ -1,4 +1,4 @@
-import { cellWidth, color, stripAnsi as stripTerminalFormatting } from '@celestial/corona';
+import { cellWidth, color, stripAnsi as stripTerminalFormatting } from '@celestial-tui/corona';
 import { describe, expect, it } from 'vitest';
 import { shimmer } from '../effects.js';
 import { gradient } from '../gradient.js';

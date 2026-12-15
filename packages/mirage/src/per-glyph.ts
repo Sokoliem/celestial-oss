@@ -9,10 +9,10 @@
  * Integrates with aurora easing functions (imported, not re-implemented).
  */
 
-import type { EasingFn } from '@celestial/aurora';
-import { easing as auroraEasing } from '@celestial/aurora';
-import type { Color } from '@celestial/corona';
-import type { VNode } from '@celestial/nebula';
+import type { EasingFn } from '@celestial-tui/aurora';
+import { easing as auroraEasing } from '@celestial-tui/aurora';
+import type { Color } from '@celestial-tui/corona';
+import type { VNode } from '@celestial-tui/nebula';
 import { mapTextContent } from './compose.js';
 import { interpolateColor } from './interpolate.js';
 import { type MotionEffectOpts, motionTick } from './motion.js';

@@ -1,4 +1,4 @@
-import { text, type VNode } from '@celestial/nebula';
+import { text, type VNode } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import { getFieldArrayValue, getValueAtPath, setFieldArrayValue, setValueAtPath } from '../field-array.js';
 import { schemaForm } from '../schema-form.js';

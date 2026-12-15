@@ -1,8 +1,8 @@
-import type { Color, SemanticTheme, ThemeInput, TokenContract, TypographyToken } from '@celestial/core/corona';
-import { resolveElevationBorder, resolveGlyph, style, tooltipVariantGlyphs } from '@celestial/core/corona';
-import type { ThemeContext, VNode } from '@celestial/core/nebula';
-import { box, Cmd, column, event, row, Sub, setVNodeMeta, text } from '@celestial/core/nebula';
-import { measureTextWidth, wrapCellText } from '@celestial/rosetta';
+import type { Color, SemanticTheme, ThemeInput, TokenContract, TypographyToken } from '@celestial-tui/core/corona';
+import { resolveElevationBorder, resolveGlyph, style, tooltipVariantGlyphs } from '@celestial-tui/core/corona';
+import type { ThemeContext, VNode } from '@celestial-tui/core/nebula';
+import { box, Cmd, column, event, row, Sub, setVNodeMeta, text } from '@celestial-tui/core/nebula';
+import { measureTextWidth, wrapCellText } from '@celestial-tui/rosetta';
 import { caretFor } from './anchored-overlay.js';
 import { generateFocusGroupId } from './focus-group.js';
 import { nonNegativeInteger, positiveInteger } from './internal.js';

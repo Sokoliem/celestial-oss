@@ -1,4 +1,4 @@
-import { type SpringAnimation, type SpringConfig, spring } from '@celestial/aurora';
+import { type SpringAnimation, type SpringConfig, spring } from '@celestial-tui/aurora';
 
 const DEFAULT_SCALE = 1;
 const DEFAULT_MIN_SCALE = 0.5;

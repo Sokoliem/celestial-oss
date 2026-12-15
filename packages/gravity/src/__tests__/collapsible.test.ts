@@ -1,4 +1,4 @@
-import type { BoxNode, ComponentRenderContext, VNode } from '@celestial/nebula';
+import type { BoxNode, ComponentRenderContext, VNode } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import { collapsible, collapsibleUpdate, createCollapsibleModel, getCollapsibleProgress, isCollapsibleAnimating } from '../index.js';
 

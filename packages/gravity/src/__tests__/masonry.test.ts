@@ -1,4 +1,4 @@
-import type { BoxNode, ColumnNode, RowNode, VNode } from '@celestial/nebula';
+import type { BoxNode, ColumnNode, RowNode, VNode } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import { masonry, setTerminalSize } from '../index.js';
 

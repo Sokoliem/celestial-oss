@@ -1,4 +1,4 @@
-import { type Sub, subKind } from '@celestial/nebula';
+import { type Sub, subKind } from '@celestial-tui/nebula';
 import { describe, expect, it, vi } from 'vitest';
 import {
   barChartFactory,

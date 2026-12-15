@@ -1,6 +1,6 @@
-import { color } from '@celestial/core/corona';
-import type { RowNode, VNode } from '@celestial/core/nebula';
-import { extractNodeText } from '@celestial/core/nebula';
+import { color } from '@celestial-tui/core/corona';
+import type { RowNode, VNode } from '@celestial-tui/core/nebula';
+import { extractNodeText } from '@celestial-tui/core/nebula';
 import { describe, expect, it } from 'vitest';
 import { badge, badgeGroup } from '../badge.js';
 import type { ConstellationThemeInput } from '../theme.js';

@@ -1,4 +1,4 @@
-import { color } from '@celestial/corona';
+import { color } from '@celestial-tui/corona';
 import { assertFiniteNumber, assertNonEmptyString } from './validation.js';
 
 export type PhysicalAnimatable = number | Record<string, unknown> | unknown[];

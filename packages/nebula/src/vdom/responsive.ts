@@ -2,7 +2,7 @@
  * Extracted from ../vdom.ts. Behavior-preserving split.
  */
 
-import type { BreakpointName, Responsive } from '@celestial/corona';
+import type { BreakpointName, Responsive } from '@celestial-tui/corona';
 import { resolveBreakpoint as _resolveBreakpoint, DEFAULT_THRESHOLDS } from '../breakpoint.js';
 import type { ResolvedStyleAttrs, StyleAttrs } from './style.js';
 

@@ -1,4 +1,4 @@
-import { measure as nebulaMeasure } from '@celestial/nebula';
+import { measure as nebulaMeasure } from '@celestial-tui/nebula';
 import type { MeasurementContext, MeasurementSpace, VNode } from './types.js';
 
 const DEFAULT_SPACE: MeasurementSpace = { cols: 80, rows: 24 };

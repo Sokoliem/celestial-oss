@@ -5,8 +5,8 @@
  * This is the main entry point consumers use for syntax highlighting.
  */
 
-import { color, style } from '@celestial/corona';
-import { row, text, type VNode } from '@celestial/nebula';
+import { color, style } from '@celestial-tui/corona';
+import { row, text, type VNode } from '@celestial-tui/nebula';
 import { type BracketDepth, bracketPairColors, groupBracketDepthsByLine } from './bracket-colors.js';
 import { tokenizeDocument } from './document.js';
 import { getLanguageGrammar } from './grammars.js';

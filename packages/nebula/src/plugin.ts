@@ -54,7 +54,7 @@ export interface ConfigSwapInfo<Model, M> {
  * app() construction and on replaceConfig to dispatch onConfigSwap callbacks.
  * Symbol-keyed so it never collides with user model fields.
  */
-export const PLUGINS_SYMBOL = Symbol.for('@celestial/nebula/plugins');
+export const PLUGINS_SYMBOL = Symbol.for('@celestial-tui/nebula/plugins');
 
 /**
  * Apply a sequence of plugins to an AppConfig.

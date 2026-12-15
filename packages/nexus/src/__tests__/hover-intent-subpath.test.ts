@@ -8,7 +8,7 @@ function createTarget(): HoverTarget {
   };
 }
 
-describe('@celestial/nexus/hover-intent', () => {
+describe('@celestial-tui/nexus/hover-intent', () => {
   it('progresses tooltip to overlay and back while preserving scroll', () => {
     const scrollSurface = { scrollLeft: 14, scrollTop: 27 };
     const target = {

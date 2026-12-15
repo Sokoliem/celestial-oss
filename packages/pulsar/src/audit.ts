@@ -15,7 +15,7 @@
  *   report.findings // array of findings
  */
 
-import { type SemanticTheme, validateThemeContrast } from '@celestial/corona';
+import { type SemanticTheme, validateThemeContrast } from '@celestial-tui/corona';
 import { parseMarkdown } from './parser/index.js';
 import type { MarkdownTheme, Token } from './types.js';
 

@@ -1,4 +1,4 @@
-# @celestial/stellar
+# @celestial-tui/stellar
 
 Terminal canvas with sub-cell pixel rendering, charting, and dashboard composition. Provides braille/sextant/quarter-block canvas, 15+ chart types, interactive gestures, composable layers, and a full export pipeline.
 
@@ -13,7 +13,7 @@ Celestial is pre-release and not published to npm yet. Clone the monorepo, run t
 - **Charts** - Line, bar, scatter, stacked bar, pie, area, heatmap, sparkline, arc gauge, bar gauge, box plot, candlestick, histogram, bullet, waterfall
 - **Interactivity** - Hit regions, tooltips, crosshairs, selection, Nexus HitMap integration
 - **Streaming** - Real-time sliding-window chart updates via `push()`/`onUpdate()`
-- **Animation** - Eased bar/line chart animations via `@celestial/aurora`
+- **Animation** - Eased bar/line chart animations via `@celestial-tui/aurora`
 - **Ink Layer** - Persistent annotations (pen, highlight, arrow, text, shapes) as a CellShader
 - **Shapes** - Anti-aliased hit-testing (circle, ellipse, polygon, star, ring, rounded rect) with boolean ops
 - **Gestures** - Pure state machine for range selection, pan, long-press, scroll-zoom
@@ -30,7 +30,7 @@ Celestial is pre-release and not published to npm yet. Clone the monorepo, run t
 ### Creating a Canvas
 
 ```typescript
-import { canvas, type BrailleCanvas, type CanvasMode } from '@celestial/stellar';
+import { canvas, type BrailleCanvas, type CanvasMode } from '@celestial-tui/stellar';
 
 const cvs = canvas(80, 24);
 const sextant = canvas(80, 24, 'sextant');
@@ -77,8 +77,8 @@ Coordinates are in sub-pixel space. `pixelWidth` and `pixelHeight` give the tota
 Drawing functions take a `BrailleCanvas` — no color parameter. Use `cvs.setColor()` before drawing.
 
 ```typescript
-import { canvas, drawLine, drawRect, fillRect, drawCircle, fillCircle, drawText, drawTextHD } from '@celestial/stellar';
-import { color } from '@celestial/corona';
+import { canvas, drawLine, drawRect, fillRect, drawCircle, fillCircle, drawText, drawTextHD } from '@celestial-tui/stellar';
+import { color } from '@celestial-tui/corona';
 
 const cvs = canvas(80, 24);
 
@@ -108,7 +108,7 @@ drawText(cvs, 5, 20, 'Hello');
 ### Bitmap Fonts
 
 ```typescript
-import { getGlyph, GLYPH_SPACING, type Glyph, getGlyphHD, GLYPH_HD_SPACING, type GlyphHD } from '@celestial/stellar';
+import { getGlyph, GLYPH_SPACING, type Glyph, getGlyphHD, GLYPH_HD_SPACING, type GlyphHD } from '@celestial-tui/stellar';
 
 const g: Glyph | undefined = getGlyph('A');
 const hd: GlyphHD | undefined = getGlyphHD('A');
@@ -120,7 +120,7 @@ const hd: GlyphHD | undefined = getGlyphHD('A');
 ### Cell Codecs
 
 ```typescript
-import { getCodec, type CellCodec, type CanvasMode } from '@celestial/stellar';
+import { getCodec, type CellCodec, type CanvasMode } from '@celestial-tui/stellar';
 
 const codec: CellCodec = getCodec('braille');
 codec.subCols   // 2
@@ -133,7 +133,7 @@ codec.toChar(bitmask): string
 ### Color Map
 
 ```typescript
-import { ColorMap, type CellColor } from '@celestial/stellar';
+import { ColorMap, type CellColor } from '@celestial-tui/stellar';
 
 interface CellColor {
   fg?: Color;
@@ -146,7 +146,7 @@ interface CellColor {
 ## Math Utilities
 
 ```typescript
-import { safeMin, safeMax, safeMinMax } from '@celestial/stellar';
+import { safeMin, safeMax, safeMinMax } from '@celestial-tui/stellar';
 
 safeMin([1, 5, 3])           // 1
 safeMax([1, 5, 3])           // 5
@@ -164,7 +164,7 @@ The `chart` object provides `.line()`, `.bar()`, `.scatter()`, `.stackedBar()`, 
 #### Line Chart
 
 ```typescript
-import { chart } from '@celestial/stellar';
+import { chart } from '@celestial-tui/stellar';
 
 const result = chart.line({
   data: [10, 20, 15, 30, 25],
@@ -246,7 +246,7 @@ import {
   renderLegend,
   responsiveSize,
   composeChartChrome,
-} from '@celestial/stellar';
+} from '@celestial-tui/stellar';
 ```
 
 | Function | Signature |
@@ -268,7 +268,7 @@ Types: `AxisConfig`, `TitleConfig`, `GridConfig`, `GridStyle`, `LegendConfig`, `
 ### Pie / Donut Chart
 
 ```typescript
-import { pieChart } from '@celestial/stellar';
+import { pieChart } from '@celestial-tui/stellar';
 
 const result = pieChart({
   segments: [
@@ -295,7 +295,7 @@ console.log(result.percentages); // [30, 40, 30]
 ### Area Chart
 
 ```typescript
-import { areaChart } from '@celestial/stellar';
+import { areaChart } from '@celestial-tui/stellar';
 
 const result = areaChart({
   series: [
@@ -317,7 +317,7 @@ const result = areaChart({
 ### Heatmap
 
 ```typescript
-import { heatmap } from '@celestial/stellar';
+import { heatmap } from '@celestial-tui/stellar';
 
 const result = heatmap({
   data: [[1, 2, 3], [4, 5, 6], [7, 8, 9]],
@@ -340,7 +340,7 @@ const result = heatmap({
 ### Braille Sparkline
 
 ```typescript
-import { sparkline } from '@celestial/stellar';
+import { sparkline } from '@celestial-tui/stellar';
 
 const result = sparkline({
   data: [10, 20, 15, 25, 18, 30],
@@ -362,7 +362,7 @@ console.log(result.min, result.max);
 ### Gauges
 
 ```typescript
-import { arcGauge, barGauge } from '@celestial/stellar';
+import { arcGauge, barGauge } from '@celestial-tui/stellar';
 
 const arc = arcGauge({
   value: 72,
@@ -400,7 +400,7 @@ All return `StatsChartResult` with `toString()` and `toVNode()`.
 ### Box Plot
 
 ```typescript
-import { boxPlot } from '@celestial/stellar';
+import { boxPlot } from '@celestial-tui/stellar';
 
 const result = boxPlot({
   data: [
@@ -421,7 +421,7 @@ const result = boxPlot({
 ### Candlestick
 
 ```typescript
-import { candlestick } from '@celestial/stellar';
+import { candlestick } from '@celestial-tui/stellar';
 
 const result = candlestick({
   data: [
@@ -440,7 +440,7 @@ const result = candlestick({
 ### Histogram
 
 ```typescript
-import { histogram } from '@celestial/stellar';
+import { histogram } from '@celestial-tui/stellar';
 
 const result = histogram({
   data: [1, 2, 2, 3, 3, 3, 4, 4, 5],
@@ -458,7 +458,7 @@ console.log(result.edges);
 ### Bullet Chart
 
 ```typescript
-import { bullet } from '@celestial/stellar';
+import { bullet } from '@celestial-tui/stellar';
 
 const result = bullet({
   value: 75,
@@ -476,7 +476,7 @@ const result = bullet({
 ### Waterfall Chart
 
 ```typescript
-import { waterfall } from '@celestial/stellar';
+import { waterfall } from '@celestial-tui/stellar';
 
 const result = waterfall({
   data: [
@@ -501,7 +501,7 @@ const result = waterfall({
 ### Creating an Interactive Chart
 
 ```typescript
-import { createInteractiveChart, buildPointHitRegions, buildBarHitRegions } from '@celestial/stellar';
+import { createInteractiveChart, buildPointHitRegions, buildBarHitRegions } from '@celestial-tui/stellar';
 
 const interactive = createInteractiveChart({
   chartX: 5,
@@ -567,7 +567,7 @@ const barRegions = buildBarHitRegions(
 ## Streaming
 
 ```typescript
-import { createStreamingChart } from '@celestial/stellar';
+import { createStreamingChart } from '@celestial-tui/stellar';
 
 const stream = createStreamingChart({
   type: 'line',
@@ -606,8 +606,8 @@ stream.offUpdate(callback);
 ## Animation
 
 ```typescript
-import { animateData, animateBarChart, animateLineChart } from '@celestial/stellar';
-import { easing } from '@celestial/aurora';
+import { animateData, animateBarChart, animateLineChart } from '@celestial-tui/stellar';
+import { easing } from '@celestial-tui/aurora';
 
 const animated = animateData([10, 20, 15, 30], tick, 30, easing.easeOut);
 const barResult = animateBarChart({ data: [5, 8, 12], tick: 15, duration: 30 });
@@ -625,7 +625,7 @@ const lineResult = animateLineChart({ data: [10, 20, 15, 30], tick: 15, duration
 Persistent drawing/annotation layer that composites with the render via Nebula's shader pipeline. Marks persist until explicitly cleared.
 
 ```typescript
-import { InkLayer, pen, highlight, arrow, annotation, inkRect, inkCircle } from '@celestial/stellar';
+import { InkLayer, pen, highlight, arrow, annotation, inkRect, inkCircle } from '@celestial-tui/stellar';
 
 const ink = new InkLayer({ blend: 'overlay', opacity: 0.8 });
 
@@ -668,7 +668,7 @@ import {
   shapeUnion, shapeIntersect, shapeSubtract,
   shapeCircle, shapeEllipse, shapePolygon, shapeStar, shapeRing, shapeRoundedRect,
   type ShapeTestFn,
-} from '@celestial/stellar';
+} from '@celestial-tui/stellar';
 
 const test: ShapeTestFn = shapeCircle({ cx: 10, cy: 10, r: 5 });
 test(10, 10); // 1.0
@@ -705,7 +705,7 @@ import {
   renderRangeSelection,
   renderPanIndicator,
   registerChartRegions,
-} from '@celestial/stellar';
+} from '@celestial-tui/stellar';
 ```
 
 ### Coordinate Map
@@ -785,7 +785,7 @@ import {
   responsiveChart, chartLayoutSub, initChartSizes, updateChartSize, getChartSize,
   lineChartFactory, barChartFactory, scatterChartFactory,
   type ChartSize, type ChartFactory, type ResponsiveChartConfig, type ChartSizeState,
-} from '@celestial/stellar';
+} from '@celestial-tui/stellar';
 
 const vnode = responsiveChart(
   { id: 'my-chart', factory: lineChartFactory({ data: [1, 4, 2, 8, 5], color: ... }), defaultSize: { width: 60, height: 10 } },
@@ -815,7 +815,7 @@ import {
   fromValues, fromPairs, fromLabeled, fromTimeSeries,
   normalize, cumulative, movingAverage, percentChange, resample, mergeDatasets,
   type Dataset, type DataPoint, type DatasetCollection,
-} from '@celestial/stellar';
+} from '@celestial-tui/stellar';
 
 const ds = fromValues([10, 20, 15, 30], { id: 'temp', name: 'Temperature' });
 ds.length   // 4
@@ -872,7 +872,7 @@ import {
   inkShaderLayer, hitRegionLayer, customCanvasLayer, customChromeLayer,
   dataRange, scatterRange, barRange,
   type PlotBounds, type LayerContext, type ChartLayer, type ComposedChart,
-} from '@celestial/stellar';
+} from '@celestial-tui/stellar';
 
 const composed = composeChart(40, 10, [
   gridLayer({ horizontal: true, style: 'dotted' }),
@@ -919,7 +919,7 @@ Range helpers:
 ### `embedChart()`
 
 ```typescript
-import { embedChart, isChartMsg, type ChartModel, type ChartMsg, type EmbedChartConfig } from '@celestial/stellar';
+import { embedChart, isChartMsg, type ChartModel, type ChartMsg, type EmbedChartConfig } from '@celestial-tui/stellar';
 
 const myChart = embedChart({
   id: 'revenue',
@@ -962,7 +962,7 @@ const shaders = myChart.shaders(model);
 Convenience wrapper that returns a standalone `AppConfig` ready for `app()`.
 
 ```typescript
-import { chartAppConfig } from '@celestial/stellar';
+import { chartAppConfig } from '@celestial-tui/stellar';
 
 const config = chartAppConfig({
   id: 'demo',
@@ -980,7 +980,7 @@ import {
   VIVID_PALETTE, COLORBLIND_PALETTE, PASTEL_PALETTE, MONOCHROME_PALETTE,
   getPalette, seriesColor,
   type ChartPalette, type PaletteName,
-} from '@celestial/stellar';
+} from '@celestial-tui/stellar';
 
 const palette: ChartPalette = getPalette('colorblind');
 const c = seriesColor(palette, 3);
@@ -989,7 +989,7 @@ const c = seriesColor(palette, 3);
 ### Theme Integration
 
 ```typescript
-import { chartThemeFromSemantic, themeChartColors, type ChartTheme } from '@celestial/stellar';
+import { chartThemeFromSemantic, themeChartColors, type ChartTheme } from '@celestial-tui/stellar';
 
 const theme: ChartTheme = chartThemeFromSemantic();
 const colors = themeChartColors(theme.theme);
@@ -998,7 +998,7 @@ const colors = themeChartColors(theme.theme);
 ### Color Degradation
 
 ```typescript
-import { degradePalette, autoDegradePalette } from '@celestial/stellar';
+import { degradePalette, autoDegradePalette } from '@celestial-tui/stellar';
 
 const degraded = degradePalette(VIVID_PALETTE, '256');
 const auto = autoDegradePalette(VIVID_PALETTE);
@@ -1007,7 +1007,7 @@ const auto = autoDegradePalette(VIVID_PALETTE);
 ### Reduced Motion
 
 ```typescript
-import { shouldAnimate } from '@celestial/stellar';
+import { shouldAnimate } from '@celestial-tui/stellar';
 
 if (shouldAnimate()) {
   // enable animation
@@ -1019,7 +1019,7 @@ Returns `false` if `NO_MOTION=1` or `REDUCE_MOTION=1` is set.
 ### Screen Reader Support
 
 ```typescript
-import { describeChart, announceChartUpdate } from '@celestial/stellar';
+import { describeChart, announceChartUpdate } from '@celestial-tui/stellar';
 
 const description = describeChart({
   title: 'Revenue',
@@ -1037,7 +1037,7 @@ const announcement = announceChartUpdate('Chart updated: revenue increased by 15
 ### High Contrast
 
 ```typescript
-import { highContrastChrome, stripChrome } from '@celestial/stellar';
+import { highContrastChrome, stripChrome } from '@celestial-tui/stellar';
 
 const bold = highContrastChrome(styledLines);
 const plain = stripChrome(styledLines);
@@ -1046,7 +1046,7 @@ const plain = stripChrome(styledLines);
 ### RGB Bridge
 
 ```typescript
-import { colorToRgb, rgbToColor, paletteToRgb, rgbToPalette } from '@celestial/stellar';
+import { colorToRgb, rgbToColor, paletteToRgb, rgbToPalette } from '@celestial-tui/stellar';
 
 const rgb = colorToRgb(color.hex('#ff0000')); // [255, 0, 0]
 const c = rgbToColor([255, 0, 0]);
@@ -1057,7 +1057,7 @@ const pal = rgbToPalette(rgbs);
 ### WCAG Contrast Validation
 
 ```typescript
-import { validateContrast, accessiblePalette } from '@celestial/stellar';
+import { validateContrast, accessiblePalette } from '@celestial-tui/stellar';
 
 const results = validateContrast(COLORBLIND_PALETTE, color.hex('#ffffff'), 'AA');
 const safe = accessiblePalette(VIVID_PALETTE, color.hex('#ffffff'), 'AAA');
@@ -1072,7 +1072,7 @@ import {
   toAnsi, toPlainText, toHtml, toSvg, toPixelData,
   exportChartAsPlainText, exportChartAsHtml,
   type PixelGrid, type ColorPixelGrid,
-} from '@celestial/stellar';
+} from '@celestial-tui/stellar';
 ```
 
 ### Canvas Exports
@@ -1110,7 +1110,7 @@ import {
   chartPanel, staticPanel, dashboardGrid, dashboardStack, dashboardRow, panelFrame,
   dashboardAppConfig, isDashboardMsg, getPanelModel, updatePanelData, getPanelIds, getChartPanelCount,
   type DashboardModel, type DashboardMsg, type DashboardLayoutMode, type DashboardConfig,
-} from '@celestial/stellar';
+} from '@celestial-tui/stellar';
 ```
 
 ### Panel Descriptors
@@ -1161,7 +1161,7 @@ const dashboard = dashboardAppConfig({
   title: 'System Monitor',
 });
 
-import { app } from '@celestial/nebula';
+import { app } from '@celestial-tui/nebula';
 
 app(dashboard);
 ```
@@ -1180,10 +1180,10 @@ app(dashboard);
 
 ## Related Packages
 
-- **@celestial/nebula** - Elm Architecture runtime, VDOM, signals, shaders
-- **@celestial/corona** - Colors, styling, themes, accessibility
-- **@celestial/nexus** - Mouse tracking, hit regions, clipboard
-- **@celestial/aurora** - Animation easing, tweens, springs
+- **@celestial-tui/nebula** - Elm Architecture runtime, VDOM, signals, shaders
+- **@celestial-tui/corona** - Colors, styling, themes, accessibility
+- **@celestial-tui/nexus** - Mouse tracking, hit regions, clipboard
+- **@celestial-tui/aurora** - Animation easing, tweens, springs
 - **@celestial/constellation** - UI components (wraps dashboard panels)
 
 ## License

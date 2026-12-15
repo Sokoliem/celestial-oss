@@ -1,4 +1,4 @@
-import type { ComponentNode, LayoutPlan, LayoutPlanStats, LayoutRect, LayoutTraceEntry, VNode } from '@celestial/nebula';
+import type { ComponentNode, LayoutPlan, LayoutPlanStats, LayoutRect, LayoutTraceEntry, VNode } from '@celestial-tui/nebula';
 
 // Re-export for convenience within gravity
 export type { ComponentNode, VNode };

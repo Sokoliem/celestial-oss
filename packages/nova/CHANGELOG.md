@@ -1,4 +1,4 @@
-# @celestial/nova
+# @celestial-tui/nova
 
 ## 0.1.0-preview.2
 
@@ -12,7 +12,7 @@
 - Updated dependencies [2776d8b]
 - Updated dependencies [9407abc]
 - Updated dependencies [062aeae]
-  - @celestial/corona@0.1.0-preview.2
-  - @celestial/rosetta@0.1.0-preview.2
-  - @celestial/mirage@0.1.0-preview.2
-  - @celestial/aurora@0.1.0-preview.2
+  - @celestial-tui/corona@0.1.0-preview.2
+  - @celestial-tui/rosetta@0.1.0-preview.2
+  - @celestial-tui/mirage@0.1.0-preview.2
+  - @celestial-tui/aurora@0.1.0-preview.2

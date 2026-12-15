@@ -1,4 +1,4 @@
-declare module '@celestial/atlas' {
+declare module '@celestial-tui/atlas' {
   export type AtlasColorLevel = 'truecolor' | '256' | '16' | 'none';
 
   export function detectColorLevel(env?: NodeJS.ProcessEnv): AtlasColorLevel;

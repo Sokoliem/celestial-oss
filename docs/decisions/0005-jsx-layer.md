@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-08-20
-- Public packages: `@celestial/nebula`, `@celestial/core`
+- Public packages: `@celestial-tui/nebula`, `@celestial-tui/core`
 
 ## Context
 
@@ -24,7 +24,7 @@ The JSX layer compiles to the same VNode tree as the element builders — it is
 syntax, not a second component model.
 
 - **Transform.** Consumers set `jsx: "react-jsx"` with
-  `jsxImportSource: "@celestial/core"` (or `@celestial/nebula`). Both packages
+  `jsxImportSource: "@celestial-tui/core"` (or `@celestial-tui/nebula`). Both packages
   export `./jsx`, `./jsx-runtime`, and `./jsx-dev-runtime` subpaths. The `JSX`
   namespace is module-scoped only; no global namespace is declared, so mixed
   React projects do not collide.
@@ -42,7 +42,7 @@ syntax, not a second component model.
   and an unknown tag reaching the runtime throws instead of rendering a box.
 - **Presentational `TextInput`.** The JSX input renders value, placeholder,
   focus chrome, and masking but owns no editing state and advertises no
-  `onChange`/`cursor` props. Interactive input is `@celestial/ui`'s
+  `onChange`/`cursor` props. Interactive input is `@celestial-tui/ui`'s
   `textInput`, a full state-machine component.
 - **`key` is accepted and ignored.** Celestial reconciles painted cells
   positionally, not keyed VNode lists. `key` is stripped before props reach
@@ -69,6 +69,6 @@ syntax, not a second component model.
   through the automatic transform and renders it through the live runtime,
   including a `@ts-expect-error` proving unknown intrinsics fail typecheck.
 - The packed-consumer smoke tests import every JSX subpath from both
-  `@celestial/nebula` and `@celestial/core`.
+  `@celestial-tui/nebula` and `@celestial-tui/core`.
 - The `create-celestial` `tsx-app` template typechecks against the packed
   export surface in CI, so the advertised transform path cannot rot.

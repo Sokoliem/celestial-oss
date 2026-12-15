@@ -1,6 +1,6 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { hyperlink } from '@celestial/nexus';
+import { hyperlink } from '@celestial-tui/nexus';
 import { describe, expect, it } from 'vitest';
 import { renderMarkdown } from '../../renderer.js';
 import { defaultTheme } from '../../theme.js';

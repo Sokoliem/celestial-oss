@@ -10,7 +10,7 @@
  * ability to register frame callbacks.
  */
 
-import type { VNode } from '@celestial/nebula';
+import type { VNode } from '@celestial-tui/nebula';
 
 // ---------------------------------------------------------------------------
 // EffectContext
@@ -231,7 +231,7 @@ export function mapTextContent(node: VNode, transform: (content: string) => stri
 // Built-in VNode-level effects (wrapping the string-level functions)
 // ---------------------------------------------------------------------------
 
-import { color as coronaColor } from '@celestial/corona';
+import { color as coronaColor } from '@celestial-tui/corona';
 import type { GradientOpts } from './gradient.js';
 import { gradient as gradientFn } from './gradient.js';
 import { colorToHSL, interpolateColor } from './interpolate.js';

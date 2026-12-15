@@ -1,7 +1,7 @@
-import { visualWidth } from '@celestial/core/corona';
-import { text } from '@celestial/core/nebula';
-import { measureTextWidth } from '@celestial/rosetta';
-import { renderToLines } from '@celestial/test';
+import { visualWidth } from '@celestial-tui/core/corona';
+import { text } from '@celestial-tui/core/nebula';
+import { measureTextWidth } from '@celestial-tui/rosetta';
+import { renderToLines } from '@celestial-tui/test';
 import { describe, expect, it } from 'vitest';
 import { commandPalette } from '../command-palette.js';
 import { confirmDialog } from '../confirm-dialog.js';

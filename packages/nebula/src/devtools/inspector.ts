@@ -1,4 +1,4 @@
-import { border, color, style } from '@celestial/corona';
+import { border, color, style } from '@celestial-tui/corona';
 import type { AppHandle } from '../app/contracts.js';
 import { box, column, layerStack, overlay, row, text } from '../elements.js';
 import type { HitRegionInfo } from '../hit-regions.js';

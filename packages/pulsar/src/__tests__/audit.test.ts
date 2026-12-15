@@ -1,4 +1,4 @@
-import { color, createTheme as createSemanticTheme } from '@celestial/corona';
+import { color, createTheme as createSemanticTheme } from '@celestial-tui/corona';
 import { describe, expect, it } from 'vitest';
 import { auditMarkdown } from '../audit.js';
 import { parseMarkdown } from '../parser.js';

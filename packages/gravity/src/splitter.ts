@@ -1,4 +1,4 @@
-import { event } from '@celestial/nebula';
+import { event } from '@celestial-tui/nebula';
 import { resolveRuntimeMeasurementContext } from './runtime.js';
 import type { SplitterController, SplitterPaneSnapshot, SplitterSnapshot } from './splitter-controller-types.js';
 import type { SplitterPersistence } from './splitter-persistence.js';

@@ -1,4 +1,4 @@
-import { type Compositor, createCompositor, type LayoutTransitionConfig } from '@celestial/nebula';
+import { type Compositor, createCompositor, type LayoutTransitionConfig } from '@celestial-tui/nebula';
 
 let activeCompositor: Compositor | null = null;
 let activeOverrides: Map<string, LayoutTransitionConfig> | null = null;

@@ -1,5 +1,5 @@
-import type { Msg } from '@celestial/nebula';
-import { Cmd } from '@celestial/nebula';
+import type { Msg } from '@celestial-tui/nebula';
+import { Cmd } from '@celestial-tui/nebula';
 import { boundedInteger, MAX_COLLECTION_ITEMS, MAX_FIELD_ARRAY_INDEX } from './internal.js';
 import type { FieldArrayConfig, FieldArrayModel, FieldArrayPath } from './types.js';
 

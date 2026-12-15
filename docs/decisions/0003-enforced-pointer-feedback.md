@@ -2,8 +2,8 @@
 
 - Status: Accepted
 - Date: 2026-07-27
-- Public packages: `@celestial/nebula`, `@celestial/core`, `@celestial/ui`,
-  `@celestial/gravity`, `@celestial/horizon`, `@celestial/telescope`
+- Public packages: `@celestial-tui/nebula`, `@celestial-tui/core`, `@celestial-tui/ui`,
+  `@celestial-tui/gravity`, `@celestial-tui/horizon`, `@celestial/telescope`
 
 ## Context
 

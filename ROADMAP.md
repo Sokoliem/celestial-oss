@@ -7,7 +7,7 @@ to be true before 1.0.
 
 ## Supported now (the preview contract)
 
-- **Framework**: 18 public packages (`@celestial/*`) covering the Elm runtime,
+- **Framework**: 18 public packages (`@celestial-tui/*`) covering the Elm runtime,
   capability detection, styling/theming, animation, layout, interaction,
   navigation, 52 audited component builders, forms/wizards, Markdown,
   highlighting, charts, and a headless + PTY testing harness.
@@ -20,7 +20,7 @@ to be true before 1.0.
   cross-OS PTY CI, and a manual, dry-run-first publish workflow.
 
 Preview releases may change APIs between versions. Only exports documented by
-the packages in this repository are supported. `@celestial/horizon` carries a
+the packages in this repository are supported. `@celestial-tui/horizon` carries a
 narrower **beta** promise and may be held back independently.
 
 ## Explicitly out of scope (for now)
@@ -33,7 +33,7 @@ These live in the research codebase and are not promised for this repository:
   Agent-facing **UI components** (`toolCall`, `diffViewer`, `inlinePrompt`)
   are in scope and ship here.
 - Binary terminal image protocols and Canvas-backed Mermaid rendering.
-- PTY embedding and Lens automation in `@celestial/horizon`.
+- PTY embedding and Lens automation in `@celestial-tui/horizon`.
 
 Admission to the public lane is selective and gated on dependency boundary,
 tests, documentation, licensing, security review, and a release contract —
@@ -43,9 +43,9 @@ the same gates everything here passed.
 
 - Real usage from the preview: issue volume, adoption of the scaffolder, and
   at least one external app shipping on the framework.
-- API stability pass on the golden path (`@celestial/core`) informed by that
+- API stability pass on the golden path (`@celestial-tui/core`) informed by that
   usage; the preview label comes off only after the surface proves boring.
-- `@celestial/horizon` graduates from beta once its windowing contracts
+- `@celestial-tui/horizon` graduates from beta once its windowing contracts
   (persistence, focus ownership, snap/tile) survive a preview cycle unchanged.
 - Message-history tooling beyond the current DevTools recorder (scrub/replay)
   is the most likely first post-preview feature.
@@ -53,7 +53,7 @@ the same gates everything here passed.
 ## How to influence it
 
 - **Bugs and papercuts** — file them; the issue templates ask for terminal,
-  OS, and a headless repro (`@celestial/test` makes this small).
+  OS, and a headless repro (`@celestial-tui/test` makes this small).
 - **Scope questions** — if something in "out of scope" would unblock you, say
   so; admission is demand-driven but gate-bound.
 - **Contributions** — see [CONTRIBUTING.md](CONTRIBUTING.md). The preview lane

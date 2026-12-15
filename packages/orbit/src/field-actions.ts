@@ -5,7 +5,7 @@
  * actions like Clear / Reset / Copy / Paste live behind a right-click on the
  * field. This module ships a builder that produces nexus-compatible
  * `MenuItem<FormMsg>` arrays so consumers can pipe them into
- * `@celestial/nexus`' `contextMenuOpen` flow without re-wiring the action
+ * `@celestial-tui/nexus`' `contextMenuOpen` flow without re-wiring the action
  * vocabulary in each app.
  *
  * The functions are pure — they do not access globals, do not touch the

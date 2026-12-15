@@ -1,11 +1,11 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { currentScreen } from '@celestial/compass';
-import { createSessionStore, saveSession } from '@celestial/horizon';
-import { createScreen, createTestApp, fireMouse, renderToLines, type TestAppHandle } from '@celestial/test';
-import * as ui from '@celestial/ui';
-import { applyVariant, defaultTheme, validateThemeContrast } from '@celestial/core/corona';
-import { auditInteractionTree, collectFocusNodes, createThemeContext } from '@celestial/core/nebula';
+import { currentScreen } from '@celestial-tui/compass';
+import { createSessionStore, saveSession } from '@celestial-tui/horizon';
+import { createScreen, createTestApp, fireMouse, renderToLines, type TestAppHandle } from '@celestial-tui/test';
+import * as ui from '@celestial-tui/ui';
+import { applyVariant, defaultTheme, validateThemeContrast } from '@celestial-tui/core/corona';
+import { auditInteractionTree, collectFocusNodes, createThemeContext } from '@celestial-tui/core/nebula';
 import { afterEach, describe, expect, it } from 'vitest';
 import { createCelestialShowcaseApp, SHOWCASE_MIN_COLS, SHOWCASE_MIN_ROWS } from '../app.js';
 import {
@@ -256,22 +256,22 @@ describe('Celestial Flight Deck', () => {
     expect([...SHOWCASE_PACKAGE_COVERAGE.map((entry) => entry.packageName)].sort()).toEqual([...onDisk].sort());
   });
 
-  it('matches every curated builder name against the real @celestial/ui export surface', () => {
+  it('matches every curated builder name against the real @celestial-tui/ui export surface', () => {
     // All runtime export names, not just functions: inlinePrompt is an object of
     // prompt runners, and it is still a curated builder.
     const exported = new Set(Object.keys(ui));
     for (const name of UI_BUILDER_NAMES) expect(exported).toContain(name);
 
     // contextMenuView is a real export that is deliberately kept out of the curated
-    // builder count and covered instead by the '@celestial/ui' capability receipt
+    // builder count and covered instead by the '@celestial-tui/ui' capability receipt
     // named 'context menu helper'. Pinning both halves keeps that intentional, so a
     // future builder cannot be dropped from the ledger by simply forgetting it.
     expect(exported).toContain('contextMenuView');
     expect([...UI_BUILDER_NAMES]).not.toContain('contextMenuView');
-    expect(SHOWCASE_PACKAGE_COVERAGE.find((entry) => entry.packageName === '@celestial/ui')?.capabilities).toContain('context menu helper');
+    expect(SHOWCASE_PACKAGE_COVERAGE.find((entry) => entry.packageName === '@celestial-tui/ui')?.capabilities).toContain('context menu helper');
   });
 
-  it('classifies the entire @celestial/ui runtime export surface as builder or helper', () => {
+  it('classifies the entire @celestial-tui/ui runtime export surface as builder or helper', () => {
     // Reverse direction of the ledger check: every runtime export must be either a
     // curated builder or a consciously listed non-builder helper. An unclassified
     // new export fails here until it is placed, so the barrel cannot drift ahead

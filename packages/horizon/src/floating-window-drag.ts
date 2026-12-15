@@ -1,5 +1,5 @@
 import { clampFinite, finiteCell, nonNegativeInteger, positiveInteger } from './internal.js';
-import type { PointerCursor } from '@celestial/core/nebula';
+import type { PointerCursor } from '@celestial-tui/core/nebula';
 import type { WindowBounds } from './primitives/geometry.js';
 
 export interface FloatingViewportBounds {

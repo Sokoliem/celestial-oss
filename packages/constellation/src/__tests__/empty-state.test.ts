@@ -1,4 +1,4 @@
-import type { ColumnNode, TextNode, VNode } from '@celestial/nebula';
+import type { ColumnNode, TextNode, VNode } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import { emptyState } from '../empty-state.js';
 

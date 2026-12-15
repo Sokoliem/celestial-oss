@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { style } from '@celestial/corona';
+import { style } from '@celestial-tui/corona';
 import { describe, expect, it } from 'vitest';
 import { text } from '../../elements.js';
 import { measure } from '../../vdom.js';

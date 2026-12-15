@@ -1,5 +1,5 @@
-import { color } from '@celestial/core/corona';
-import { column, text, type VNode } from '@celestial/core/nebula';
+import { color } from '@celestial-tui/core/corona';
+import { column, text, type VNode } from '@celestial-tui/core/nebula';
 import type { ConstraintModel } from './constraints.js';
 import type { FocusModel } from './focus.js';
 import type { ScrollRegionModel } from './scroll.js';

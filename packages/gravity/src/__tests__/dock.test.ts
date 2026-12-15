@@ -1,4 +1,4 @@
-import type { BoxNode, ColumnNode, EventNode, RowNode, VNode } from '@celestial/nebula';
+import type { BoxNode, ColumnNode, EventNode, RowNode, VNode } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import { dock } from '../dock.js';
 import { createSplitterController } from '../splitter.js';

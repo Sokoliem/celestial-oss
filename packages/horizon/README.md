@@ -1,4 +1,4 @@
-# @celestial/horizon
+# @celestial-tui/horizon
 
 Beta window and workspace management for Celestial terminal applications.
 
@@ -34,7 +34,7 @@ import {
   windowManagerUpdateResult,
   windowShelf,
   windowShelfActionFromEvent,
-} from '@celestial/horizon';
+} from '@celestial-tui/horizon';
 
 let manager = createWindowManager(windows, {
   cols: 120,
@@ -74,7 +74,7 @@ duplicating frame arithmetic:
 import {
   createWindowManagerPointerState,
   windowManagerPointerUpdate,
-} from '@celestial/horizon';
+} from '@celestial-tui/horizon';
 
 let pointer = createWindowManagerPointerState(manager.bounds);
 const result = windowManagerPointerUpdate(

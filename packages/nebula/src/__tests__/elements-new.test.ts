@@ -1,4 +1,4 @@
-import { color, style } from '@celestial/corona';
+import { color, style } from '@celestial-tui/corona';
 import { describe, expect, it } from 'vitest';
 import { badge, box, column, conditional, divider, flex, list, progressBar, stackedLayers, text, truncatedText } from '../elements.js';
 import { planLayout, rasterize } from '../vdom.js';

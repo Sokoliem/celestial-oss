@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { collectHitRegions, event, planLayout, type RowNode, text } from '@celestial/nebula';
+import { collectHitRegions, event, planLayout, type RowNode, text } from '@celestial-tui/nebula';
 import {
   createDragState,
   type DragMsg,

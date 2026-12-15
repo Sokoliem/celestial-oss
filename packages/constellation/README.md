@@ -1,9 +1,9 @@
-# @celestial/ui
+# @celestial-tui/ui
 
 A curated set of 52 terminal UI component builders for the Celestial preview.
 
 ```ts
-import { button, cardGrid, combobox, dataTable, indeterminateProgress, modal, popoverGroup, statusBar, textInput } from '@celestial/ui';
+import { button, cardGrid, combobox, dataTable, indeterminateProgress, modal, popoverGroup, statusBar, textInput } from '@celestial-tui/ui';
 ```
 
 The package includes Unicode-safe form controls, navigation, data display,
@@ -33,8 +33,8 @@ exactly one terminal row per visible keyed item, composes a persistent
 replaced:
 
 ```ts
-import { text } from '@celestial/core';
-import { virtualList } from '@celestial/ui';
+import { text } from '@celestial-tui/core';
+import { virtualList } from '@celestial-tui/ui';
 
 const receipts = virtualList({
   items: auditReceipts,
@@ -72,7 +72,7 @@ import {
   createNotificationCenter,
   createNotificationStore,
   createToastManager,
-} from '@celestial/ui';
+} from '@celestial-tui/ui';
 
 const store = createNotificationStore();
 const toasts = createToastManager({ store, dismissalOwner: 'host' });
@@ -111,8 +111,8 @@ Drawers may own action rows directly so hover, focus, and activation remain in
 the descriptor's Elm state. Handle the emitted action id in the host update:
 
 ```ts
-import { text } from '@celestial/core';
-import { drawer } from '@celestial/ui';
+import { text } from '@celestial-tui/core';
+import { drawer } from '@celestial-tui/ui';
 
 const inspector = drawer({
   content: text('Release details'),
@@ -139,7 +139,7 @@ sections truncate with explicit `… (N more lines)` indicators
 (`maxInputLines` 10, `maxOutputLines` 15 by default).
 
 ```ts
-import { toolCall, type ToolCallModel, type ToolCallMsg } from '@celestial/ui';
+import { toolCall, type ToolCallModel, type ToolCallMsg } from '@celestial-tui/ui';
 
 const call = toolCall({
   name: 'bash',
@@ -168,7 +168,7 @@ combined (merge) hunks are preserved as unnumbered context. Content clips
 grapheme-safely when `width` is set.
 
 ```ts
-import { diffViewer } from '@celestial/ui';
+import { diffViewer } from '@celestial-tui/ui';
 
 diffViewer({ title: 'src/server.ts', diffText, width: 60 });
 ```
@@ -183,7 +183,7 @@ is grapheme-safe with cursor movement, `initial` prefill, and `validate`
 (return `true` or an error string).
 
 ```ts
-import { inlinePrompt, PromptCancelledError } from '@celestial/ui';
+import { inlinePrompt, PromptCancelledError } from '@celestial-tui/ui';
 
 const name = await inlinePrompt.text({
   message: 'Project name',
@@ -197,7 +197,7 @@ const target = await inlinePrompt.select({
 const ok = await inlinePrompt.confirm({ message: 'Continue?', initial: true });
 ```
 
-For prompts *inside* a running Celestial app, use `@celestial/orbit`'s form
+For prompts *inside* a running Celestial app, use `@celestial-tui/orbit`'s form
 and wizard descriptors instead. The `createTextPromptApp` /
 `createSelectPromptApp` / `createConfirmPromptApp` factories are public
 testing and composition seams and are not counted among the 52 builders.

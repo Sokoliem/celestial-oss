@@ -1,5 +1,5 @@
-import { cellWidth, graphemeCellWidth, sanitizeTerminalText, sliceCells, stripAnsi as stripTerminalFormatting, tokenizeTerminalText } from '@celestial/corona';
-import { segmentGraphemes } from '@celestial/rosetta';
+import { cellWidth, graphemeCellWidth, sanitizeTerminalText, sliceCells, stripAnsi as stripTerminalFormatting, tokenizeTerminalText } from '@celestial-tui/corona';
+import { segmentGraphemes } from '@celestial-tui/rosetta';
 
 const RESET = '\x1b[0m';
 

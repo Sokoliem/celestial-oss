@@ -115,10 +115,10 @@ describe('wizard() emits step events', () => {
       title: name ?? 'Step',
       validate: validate as never,
       component: {
-        init(): [unknown, ReturnType<typeof import('@celestial/nebula').Cmd.none>] {
+        init(): [unknown, ReturnType<typeof import('@celestial-tui/nebula').Cmd.none>] {
           return [{}, { _tag: 'cmd', _kind: { kind: 'none' } } as never];
         },
-        update(_msg: never, m: unknown): [unknown, ReturnType<typeof import('@celestial/nebula').Cmd.none>] {
+        update(_msg: never, m: unknown): [unknown, ReturnType<typeof import('@celestial-tui/nebula').Cmd.none>] {
           return [m, { _tag: 'cmd', _kind: { kind: 'none' } } as never];
         },
         view(_m: unknown) {

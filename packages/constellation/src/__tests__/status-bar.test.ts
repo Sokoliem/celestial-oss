@@ -1,6 +1,6 @@
-import { getVNodeMeta } from '@celestial/core/nebula';
-import { measureTextWidth } from '@celestial/rosetta';
-import { auditA11y, renderToLines } from '@celestial/test';
+import { getVNodeMeta } from '@celestial-tui/core/nebula';
+import { measureTextWidth } from '@celestial-tui/rosetta';
+import { auditA11y, renderToLines } from '@celestial-tui/test';
 import { describe, expect, it } from 'vitest';
 import { type StatusBarModel, statusBar } from '../status-bar.js';
 

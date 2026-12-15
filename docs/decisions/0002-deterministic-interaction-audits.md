@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-07-27
-- Public packages: `@celestial/nebula`, `@celestial/core`, `@celestial/test`
+- Public packages: `@celestial-tui/nebula`, `@celestial-tui/core`, `@celestial-tui/test`
 
 ## Context
 

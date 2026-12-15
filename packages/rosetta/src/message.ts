@@ -1,5 +1,5 @@
 /**
- * @celestial/rosetta — ICU MessageFormat subset for message formatting.
+ * @celestial-tui/rosetta — ICU MessageFormat subset for message formatting.
  *
  * Supports:
  * - Simple substitution: "Hello {name}" -> "Hello World"

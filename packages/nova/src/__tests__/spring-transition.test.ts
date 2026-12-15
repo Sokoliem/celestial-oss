@@ -1,4 +1,4 @@
-import type { SpringPreset } from '@celestial/aurora';
+import type { SpringPreset } from '@celestial-tui/aurora';
 import { describe, expect, it } from 'vitest';
 import { createSpringTransition } from '../spring-transition.js';
 

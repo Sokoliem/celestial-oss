@@ -1,5 +1,5 @@
-import { cmdKind, collectFocusNodes, focus, subKind, text } from '@celestial/core/nebula';
-import { renderToLines } from '@celestial/test';
+import { cmdKind, collectFocusNodes, focus, subKind, text } from '@celestial-tui/core/nebula';
+import { renderToLines } from '@celestial-tui/test';
 import { describe, expect, it, vi } from 'vitest';
 import { surfaceContainer } from '../surface-container.js';
 
@@ -74,7 +74,7 @@ describe('surfaceContainer', () => {
   });
 });
 
-function findCloseEvent(node: import('@celestial/core/nebula').VNode): import('@celestial/core/nebula').EventNode | undefined {
+function findCloseEvent(node: import('@celestial-tui/core/nebula').VNode): import('@celestial-tui/core/nebula').EventNode | undefined {
   const onClick = node.kind === 'event' ? node.handlers.onClick : undefined;
   if (node.kind === 'event' && typeof onClick === 'string' && onClick.endsWith(':close-button')) return node;
   if (node.kind === 'row' || node.kind === 'column' || node.kind === 'box' || node.kind === 'tabGroup') {

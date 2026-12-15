@@ -1,7 +1,7 @@
-import type { ThemeInput } from '@celestial/corona';
-import type { Cmd, Sub, ThemeContext, VNode } from '@celestial/nebula';
-import type { LocaleLike } from '@celestial/rosetta';
-import type { ComponentDescriptor } from '@celestial/ui';
+import type { ThemeInput } from '@celestial-tui/corona';
+import type { Cmd, Sub, ThemeContext, VNode } from '@celestial-tui/nebula';
+import type { LocaleLike } from '@celestial-tui/rosetta';
+import type { ComponentDescriptor } from '@celestial-tui/ui';
 import type { FormMsg } from './engine.js';
 import type { FormFieldTypeRegistry } from './field-registry.js';
 import type { OrbitMessages } from './i18n.js';

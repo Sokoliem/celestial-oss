@@ -1,5 +1,5 @@
-import type { Color } from '@celestial/corona';
-import { gradient as coronaGradient } from '@celestial/corona';
+import type { Color } from '@celestial-tui/corona';
+import { gradient as coronaGradient } from '@celestial-tui/corona';
 import { interpolateColor } from './interpolate.js';
 import { type MotionEffectOpts, motionTick } from './motion.js';
 import { graphemeCellWidth, positionedGraphemes, RESET, stripAnsi, tokenize, visualWidth } from './utils.js';

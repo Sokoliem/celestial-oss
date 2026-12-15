@@ -1,4 +1,4 @@
-import { type CellGrid, type LayoutPlan, planLayout, rasterize, type VNode } from '@celestial/core/nebula';
+import { type CellGrid, type LayoutPlan, planLayout, rasterize, type VNode } from '@celestial-tui/core/nebula';
 
 const DEFAULT_RENDER_WIDTH = 80;
 const DEFAULT_RENDER_HEIGHT = 24;

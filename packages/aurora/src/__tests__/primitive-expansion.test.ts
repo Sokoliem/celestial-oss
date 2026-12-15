@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
 
-vi.mock('@celestial/corona', () => ({
+vi.mock('@celestial-tui/corona', () => ({
   color: {
     toOklch: () => null,
     fromOklch: () => ({ rgb: [0, 0, 0] }),

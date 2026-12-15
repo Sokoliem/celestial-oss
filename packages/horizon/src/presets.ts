@@ -1,4 +1,4 @@
-import { type Border, border, type Color, color } from '@celestial/core/corona';
+import { type Border, border, type Color, color } from '@celestial-tui/core/corona';
 
 export interface PanelTheme {
   borderStyle: Border;

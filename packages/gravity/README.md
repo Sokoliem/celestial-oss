@@ -1,4 +1,4 @@
-# @celestial/gravity
+# @celestial-tui/gravity
 
 Responsive layout engine for the Celestial TUI ecosystem. Gravity provides terminal-aware flexbox sizing, CSS-style grid placement, breakpoint switching, layout atoms, a measurement system, and semantic zoom (level-of-detail) helpers.
 
@@ -28,8 +28,8 @@ the host does not need to duplicate ratio or constraint math.
 ## Flex Layout
 
 ```typescript
-import { flex, flexItem, when } from '@celestial/gravity';
-import { text } from '@celestial/nebula';
+import { flex, flexItem, when } from '@celestial-tui/gravity';
+import { text } from '@celestial-tui/nebula';
 
 const header = flex(
   {
@@ -128,8 +128,8 @@ interface FlexChild {
 ## Grid Layout
 
 ```typescript
-import { grid, gridItem, analyzeGrid } from '@celestial/gravity';
-import { text } from '@celestial/nebula';
+import { grid, gridItem, analyzeGrid } from '@celestial-tui/gravity';
+import { text } from '@celestial-tui/nebula';
 
 const dashboard = grid(
   {
@@ -240,8 +240,8 @@ interface GridDiagnosticIssue {
 Composable layout primitives built on top of flex:
 
 ```typescript
-import { spacer, inset, inline, stack, fill, center } from '@celestial/gravity';
-import { text } from '@celestial/nebula';
+import { spacer, inset, inline, stack, fill, center } from '@celestial-tui/gravity';
+import { text } from '@celestial-tui/nebula';
 
 spacer(4, 1)
 spacer(10)
@@ -319,8 +319,8 @@ Centers content both horizontally and vertically using flex with grow spacers. W
 ## Responsive Breakpoints
 
 ```typescript
-import { responsive, when, breakpoint } from '@celestial/gravity';
-import { column, empty, row, text } from '@celestial/nebula';
+import { responsive, when, breakpoint } from '@celestial-tui/gravity';
+import { column, empty, row, text } from '@celestial-tui/nebula';
 
 const layout = responsive(
   { sm: 40, md: 80, lg: 120, xl: 160 },
@@ -427,7 +427,7 @@ import {
   resolveDesktopMeasurementContext,
   resolveResponsiveEnvironment,
   containerQueryEnv,
-} from '@celestial/gravity';
+} from '@celestial-tui/gravity';
 
 reserveSafeArea({ edge: 'top', size: 1, source: 'menu' });
 reserveWorkArea({ edge: 'left', size: 24, source: 'navigator' });
@@ -485,7 +485,7 @@ import {
   isCanonicalBreakpointName,
   normalizeBreakpointName,
   resolveBreakpointName,
-} from '@celestial/gravity';
+} from '@celestial-tui/gravity';
 ```
 
 ### DEFAULT_BREAKPOINT_THRESHOLDS
@@ -591,7 +591,7 @@ function normalizeBreakpointName(name: BreakpointName): CanonicalBreakpointName 
 ## Terminal Context
 
 ```typescript
-import { setTerminalSize, getTerminalSize } from '@celestial/gravity';
+import { setTerminalSize, getTerminalSize } from '@celestial-tui/gravity';
 
 setTerminalSize(120, 40);
 setTerminalSize({ cols: 120, rows: 40 });
@@ -634,7 +634,7 @@ import {
   resolveMeasurementSpace,
   measureNode,
   measureNodeWithContext,
-} from '@celestial/gravity';
+} from '@celestial-tui/gravity';
 ```
 
 ### createMeasurementContext()
@@ -682,8 +682,8 @@ interface MeasurementSpace {
 Semantic zoom adapts the *content* shown rather than just dimensions. LOD nodes resolve to different views at different abstraction levels.
 
 ```typescript
-import { lod, zoom, autoZoom, zoomGrid } from '@celestial/gravity';
-import { text, column } from '@celestial/nebula';
+import { lod, zoom, autoZoom, zoomGrid } from '@celestial-tui/gravity';
+import { text, column } from '@celestial-tui/nebula';
 
 const card = lod({
   data: { label: 'CPU' },
@@ -866,11 +866,11 @@ Renders LOD nodes in a grid. Default columns per level: compact=4, summary=2, de
 
 ## Related Packages
 
-- **@celestial/nebula** - Core runtime (Elm Architecture, vdom, signals, elements)
-- **@celestial/corona** - Styling, colors, borders, themes
-- **@celestial/aurora** - Animation (tweens, springs, easing)
+- **@celestial-tui/nebula** - Core runtime (Elm Architecture, vdom, signals, elements)
+- **@celestial-tui/corona** - Styling, colors, borders, themes
+- **@celestial-tui/aurora** - Animation (tweens, springs, easing)
 - **@celestial/constellation** - UI components
-- **@celestial/horizon** - Splits, tabs, floating windows
+- **@celestial-tui/horizon** - Splits, tabs, floating windows
 
 ## License
 

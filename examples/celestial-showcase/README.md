@@ -1,6 +1,6 @@
 # Celestial Flight Deck
 
-The flagship demo for the focused Celestial open-source preview. It provides live or test-backed evidence for all 18 public packages and all 52 curated `@celestial/ui` builders in one offline, deterministic application. Its paged instruments cover the six `@celestial/core` foundations, Compass navigation, Rosetta locale/bidi behavior, Orbit forms/validation/prompts/wizards, Spectrum highlighting, Mirage effects, Nova transitions, Stellar charts, Pulsar Markdown, Telescope testing, and Horizon beta window, snap, tile, and session management. The `contextMenuView` state renderer is demonstrated separately from the 52 component builders.
+The flagship demo for the focused Celestial open-source preview. It provides live or test-backed evidence for all 18 public packages and all 52 curated `@celestial-tui/ui` builders in one offline, deterministic application. Its paged instruments cover the six `@celestial-tui/core` foundations, Compass navigation, Rosetta locale/bidi behavior, Orbit forms/validation/prompts/wizards, Spectrum highlighting, Mirage effects, Nova transitions, Stellar charts, Pulsar Markdown, Telescope testing, and Horizon beta window, snap, tile, and session management. The `contextMenuView` state renderer is demonstrated separately from the 52 component builders.
 
 ```bash
 pnpm demo:showcase
@@ -55,10 +55,10 @@ The Smoke lab records thirteen receipts. Complete them in this order:
 ## Automated smoke
 
 ```bash
-pnpm --filter @celestial/demo-showcase typecheck
-pnpm --filter @celestial/demo-showcase test
-pnpm --filter @celestial/demo-showcase build
-pnpm --filter @celestial/demo-showcase test:pty
+pnpm --filter @celestial-tui/demo-showcase typecheck
+pnpm --filter @celestial-tui/demo-showcase test
+pnpm --filter @celestial-tui/demo-showcase build
+pnpm --filter @celestial-tui/demo-showcase test:pty
 ```
 
 The headless suite enforces the machine-readable 18-package/52-builder ledger, all 52 builders across nine themes at compact and wide widths with zero painted interaction-audit violations, representative hover/selection/resize/drag/scroll states, persistent changes for every stateful gallery descriptor, real Compass/app-shell history and receipt coordination, explicit Nebula config precedence and terminal diagnostics, every Core/Workflow/Visual/Window sub-instrument, all three breakpoints, accessibility audits, semantic and raw pointer routing, Orbit state, reduced motion, Nexus drag/drop, smoke receipts, target-specific context menus, layered dismissal, complete wrapping, toast expiry, complete Horizon window/shelf/snap/tile/session behavior, runtime locale-data detection, and the session serialization round trip. The PTY test covers real process launch, the `F10` keyboard context-menu fallback, every lab, the natural `workspace-config | 2 checked | first-listed-wins` completion receipt followed by second-run task cancellation, app-shell navigation/modal/help/notification receipts, both Core sub-pages, every Workflows/Visuals/Windows deep instrument, the first Components page turn, terminal resize, contextual help, Escape, and clean quit. Host-dependent pointer gestures stay in the deterministic headless suite.

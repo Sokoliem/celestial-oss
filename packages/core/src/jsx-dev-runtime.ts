@@ -1,1 +1,1 @@
-export * from '@celestial/nebula/jsx-dev-runtime';
+export * from '@celestial-tui/nebula/jsx-dev-runtime';

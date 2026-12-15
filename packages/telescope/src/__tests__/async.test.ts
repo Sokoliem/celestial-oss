@@ -1,4 +1,4 @@
-import { type AppConfig, Cmd, focus, Sub, text } from '@celestial/core/nebula';
+import { type AppConfig, Cmd, focus, Sub, text } from '@celestial-tui/core/nebula';
 import { afterEach, describe, expect, it } from 'vitest';
 import { waitFor, waitForAnnouncement } from '../async.js';
 import { createScreen } from '../screen.js';

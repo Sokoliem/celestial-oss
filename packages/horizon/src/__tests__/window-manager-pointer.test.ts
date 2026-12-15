@@ -1,4 +1,4 @@
-import { text } from '@celestial/core/nebula';
+import { text } from '@celestial-tui/core/nebula';
 import { describe, expect, it } from 'vitest';
 import {
   createWindowManagerPointerState,

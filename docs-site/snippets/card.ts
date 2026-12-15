@@ -1,5 +1,5 @@
-import { column, row, text } from '@celestial/core/nebula';
-import { badge, card } from '@celestial/ui';
+import { column, row, text } from '@celestial-tui/core/nebula';
+import { badge, card } from '@celestial-tui/ui';
 
 /**
  * badge and card are component descriptors: init() yields the model and

@@ -1,4 +1,4 @@
-# @celestial/demo-api-inspector
+# @celestial-tui/demo-api-inspector
 
 ## 0.0.1-preview.0
 
@@ -21,5 +21,5 @@
 - Updated dependencies [062aeae]
 - Updated dependencies [9407abc]
 - Updated dependencies [5a8168a]
-  - @celestial/ui@0.1.0-preview.2
-  - @celestial/core@0.1.0-preview.2
+  - @celestial-tui/ui@0.1.0-preview.2
+  - @celestial-tui/core@0.1.0-preview.2

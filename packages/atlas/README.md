@@ -1,4 +1,4 @@
-# @celestial/atlas
+# @celestial-tui/atlas
 
 Canonical passive capability registry for the Celestial TUI ecosystem.
 
@@ -28,7 +28,7 @@ Active protocol negotiation stays in the owning package. For example, Prism keep
 ## The capability snapshot
 
 ```ts
-import { getCapabilities } from '@celestial/atlas';
+import { getCapabilities } from '@celestial-tui/atlas';
 
 const caps = getCapabilities();
 // caps.colorLevel:      'none' | '16' | '256' | 'truecolor'
@@ -48,7 +48,7 @@ detection and `resetCapabilitiesCache()` clears the cache (tests).
 The snapshot is designed for *policy*, not branching spaghetti:
 
 ```ts
-import { getCapabilities, getPreferredImageProtocol, shouldAnimate } from '@celestial/atlas';
+import { getCapabilities, getPreferredImageProtocol, shouldAnimate } from '@celestial-tui/atlas';
 
 const caps = getCapabilities();
 const protocol = getPreferredImageProtocol(caps); // 'kitty' | 'iterm2' | 'sixel' | 'octant' | … | 'none'
@@ -78,7 +78,7 @@ queries with timeouts; the passive registry never blocks the render loop.
 
 `createCapabilityRegistry()` / `getDefaultCapabilityRegistry()` let hosts
 register custom `CapabilityDetector`s and produce named `CapabilityProfile`s
-— how `@celestial/test` fixtures and non-terminal surfaces publish honest
+— how `@celestial-tui/test` fixtures and non-terminal surfaces publish honest
 capability sets instead of pretending to be a full emulator.
 
 ## Stability

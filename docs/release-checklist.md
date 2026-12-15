@@ -44,8 +44,8 @@ version is absent from npm before it publishes the first package.
 
 1. Confirm every allowlisted package has the expected `preview` dist-tag and
    provenance record.
-2. In an empty directory, install `@celestial/core@preview`,
-   `@celestial/ui@preview`, and `@celestial/test@preview`; verify both ESM and
+2. In an empty directory, install `@celestial-tui/core@preview`,
+   `@celestial-tui/ui@preview`, and `@celestial-tui/test@preview`; verify both ESM and
    CommonJS imports.
 3. Install and launch the Flight Deck demo from the tagged source commit.
 4. Create the GitHub release notes from the merged changesets and link the

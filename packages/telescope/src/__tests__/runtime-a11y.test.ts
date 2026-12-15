@@ -1,4 +1,4 @@
-import { Cmd, focus, Sub, text } from '@celestial/core/nebula';
+import { Cmd, focus, Sub, text } from '@celestial-tui/core/nebula';
 import { describe, expect, it } from 'vitest';
 import { createScreen } from '../screen.js';
 import { createTestApp } from '../test-app.js';
@@ -8,8 +8,8 @@ describe('test app accessibility capture', () => {
     type Msg = { type: 'noop' };
 
     const handle = createTestApp({
-      init: (): [{ done: boolean }, import('@celestial/core/nebula').Cmd<Msg>] => [{ done: false }, Cmd.announce<Msg>('Ready')],
-      update: (_msg: Msg, model: { done: boolean }): [{ done: boolean }, import('@celestial/core/nebula').Cmd<Msg>] => [model, Cmd.none<Msg>()],
+      init: (): [{ done: boolean }, import('@celestial-tui/core/nebula').Cmd<Msg>] => [{ done: false }, Cmd.announce<Msg>('Ready')],
+      update: (_msg: Msg, model: { done: boolean }): [{ done: boolean }, import('@celestial-tui/core/nebula').Cmd<Msg>] => [model, Cmd.none<Msg>()],
       view: () => text('ready'),
       subscriptions: () => Sub.none<Msg>(),
     });
@@ -24,8 +24,8 @@ describe('test app accessibility capture', () => {
     type Msg = { type: 'noop' };
 
     const handle = createTestApp({
-      init: (): [{ done: boolean }, import('@celestial/core/nebula').Cmd<Msg>] => [{ done: false }, Cmd.announce<Msg>('Ready')],
-      update: (_msg: Msg, model: { done: boolean }): [{ done: boolean }, import('@celestial/core/nebula').Cmd<Msg>] => [model, Cmd.none<Msg>()],
+      init: (): [{ done: boolean }, import('@celestial-tui/core/nebula').Cmd<Msg>] => [{ done: false }, Cmd.announce<Msg>('Ready')],
+      update: (_msg: Msg, model: { done: boolean }): [{ done: boolean }, import('@celestial-tui/core/nebula').Cmd<Msg>] => [model, Cmd.none<Msg>()],
       view: () => text('ready'),
       subscriptions: () => Sub.none<Msg>(),
     });
@@ -41,8 +41,8 @@ describe('test app accessibility capture', () => {
     type Msg = { type: 'focus'; id: string | null };
 
     const handle = createTestApp({
-      init: (): [{}, import('@celestial/core/nebula').Cmd<Msg>] => [{}, Cmd.none<Msg>()],
-      update: (_msg: Msg, model: {}): [{}, import('@celestial/core/nebula').Cmd<Msg>] => [model, Cmd.none<Msg>()],
+      init: (): [{}, import('@celestial-tui/core/nebula').Cmd<Msg>] => [{}, Cmd.none<Msg>()],
+      update: (_msg: Msg, model: {}): [{}, import('@celestial-tui/core/nebula').Cmd<Msg>] => [model, Cmd.none<Msg>()],
       view: () => ({
         kind: 'column' as const,
         children: [focus('alpha', text('Alpha')), focus('beta', text('Beta'))],
@@ -61,8 +61,8 @@ describe('test app accessibility capture', () => {
     type Msg = { type: 'focus'; id: string | null };
 
     const handle = createTestApp({
-      init: (): [{}, import('@celestial/core/nebula').Cmd<Msg>] => [{}, Cmd.none<Msg>()],
-      update: (_msg: Msg, model: {}): [{}, import('@celestial/core/nebula').Cmd<Msg>] => [model, Cmd.none<Msg>()],
+      init: (): [{}, import('@celestial-tui/core/nebula').Cmd<Msg>] => [{}, Cmd.none<Msg>()],
+      update: (_msg: Msg, model: {}): [{}, import('@celestial-tui/core/nebula').Cmd<Msg>] => [model, Cmd.none<Msg>()],
       view: () => ({
         kind: 'column' as const,
         children: [focus('alpha', text('Alpha')), focus('beta', text('Beta'))],

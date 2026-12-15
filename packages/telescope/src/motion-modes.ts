@@ -13,7 +13,7 @@
  * primitives use a per-component `theme?: ThemeInput` Config field.
  */
 
-import type { AppConfig } from '@celestial/core/nebula';
+import type { AppConfig } from '@celestial-tui/core/nebula';
 import { createTestApp, type TestAppHandle, type TestAppOptions } from './test-app.js';
 
 export interface MotionModeRunner<Model, M> {

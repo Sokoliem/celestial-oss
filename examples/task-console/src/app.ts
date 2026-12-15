@@ -18,7 +18,7 @@ import {
   text,
   tween,
   type VNode,
-} from '@celestial/core';
+} from '@celestial-tui/core';
 import {
   badge,
   type Command,
@@ -30,7 +30,7 @@ import {
   type ConfirmDialogMsg,
   emptyState,
   progressBar,
-} from '@celestial/ui';
+} from '@celestial-tui/ui';
 import { createLocalTaskRuntime, type TaskId, type TaskRuntime, taskIds, type TaskWorkerEvent } from './runtime.js';
 
 export type TaskStatus = 'idle' | 'running' | 'success' | 'failed' | 'cancelled';

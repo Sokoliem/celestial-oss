@@ -4,8 +4,8 @@
  * Renders VNode trees to normalized plain text for snapshot testing.
  */
 
-import type { CellGrid, VNode } from '@celestial/core/nebula';
-import { stripAnsi, visualWidth } from '@celestial/core/corona';
+import type { CellGrid, VNode } from '@celestial-tui/core/nebula';
+import { stripAnsi, visualWidth } from '@celestial-tui/core/corona';
 import { gridToPlainLines } from './internal/grid-text.js';
 import { renderGrid } from './internal/render-grid.js';
 

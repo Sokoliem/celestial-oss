@@ -1,5 +1,5 @@
-import { color } from '@celestial/core/corona';
-import { Box, Button, Divider, Row, Text } from '@celestial/core/jsx';
+import { color } from '@celestial-tui/core/corona';
+import { Box, Button, Divider, Row, Text } from '@celestial-tui/core/jsx';
 
 interface MissionModel {
   count: number;

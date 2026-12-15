@@ -1,4 +1,4 @@
-import { reduceMotion } from '@celestial/corona';
+import { reduceMotion } from '@celestial-tui/corona';
 
 /**
  * Resolve the effective reduced-motion preference for layout primitives.

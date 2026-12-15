@@ -1,5 +1,5 @@
-import { app, Cmd, cmdKind, collectFocusNodes, collectHitRegions, column, focus, planLayout, Sub, stackedLayers, text } from '@celestial/core/nebula';
-import { createTestApp, fireMouse, renderToLines } from '@celestial/test';
+import { app, Cmd, cmdKind, collectFocusNodes, collectHitRegions, column, focus, planLayout, Sub, stackedLayers, text } from '@celestial-tui/core/nebula';
+import { createTestApp, fireMouse, renderToLines } from '@celestial-tui/test';
 import { describe, expect, it } from 'vitest';
 import { drawer, drawerGroup } from '../drawer.js';
 

@@ -1,4 +1,4 @@
-import type { VNode } from '@celestial/core/nebula';
+import type { VNode } from '@celestial-tui/core/nebula';
 import { transformVNode } from './vnode-transform.js';
 
 let idCounter = 0;

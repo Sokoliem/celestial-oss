@@ -1,4 +1,4 @@
-import type { ColumnNode, ScrollNode, VNode } from '@celestial/nebula';
+import type { ColumnNode, ScrollNode, VNode } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import { clearVirtualListCache, createScrollController, virtualList } from '../index.js';
 

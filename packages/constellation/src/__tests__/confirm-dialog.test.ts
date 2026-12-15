@@ -1,4 +1,4 @@
-import { color, defaultTheme } from '@celestial/core/corona';
+import { color, defaultTheme } from '@celestial-tui/core/corona';
 import { describe, expect, it, vi } from 'vitest';
 import type { ConfirmDialogModel } from '../confirm-dialog.js';
 import { confirmDialog, confirmDialogContract } from '../confirm-dialog.js';

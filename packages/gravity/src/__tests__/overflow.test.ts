@@ -1,4 +1,4 @@
-import type { BoxNode, OverlayNode, VNode } from '@celestial/nebula';
+import type { BoxNode, OverlayNode, VNode } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import { overflow } from '../index.js';
 

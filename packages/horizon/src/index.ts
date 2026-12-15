@@ -1,5 +1,5 @@
 /**
- * @celestial/horizon
+ * @celestial-tui/horizon
  *
  * A high-performance, layout-centric UI framework for the Celestial TUI ecosystem.
  */

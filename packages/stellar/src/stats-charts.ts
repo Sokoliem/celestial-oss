@@ -13,8 +13,8 @@
  * Follow the same canvas/color/sizing conventions as the core charts.
  */
 
-import type { Color } from '@celestial/corona';
-import type { VNode } from '@celestial/nebula';
+import type { Color } from '@celestial-tui/corona';
+import type { VNode } from '@celestial-tui/nebula';
 import { type CanvasMode, canvas } from './canvas.js';
 import { safeMax, safeMin } from './math-utils.js';
 import { boundedPositiveInteger, chartSize, finiteNumber, finiteValues, interpolateRange, rangeRatio } from './validation.js';

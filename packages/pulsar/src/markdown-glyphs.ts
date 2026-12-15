@@ -1,4 +1,4 @@
-import { defineDomainTokens, resolveFamilyGlyph } from '@celestial/corona';
+import { defineDomainTokens, resolveFamilyGlyph } from '@celestial-tui/corona';
 
 export const markdownGlyphTokens = defineDomainTokens({
   name: 'pulsar-markdown',

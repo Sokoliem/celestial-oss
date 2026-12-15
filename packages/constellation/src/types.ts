@@ -1,4 +1,4 @@
-import type { Cmd, Sub, VNode } from '@celestial/core/nebula';
+import type { Cmd, Sub, VNode } from '@celestial-tui/core/nebula';
 
 // ─── Slot Normalization ─────────────────────────────────────────────────────
 

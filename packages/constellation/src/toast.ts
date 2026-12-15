@@ -1,8 +1,8 @@
-import type { Color, SemanticTheme, StatusKind, ThemeInput, TokenContract } from '@celestial/core/corona';
-import { resolveElevationBorder, style } from '@celestial/core/corona';
-import type { ThemeContext, VNode } from '@celestial/core/nebula';
-import { box, Cmd, column, event, flex, focus, layerStack, overlay, row, Sub, setVNodeMeta, text } from '@celestial/core/nebula';
-import { measureTextWidth, wrapCellText } from '@celestial/rosetta';
+import type { Color, SemanticTheme, StatusKind, ThemeInput, TokenContract } from '@celestial-tui/core/corona';
+import { resolveElevationBorder, style } from '@celestial-tui/core/corona';
+import type { ThemeContext, VNode } from '@celestial-tui/core/nebula';
+import { box, Cmd, column, event, flex, focus, layerStack, overlay, row, Sub, setVNodeMeta, text } from '@celestial-tui/core/nebula';
+import { measureTextWidth, wrapCellText } from '@celestial-tui/rosetta';
 import { generateFocusGroupId } from './focus-group.js';
 import {
   createNotificationStore,

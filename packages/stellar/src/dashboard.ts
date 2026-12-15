@@ -46,10 +46,10 @@
  * ```
  */
 
-import type { Style } from '@celestial/corona';
-import { border as borderPresets, style } from '@celestial/corona';
-import type { CellShader, Cmd, FrameInfo, LayoutRects, MouseEventData, Sub, VNode } from '@celestial/nebula';
-import { box, Cmd as CmdNS, column, flex, row, Sub as SubNS, text as textNode } from '@celestial/nebula';
+import type { Style } from '@celestial-tui/corona';
+import { border as borderPresets, style } from '@celestial-tui/corona';
+import type { CellShader, Cmd, FrameInfo, LayoutRects, MouseEventData, Sub, VNode } from '@celestial-tui/nebula';
+import { box, Cmd as CmdNS, column, flex, row, Sub as SubNS, text as textNode } from '@celestial-tui/nebula';
 
 import type { ChartModel, ChartMsg, EmbeddedChart } from './chart-component.js';
 import { boundedPositiveInteger, finiteNumber, nonNegativeInteger } from './validation.js';

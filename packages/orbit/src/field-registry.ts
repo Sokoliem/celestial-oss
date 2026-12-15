@@ -1,5 +1,5 @@
-import type { Cmd, Sub, VNode } from '@celestial/nebula';
-import { segmentGraphemes } from '@celestial/rosetta';
+import type { Cmd, Sub, VNode } from '@celestial-tui/nebula';
+import { segmentGraphemes } from '@celestial-tui/rosetta';
 import {
   autocomplete,
   checkbox,
@@ -17,7 +17,7 @@ import {
   textarea,
   textInput,
   toggle,
-} from '@celestial/ui';
+} from '@celestial-tui/ui';
 import type { NormalizedOption } from './field-adapter.js';
 import { boundedInteger, MAX_COLLECTION_ITEMS } from './internal.js';
 import type { FieldConfig } from './types.js';

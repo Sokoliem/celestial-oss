@@ -1,4 +1,4 @@
-# @celestial/nova
+# @celestial-tui/nova
 
 View transitions and motion utilities for the Celestial TUI ecosystem.
 
@@ -15,7 +15,7 @@ Celestial is pre-release and not published to npm yet. Clone the monorepo, run t
 ## Quick Start
 
 ```typescript
-import { transition } from '@celestial/nova';
+import { transition } from '@celestial-tui/nova';
 
 let tick = 0;
 
@@ -58,7 +58,7 @@ const nextFrame = transition('Settings', {
 ### Stateful transitions
 
 ```typescript
-import { transition, resetTransitionState, type TransitionOpts } from '@celestial/nova';
+import { transition, resetTransitionState, type TransitionOpts } from '@celestial-tui/nova';
 ```
 
 ```typescript
@@ -154,7 +154,7 @@ import {
   flip,
   typewriterReveal,
   morph,
-} from '@celestial/nova';
+} from '@celestial-tui/nova';
 ```
 
 ```typescript
@@ -213,7 +213,7 @@ import {
   type TransitionPairConfig,
   type TransitionController,
   type TransitionBuilderType,
-} from '@celestial/nova';
+} from '@celestial-tui/nova';
 ```
 
 ### Strategy-specific builders
@@ -288,7 +288,7 @@ How it works:
 Multi-line text is morphed line-by-line, with identical lines passed through unchanged.
 
 ```typescript
-import { morph, computeMorphOps, type MorphOpts, type MorphOp } from '@celestial/nova';
+import { morph, computeMorphOps, type MorphOpts, type MorphOp } from '@celestial-tui/nova';
 
 const frame = morph('Loading...', 'Complete!', {
   tick: 5,
@@ -323,7 +323,7 @@ function computeMorphOps(oldChars: StyledChar[], newChars: StyledChar[]): MorphO
 For LCS-level control, use `computeMorphOps()` directly:
 
 ```typescript
-import { computeMorphOps, parseStyledChars } from '@celestial/nova';
+import { computeMorphOps, parseStyledChars } from '@celestial-tui/nova';
 
 const ops = computeMorphOps(
   parseStyledChars('Hello World'),
@@ -334,7 +334,7 @@ const ops = computeMorphOps(
 ### Fade helpers
 
 ```typescript
-import { fadeChar, fadeLinePerChar, fadeText, fadeStyledChar, parseStyledChars, stripAnsi, type StyledChar } from '@celestial/nova';
+import { fadeChar, fadeLinePerChar, fadeText, fadeStyledChar, parseStyledChars, stripAnsi, type StyledChar } from '@celestial-tui/nova';
 ```
 
 ```typescript
@@ -387,7 +387,7 @@ import {
   type LayoutRect,
   type CapturedElement,
   type SharedElementState,
-} from '@celestial/nova';
+} from '@celestial-tui/nova';
 ```
 
 ### Functions
@@ -460,7 +460,7 @@ import {
   type SharedElementTransitionController,
   type SharedElementTransitionState,
   type SharedElementStrategy,
-} from '@celestial/nova';
+} from '@celestial-tui/nova';
 ```
 
 ```typescript
@@ -547,7 +547,7 @@ import {
   type SpringTransitionConfig,
   type SpringTransitionController,
   type SpringTransitionStrategy,
-} from '@celestial/nova';
+} from '@celestial-tui/nova';
 ```
 
 ```typescript
@@ -578,7 +578,7 @@ import {
   type GestureTransitionController,
   type GestureTransitionStrategy,
   type GesturePhase,
-} from '@celestial/nova';
+} from '@celestial-tui/nova';
 ```
 
 ```typescript
@@ -606,7 +606,7 @@ const settlingFrame = gesture.render(state);
 
 ## Swipe Navigation Helper
 
-`createSwipeNavigator()` is a small callback dispatcher for swipe gesture payloads, including gestures produced by `@celestial/nexus`.
+`createSwipeNavigator()` is a small callback dispatcher for swipe gesture payloads, including gestures produced by `@celestial-tui/nexus`.
 
 ```typescript
 import {
@@ -614,7 +614,7 @@ import {
   type SwipeGesture,
   type SwipeNavigator,
   type SwipeNavigatorOpts,
-} from '@celestial/nova';
+} from '@celestial-tui/nova';
 ```
 
 ```typescript
@@ -688,7 +688,7 @@ import {
   type StyleEffect,
   type StyleType,
   type StyleEffectOpts,
-} from '@celestial/nova';
+} from '@celestial-tui/nova';
 ```
 
 ### ComposedAnimation
@@ -704,7 +704,7 @@ interface ComposedAnimation {
 }
 ```
 
-`applyStyle()` delegates to Mirage's style functions (`shimmer`, `glow`, `breathe`, `colorCycle`) using default colors from `@celestial/corona`. To customize colors, use Mirage directly instead of composing through Nova.
+`applyStyle()` delegates to Mirage's style functions (`shimmer`, `glow`, `breathe`, `colorCycle`) using default colors from `@celestial-tui/corona`. To customize colors, use Mirage directly instead of composing through Nova.
 
 ### compose() / composeParallel()
 
@@ -770,10 +770,10 @@ function styleEffect(type: StyleType, opts?: StyleEffectOpts): StyleEffect
 
 ## Related Packages
 
-- `@celestial/aurora` - numeric animation primitives, spring physics, easing, and tweens
-- `@celestial/compass` - dependency-free headless routing and immutable screen navigation that applications can pair with Nova transitions
-- `@celestial/mirage` - text styling effects (shimmer, glow, breathe, color cycle)
-- `@celestial/nexus` - mouse and gesture recognition primitives (drag, swipe)
+- `@celestial-tui/aurora` - numeric animation primitives, spring physics, easing, and tweens
+- `@celestial-tui/compass` - dependency-free headless routing and immutable screen navigation that applications can pair with Nova transitions
+- `@celestial-tui/mirage` - text styling effects (shimmer, glow, breathe, color cycle)
+- `@celestial-tui/nexus` - mouse and gesture recognition primitives (drag, swipe)
 
 ## License
 

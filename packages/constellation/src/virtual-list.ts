@@ -1,4 +1,4 @@
-import { type Color, type SemanticTheme, style, type ThemeInput, type TokenContract } from '@celestial/core/corona';
+import { type Color, type SemanticTheme, style, type ThemeInput, type TokenContract } from '@celestial-tui/core/corona';
 import {
   box,
   Cmd,
@@ -11,7 +11,7 @@ import {
   type ThemeContext,
   text,
   type VNode,
-} from '@celestial/core/nebula';
+} from '@celestial-tui/core/nebula';
 import { MAX_RENDER_CELLS, nonNegativeInteger, positiveInteger, wheelDirection } from './internal.js';
 import { getScrollbarMetrics, type ScrollbarModel, type ScrollbarMsg, scrollbar } from './scrollbar.js';
 import { useTokens } from './theme.js';

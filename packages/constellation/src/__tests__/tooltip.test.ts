@@ -1,5 +1,5 @@
-import { color, defaultTheme } from '@celestial/core/corona';
-import type { RowNode, TextNode, VNode } from '@celestial/core/nebula';
+import { color, defaultTheme } from '@celestial-tui/core/corona';
+import type { RowNode, TextNode, VNode } from '@celestial-tui/core/nebula';
 import { describe, expect, it, vi } from 'vitest';
 import * as SurfaceContainer from '../surface-container.js';
 import type { ConstellationThemeInput } from '../theme.js';

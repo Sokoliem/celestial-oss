@@ -15,7 +15,7 @@ import {
   text,
 } from '../index.js';
 
-describe('@celestial/core public facade', () => {
+describe('@celestial-tui/core public facade', () => {
   it('exposes descriptive namespaces and the golden-path runtime', () => {
     expect(capabilities.detectCapabilities).toBeTypeOf('function');
     expect(styling.color).toBe(color);

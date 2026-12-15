@@ -1,4 +1,4 @@
-import { collectFocusNodes, collectHitRegions, planLayout, type VNode } from '@celestial/core/nebula';
+import { collectFocusNodes, collectHitRegions, planLayout, type VNode } from '@celestial-tui/core/nebula';
 import { describe, expect, it } from 'vitest';
 import {
   createFloatingWindow,

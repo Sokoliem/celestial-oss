@@ -1,5 +1,5 @@
-import { color } from '@celestial/core/corona';
-import { createThemeContext, text, type VNode } from '@celestial/core/nebula';
+import { color } from '@celestial-tui/core/corona';
+import { createThemeContext, text, type VNode } from '@celestial-tui/core/nebula';
 import { describe, expect, it } from 'vitest';
 import { createScrollRegionModel, type ScrollRegionMsg, scrollRegionUpdate } from '../scroll.js';
 import {

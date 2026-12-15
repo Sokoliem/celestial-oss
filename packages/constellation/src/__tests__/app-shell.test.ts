@@ -4,7 +4,7 @@ import {
   type Sub,
   subKind,
   type TaskState,
-} from '@celestial/core/nebula';
+} from '@celestial-tui/core/nebula';
 import { describe, expect, it } from 'vitest';
 import {
   type AppShell,

@@ -1,5 +1,5 @@
-import { color, defaultTheme } from '@celestial/core/corona';
-import { createThemeContext, type BoxNode, type ColumnNode, type TextNode } from '@celestial/core/nebula';
+import { color, defaultTheme } from '@celestial-tui/core/corona';
+import { createThemeContext, type BoxNode, type ColumnNode, type TextNode } from '@celestial-tui/core/nebula';
 import { describe, expect, it } from 'vitest';
 import { collapsiblePane, panel, titledPane } from '../panel.js';
 

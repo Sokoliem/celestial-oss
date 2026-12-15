@@ -1,5 +1,5 @@
-import { type ActionDescriptor, Cmd, createActionRegistry, extractNodeText, text } from '@celestial/core/nebula';
-import { createTestApp } from '@celestial/test';
+import { type ActionDescriptor, Cmd, createActionRegistry, extractNodeText, text } from '@celestial-tui/core/nebula';
+import { createTestApp } from '@celestial-tui/test';
 import { describe, expect, it } from 'vitest';
 import { actionCommands, actionKeyBindings, createActionResolutionSnapshot, formatActionShortcut, unbindableActionShortcuts } from '../actions.js';
 import { helpView, keyMap } from '../keyboard.js';

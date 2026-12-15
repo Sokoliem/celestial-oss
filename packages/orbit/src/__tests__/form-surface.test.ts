@@ -1,4 +1,4 @@
-import { Cmd, type Msg, Sub, text, type VNode } from '@celestial/nebula';
+import { Cmd, type Msg, Sub, text, type VNode } from '@celestial-tui/nebula';
 import { describe, expect, it, vi } from 'vitest';
 import { formSurface, type SurfaceChild, type SurfaceCloseReason, type SurfaceMsg, surface, wizardSurface } from '../form-surface.js';
 

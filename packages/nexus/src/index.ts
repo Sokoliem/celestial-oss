@@ -1,7 +1,7 @@
 // ─── Terminal Capabilities ────────────────────────────────────────────────
 
 // Re-export nebula scroll-driver types consumers need
-export type { MomentumState, SnapPoint } from '@celestial/nebula';
+export type { MomentumState, SnapPoint } from '@celestial-tui/nebula';
 export type { BellOpts } from './bell.js';
 // ─── Bell ─────────────────────────────────────────────────────────────────
 export { bell } from './bell.js';

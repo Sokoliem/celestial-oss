@@ -1,5 +1,5 @@
 {
-  "name": "@celestial/horizon",
+  "name": "@celestial-tui/horizon",
   "version": "0.1.0-preview.2",
   "description": "Window and pane management for Celestial TUI apps",
   "keywords": [
@@ -82,7 +82,7 @@
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
   },
   "dependencies": {
-    "@celestial/core": "workspace:*"
+    "@celestial-tui/core": "workspace:*"
   },
   "devDependencies": {
     "tsup": "^8.3.0",

@@ -1,5 +1,5 @@
-import { color } from '@celestial/corona';
-import { collectHitRegions, planLayout, rasterize } from '@celestial/nebula';
+import { color } from '@celestial-tui/corona';
+import { collectHitRegions, planLayout, rasterize } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import type { ContextMenuState, MenuItem } from '../context-menu.js';
 import {

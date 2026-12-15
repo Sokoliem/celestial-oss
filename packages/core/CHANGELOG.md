@@ -1,4 +1,4 @@
-# @celestial/core
+# @celestial-tui/core
 
 ## 0.1.0-preview.2
 
@@ -33,7 +33,7 @@
   PiP surfaces, context menus, toasts, application-shell layers, and the Flight
   Deck to exercise the same framework contract.
 
-- Add a TSX/JSX layer with deterministic event ids, an honest intrinsic map, and automatic-transform runtimes (`./jsx`, `./jsx-runtime`, `./jsx-dev-runtime`) on both `@celestial/nebula` and `@celestial/core`; add the plugin-wired DevTools inspector (F12/Ctrl+D) with `AppHandle.getLayoutPlan()`/`getHitRegions()`; add `createStore`; make `Cmd.throttle` a true leading-edge throttle and document `Cmd.async`.
+- Add a TSX/JSX layer with deterministic event ids, an honest intrinsic map, and automatic-transform runtimes (`./jsx`, `./jsx-runtime`, `./jsx-dev-runtime`) on both `@celestial-tui/nebula` and `@celestial-tui/core`; add the plugin-wired DevTools inspector (F12/Ctrl+D) with `AppHandle.getLayoutPlan()`/`getHitRegions()`; add `createStore`; make `Cmd.throttle` a true leading-edge throttle and document `Cmd.async`.
 - 062aeae: Harden terminal capability lifecycles, animation and responsive-layout boundaries, input protocols, direct runtime dispatch, mouse and clipboard fallbacks, beta window management, and the deterministic headless/PTY testing surface for the focused preview.
 
 ### Patch Changes
@@ -53,9 +53,9 @@
 - Updated dependencies [8089aaa]
 - Updated dependencies [9407abc]
 - Updated dependencies [062aeae]
-  - @celestial/corona@0.1.0-preview.2
-  - @celestial/nebula@0.1.0-preview.2
-  - @celestial/gravity@0.1.0-preview.2
-  - @celestial/nexus@0.1.0-preview.2
-  - @celestial/atlas@0.1.0-preview.2
-  - @celestial/aurora@0.1.0-preview.2
+  - @celestial-tui/corona@0.1.0-preview.2
+  - @celestial-tui/nebula@0.1.0-preview.2
+  - @celestial-tui/gravity@0.1.0-preview.2
+  - @celestial-tui/nexus@0.1.0-preview.2
+  - @celestial-tui/atlas@0.1.0-preview.2
+  - @celestial-tui/aurora@0.1.0-preview.2

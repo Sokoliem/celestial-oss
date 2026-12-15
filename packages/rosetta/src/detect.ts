@@ -1,5 +1,5 @@
 /**
- * @celestial/rosetta — Direction detection and bidi character classification.
+ * @celestial-tui/rosetta — Direction detection and bidi character classification.
  *
  * Implements the first-strong-character rule from UAX #9 (P2/P3) for
  * paragraph-level direction detection, plus character-level bidi type

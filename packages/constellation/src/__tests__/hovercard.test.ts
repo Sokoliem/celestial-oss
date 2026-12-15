@@ -1,4 +1,4 @@
-import { text } from '@celestial/nebula';
+import { text } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import { hovercard } from '../hovercard.js';
 

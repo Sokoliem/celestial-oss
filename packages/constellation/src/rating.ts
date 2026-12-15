@@ -5,10 +5,10 @@
  * Supports interactive mode with hover preview and keyboard navigation.
  */
 
-import type { Color, SemanticTheme, ThemeInput, TokenContract } from '@celestial/corona';
-import { style } from '@celestial/corona';
-import type { ThemeContext, VNode } from '@celestial/nebula';
-import { Cmd, event, row, Sub, text } from '@celestial/nebula';
+import type { Color, SemanticTheme, ThemeInput, TokenContract } from '@celestial-tui/corona';
+import { style } from '@celestial-tui/corona';
+import type { ThemeContext, VNode } from '@celestial-tui/nebula';
+import { Cmd, event, row, Sub, text } from '@celestial-tui/nebula';
 import { generateFocusGroupId } from './focus-group.js';
 import { clampRange, positiveInteger } from './internal.js';
 import { useTokens } from './theme.js';

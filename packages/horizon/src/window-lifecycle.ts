@@ -1,5 +1,5 @@
-import type { ThemeInput } from '@celestial/core/corona';
-import type { ThemeContext, VNode } from '@celestial/core/nebula';
+import type { ThemeInput } from '@celestial-tui/core/corona';
+import type { ThemeContext, VNode } from '@celestial-tui/core/nebula';
 import type { FloatingWindowConfig } from './compat.js';
 import {
   clampFloatingWindowFrame,

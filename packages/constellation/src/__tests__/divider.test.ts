@@ -1,5 +1,5 @@
-import type { TextNode, VNode } from '@celestial/nebula';
-import { measureTextWidth } from '@celestial/rosetta';
+import type { TextNode, VNode } from '@celestial-tui/nebula';
+import { measureTextWidth } from '@celestial-tui/rosetta';
 import { describe, expect, it } from 'vitest';
 import { divider } from '../divider.js';
 

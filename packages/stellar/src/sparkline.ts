@@ -4,9 +4,9 @@
  * Fits in a single terminal row. Provides a braille-based sparkline
  * with higher resolution than the block-character sparkline in chart.ts.
  */
-import type { Color } from '@celestial/corona';
-import type { VNode } from '@celestial/nebula';
-import { column, text as textNode } from '@celestial/nebula';
+import type { Color } from '@celestial-tui/corona';
+import type { VNode } from '@celestial-tui/nebula';
+import { column, text as textNode } from '@celestial-tui/nebula';
 import { type CanvasMode, canvas } from './canvas.js';
 import { safeMax, safeMin } from './math-utils.js';
 import { chartSize, finiteValues, rangeRatio } from './validation.js';

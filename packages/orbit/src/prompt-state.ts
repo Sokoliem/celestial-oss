@@ -4,7 +4,7 @@
 // prompts (inputPrompt, confirmPrompt, selectPrompt, multiSelectPrompt) in
 // prompt.ts for Elm Architecture integration.
 
-import { segmentGraphemes } from '@celestial/rosetta';
+import { segmentGraphemes } from '@celestial-tui/rosetta';
 import { normalizeHighlightedIndex, normalizeOptionIndex, normalizePromptOptions } from './internal.js';
 
 // ─── Input State ────────────────────────────────────────────────────────────

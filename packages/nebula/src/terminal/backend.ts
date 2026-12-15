@@ -1,4 +1,4 @@
-import { acquireTerminalLease, type TerminalLease } from '@celestial/atlas';
+import { acquireTerminalLease, type TerminalLease } from '@celestial-tui/atlas';
 import { createWin32InputBridge, needsWin32InputBridge } from '../win32-input.js';
 
 export interface TerminalBackend {

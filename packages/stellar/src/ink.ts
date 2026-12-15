@@ -6,9 +6,9 @@
  * Marks persist until explicitly cleared.
  */
 
-import { cellWidth, sanitizeTerminalText, sliceCells, stripAnsi } from '@celestial/corona';
-import type { CellShader, NeighborFn, RGB, ShaderCell, ShaderOutput, ShaderUniforms } from '@celestial/nebula';
-import { segmentGraphemes } from '@celestial/rosetta';
+import { cellWidth, sanitizeTerminalText, sliceCells, stripAnsi } from '@celestial-tui/corona';
+import type { CellShader, NeighborFn, RGB, ShaderCell, ShaderOutput, ShaderUniforms } from '@celestial-tui/nebula';
+import { segmentGraphemes } from '@celestial-tui/rosetta';
 import { clamp, finiteNumber } from './validation.js';
 
 const MAX_INK_COORDINATE = 1_000_000_000;
@@ -167,7 +167,7 @@ export interface InkState {
 }
 
 // Re-export RGB for convenience
-export type { RGB } from '@celestial/nebula';
+export type { RGB } from '@celestial-tui/nebula';
 
 // ── Internal cell type ───────────────────────────────────────────────────────
 

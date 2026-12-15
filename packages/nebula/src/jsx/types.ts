@@ -1,4 +1,4 @@
-import type { Border, Color, Responsive, Style } from '@celestial/corona';
+import type { Border, Color, Responsive, Style } from '@celestial-tui/corona';
 import type { EventHandlers, MouseHandler, RegionMetadata, VNode } from '../vdom.js';
 
 export type Child = VNode | string | number | boolean | null | undefined | Child[];
@@ -100,7 +100,7 @@ export interface ButtonProps extends BaseProps {
  * Presentational text input for the JSX layer: it renders value, placeholder,
  * focus chrome, and masking, but owns no editing state. For interactive input
  * with cursor movement, selection, and change events, use the `textInput`
- * builder from `@celestial/ui`, which is a full state-machine component.
+ * builder from `@celestial-tui/ui`, which is a full state-machine component.
  */
 export interface TextInputProps extends BaseProps {
   value: string;

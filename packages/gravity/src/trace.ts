@@ -1,5 +1,5 @@
-import type { LayoutEntry, VNode } from '@celestial/nebula';
-import { planLayout } from '@celestial/nebula';
+import type { LayoutEntry, VNode } from '@celestial-tui/nebula';
+import { planLayout } from '@celestial-tui/nebula';
 import { getTerminalSize } from './context.js';
 import type { LayoutTraceResult, SerializedLayoutEntry, TraceLayoutOptions } from './types.js';
 

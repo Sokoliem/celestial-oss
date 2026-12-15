@@ -5,7 +5,7 @@
  * Uses the native nebula overlay element for proper z-index management.
  */
 
-import { type ComponentNode, type LayerFocusMode, layerStack, overlay as nebulaOverlay, type VNode } from '@celestial/core/nebula';
+import { type ComponentNode, type LayerFocusMode, layerStack, overlay as nebulaOverlay, type VNode } from '@celestial-tui/core/nebula';
 
 export interface FloatingConfig {
   /** Background content */

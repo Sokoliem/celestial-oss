@@ -1,4 +1,4 @@
-import type { BoxNode, EventNode, OverlayNode, TextNode, VNode } from '@celestial/nebula';
+import type { BoxNode, EventNode, OverlayNode, TextNode, VNode } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import { anchor, popover, popoverCaret, resolveAnchorPlacement } from '../anchor.js';
 

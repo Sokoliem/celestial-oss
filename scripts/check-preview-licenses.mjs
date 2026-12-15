@@ -26,7 +26,7 @@ for (const packageName of previewPackages) {
 
   for (const section of ['dependencies', 'optionalDependencies', 'peerDependencies']) {
     for (const dependencyName of Object.keys(manifest[section] ?? {})) {
-      if (dependencyName.startsWith('@celestial/') || checkedExternal.has(dependencyName)) continue;
+      if (dependencyName.startsWith('@celestial-tui/') || checkedExternal.has(dependencyName)) continue;
       const candidates = [join(repositoryRoot, directory, 'node_modules', dependencyName, 'package.json'), join(repositoryRoot, 'node_modules', dependencyName, 'package.json')];
       const dependencyManifestPath = candidates.find(existsSync);
       if (!dependencyManifestPath) {

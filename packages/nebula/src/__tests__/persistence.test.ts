@@ -198,7 +198,7 @@ describe('migrateData', () => {
 describe('persistence reachability and failure reporting', () => {
   it('is reachable from the public barrel', async () => {
     // The serializers were implemented and tested but never re-exported, so no
-    // consumer of @celestial/nebula could reach them.
+    // consumer of @celestial-tui/nebula could reach them.
     const barrel = (await import('../index.js')) as Record<string, unknown>;
 
     expect(typeof barrel['serializeForStorage']).toBe('function');

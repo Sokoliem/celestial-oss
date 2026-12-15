@@ -1,4 +1,4 @@
-import { toolCall } from '@celestial/ui';
+import { toolCall } from '@celestial-tui/ui';
 
 /**
  * toolCall returns a full component descriptor: init() seeds the model,

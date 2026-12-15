@@ -1,4 +1,4 @@
-import { extractNodeText } from '@celestial/nebula';
+import { extractNodeText } from '@celestial-tui/nebula';
 import { describe, expect, it, vi } from 'vitest';
 import { segmentedControl, segmentedControlHitTest } from '../segmented-control.js';
 

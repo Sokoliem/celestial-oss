@@ -1,7 +1,7 @@
-import type { Color, GlyphLevel, SemanticTheme, ThemeInput, TokenContract, TypographyToken } from '@celestial/corona';
-import { popoverGlyphs, resolveElevationBorder, resolveGlyph, style } from '@celestial/corona';
-import type { Msg, ThemeContext, VNode } from '@celestial/nebula';
-import { box, Cmd, collectFocusNodes, column, event, row, Sub, setVNodeMeta, text } from '@celestial/nebula';
+import type { Color, GlyphLevel, SemanticTheme, ThemeInput, TokenContract, TypographyToken } from '@celestial-tui/corona';
+import { popoverGlyphs, resolveElevationBorder, resolveGlyph, style } from '@celestial-tui/corona';
+import type { Msg, ThemeContext, VNode } from '@celestial-tui/nebula';
+import { box, Cmd, collectFocusNodes, column, event, row, Sub, setVNodeMeta, text } from '@celestial-tui/nebula';
 import { caretFor } from './anchored-overlay.js';
 import { assignFocusGroup, generateFocusGroupId } from './focus-group.js';
 import { MAX_RENDER_CELLS, positiveInteger } from './internal.js';

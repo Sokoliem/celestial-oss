@@ -40,8 +40,8 @@ import {
   resolveElevationBorder,
   style,
   type ThemeInput,
-} from '@celestial/core/corona';
-import { box, column, Sub, scroll, text, type ThemeContext, type VNode } from '@celestial/core/nebula';
+} from '@celestial-tui/core/corona';
+import { box, column, Sub, scroll, text, type ThemeContext, type VNode } from '@celestial-tui/core/nebula';
 import { clampFinite, nonNegativeInteger, positiveInteger } from './internal.js';
 import { getScrollProgress, type ScrollRegionModel, type ScrollRegionMsg } from './scroll.js';
 

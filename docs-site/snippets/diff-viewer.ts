@@ -1,4 +1,4 @@
-import { diffViewer } from '@celestial/ui';
+import { diffViewer } from '@celestial-tui/ui';
 
 /**
  * diffViewer is a pure view builder: pass unified diff text (or pre-parsed

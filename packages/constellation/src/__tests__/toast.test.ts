@@ -5,8 +5,8 @@ import {
   subKind,
   text,
   type VNode,
-} from '@celestial/core/nebula';
-import { auditA11y, renderToLines } from '@celestial/test';
+} from '@celestial-tui/core/nebula';
+import { auditA11y, renderToLines } from '@celestial-tui/test';
 import { describe, expect, it } from 'vitest';
 import { createNotificationStore } from '../notification-store.js';
 import { statusGlyph } from '../status-icon.js';

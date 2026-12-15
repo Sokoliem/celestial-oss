@@ -1,4 +1,4 @@
-import { Cmd } from '@celestial/nebula';
+import { Cmd } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import * as fieldArrayModule from '../field-array.js';
 

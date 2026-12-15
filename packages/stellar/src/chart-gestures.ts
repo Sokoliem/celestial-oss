@@ -6,11 +6,11 @@
  * transforms raw mouse events into chart-specific gesture messages
  * with both terminal-cell and data-space coordinates.
  *
- * Nexus HitMap is imported directly from @celestial/nexus to avoid
+ * Nexus HitMap is imported directly from @celestial-tui/nexus to avoid
  * structural duck-typing and keep types aligned across packages.
  */
 
-import type { HitMap } from '@celestial/nexus';
+import type { HitMap } from '@celestial-tui/nexus';
 import type { HitRegion } from './interactive.js';
 import { boundedPositiveInteger, finiteNumber, interpolateRange, nonNegativeNumber, rangeRatio } from './validation.js';
 
@@ -621,7 +621,7 @@ export function renderPanIndicator(state: ChartGestureState): string {
   return `[PAN ${arrows.join('')} \u0394${Math.abs(dx)},${Math.abs(dy)}]`;
 }
 
-// ── Nexus Bridge (direct import from @celestial/nexus) ──────────────────
+// ── Nexus Bridge (direct import from @celestial-tui/nexus) ──────────────────
 
 /**
  * Register all chart HitRegions into a Nexus HitMap.

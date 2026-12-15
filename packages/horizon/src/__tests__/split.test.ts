@@ -1,4 +1,4 @@
-import type { BoxNode, ColumnNode, FlexNode, RowNode, TextNode, VNode } from '@celestial/core/nebula';
+import type { BoxNode, ColumnNode, FlexNode, RowNode, TextNode, VNode } from '@celestial-tui/core/nebula';
 import { describe, expect, it } from 'vitest';
 import { splitPane } from '../split.js';
 

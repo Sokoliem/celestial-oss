@@ -20,8 +20,8 @@ import {
   statusTokens,
   style,
   type ThemeInput,
-} from '@celestial/core/corona';
-import { setVNodeMeta, type ThemeContext, text, type VNode } from '@celestial/core/nebula';
+} from '@celestial-tui/core/corona';
+import { setVNodeMeta, type ThemeContext, text, type VNode } from '@celestial-tui/core/nebula';
 import { resolveTheme } from './theme.js';
 
 export type StatusIconTone = 'solid' | 'soft' | 'outline';

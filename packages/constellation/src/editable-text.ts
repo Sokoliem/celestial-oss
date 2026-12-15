@@ -1,5 +1,5 @@
-import type { KeyEvent } from '@celestial/core/nebula';
-import { measureGraphemeWidth, segmentGraphemes } from '@celestial/rosetta';
+import type { KeyEvent } from '@celestial-tui/core/nebula';
+import { measureGraphemeWidth, segmentGraphemes } from '@celestial-tui/rosetta';
 
 export interface EditableTextState {
   readonly value: string;

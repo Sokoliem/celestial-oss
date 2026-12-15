@@ -1,4 +1,4 @@
-# @celestial/spectrum
+# @celestial-tui/spectrum
 
 State-machine syntax highlighting engine for the Celestial TUI framework. Tokenizes source code into categorized spans and renders them with ANSI styling. Supports 37 languages, 8 built-in themes, document-level tokenization helpers, and extensible grammars.
 
@@ -14,12 +14,12 @@ Celestial is pre-release and not published to npm yet. Clone the monorepo, run t
 - Incremental document tokenization, bracket matching, and folding helpers
 - TextMate grammar import plus custom theme and grammar registration
 - Grammar helper utilities for building new language definitions
-- Zero external runtime dependencies (only `@celestial/corona` for ANSI styling)
+- Zero external runtime dependencies (only `@celestial-tui/corona` for ANSI styling)
 
 ## Quick Start
 
 ```typescript
-import { highlight, highlightCode, tokenizeCode } from '@celestial/spectrum';
+import { highlight, highlightCode, tokenizeCode } from '@celestial-tui/spectrum';
 
 const styled = highlight('const x = 42;', 'typescript');
 const styledWithOptions = highlightCode('const x = 42;', {
@@ -46,7 +46,7 @@ console.log(tokens);
 Prompt-template substitutions ship as an additive subpath export:
 
 ```typescript
-import { renderSubstitutions, tokenizeSubstitutions } from '@celestial/spectrum/substitution';
+import { renderSubstitutions, tokenizeSubstitutions } from '@celestial-tui/spectrum/substitution';
 
 const template = 'Review ${file} for ${owner}.';
 const tokens = tokenizeSubstitutions(template, {
@@ -66,7 +66,7 @@ const diffPreview = renderSubstitutions(tokens, { diffStyle: true });
 For the integrated spectrum mode, the built-in `substitution` language can also be used with the normal highlighter:
 
 ```typescript
-import { highlight } from '@celestial/spectrum';
+import { highlight } from '@celestial-tui/spectrum';
 
 const ansi = highlight('Review ${file}', 'substitution');
 ```
@@ -78,7 +78,7 @@ See [`examples/spectrum-template-preview`](../../examples/spectrum-template-prev
 ### `highlight`
 
 ```typescript
-import { highlight } from '@celestial/spectrum';
+import { highlight } from '@celestial-tui/spectrum';
 
 const result: string = highlight(code, language, theme?);
 ```
@@ -94,7 +94,7 @@ Returns ANSI-styled text. Returns the input unmodified if the language is not re
 ### `highlightCode`
 
 ```typescript
-import { highlightCode } from '@celestial/spectrum';
+import { highlightCode } from '@celestial-tui/spectrum';
 
 const result: string = highlightCode(code, { language, theme? });
 ```
@@ -104,7 +104,7 @@ Same as `highlight` but accepts an options object.
 ### `tokenizeCode`
 
 ```typescript
-import { tokenizeCode } from '@celestial/spectrum';
+import { tokenizeCode } from '@celestial-tui/spectrum';
 
 const tokens: Token[] | null = tokenizeCode(code, language);
 ```
@@ -116,7 +116,7 @@ Tokenizes code into an array of `Token` objects without applying any theme styli
 ### `tokenizeLine`
 
 ```typescript
-import { tokenizeLine, initialState } from '@celestial/spectrum';
+import { tokenizeLine, initialState } from '@celestial-tui/spectrum';
 
 let state = initialState();
 const [tokens, nextState]: [Token[], TokenizerState] = tokenizeLine(line, grammar, state);
@@ -127,7 +127,7 @@ Tokenizes a single line of source code. Returns a tuple of tokens and the update
 ### `tokenize`
 
 ```typescript
-import { tokenize } from '@celestial/spectrum';
+import { tokenize } from '@celestial-tui/spectrum';
 
 const tokens: Token[] = tokenize(source, grammar);
 ```
@@ -137,7 +137,7 @@ Tokenizes an entire multi-line source string. Newline characters are not include
 ### `initialState`
 
 ```typescript
-import { initialState } from '@celestial/spectrum';
+import { initialState } from '@celestial-tui/spectrum';
 
 const state: TokenizerState = initialState();
 ```
@@ -152,7 +152,7 @@ import {
   getFoldingRanges,
   retokenizeDocument,
   tokenizeDocument,
-} from '@celestial/spectrum';
+} from '@celestial-tui/spectrum';
 
 const document = tokenizeDocument(source, 'typescript');
 const updated = retokenizeDocument(document, {
@@ -172,7 +172,7 @@ const folds = getFoldingRanges(updated);
 ### `getTheme`
 
 ```typescript
-import { getTheme } from '@celestial/spectrum';
+import { getTheme } from '@celestial-tui/spectrum';
 
 const theme: HighlightTheme = getTheme('monokai');
 ```
@@ -182,7 +182,7 @@ Returns a built-in theme by name. Instances are cached.
 ### `createTheme`
 
 ```typescript
-import { createTheme } from '@celestial/spectrum';
+import { createTheme } from '@celestial-tui/spectrum';
 
 const theme = createTheme({
   name: 'my-theme',
@@ -196,7 +196,7 @@ Creates a custom theme by merging overrides onto the default theme. All unspecif
 ### `applyTheme`
 
 ```typescript
-import { applyTheme } from '@celestial/spectrum';
+import { applyTheme } from '@celestial-tui/spectrum';
 
 const styled: string = applyTheme(theme, 'keyword', 'const');
 ```
@@ -206,7 +206,7 @@ Resolves a token category to the appropriate theme function and renders the text
 ### `resolveTheme`
 
 ```typescript
-import { resolveTheme } from '@celestial/spectrum';
+import { resolveTheme } from '@celestial-tui/spectrum';
 
 const theme = resolveTheme('dracula');
 const theme2 = resolveTheme(myThemeObject);
@@ -233,7 +233,7 @@ Accepts a theme name string, a `HighlightTheme` object, or `undefined` (returns 
 ### `detectLanguage`
 
 ```typescript
-import { detectLanguage } from '@celestial/spectrum';
+import { detectLanguage } from '@celestial-tui/spectrum';
 
 const language = detectLanguage('src/index.ts');
 const docker = detectLanguage('Dockerfile');
@@ -245,7 +245,7 @@ Detects a supported spectrum language from a file path or basename. Returns the 
 ### `detectLanguageFromShebang`
 
 ```typescript
-import { detectLanguageFromShebang } from '@celestial/spectrum';
+import { detectLanguageFromShebang } from '@celestial-tui/spectrum';
 
 const language = detectLanguageFromShebang('#!/usr/bin/env python3');
 ```
@@ -255,7 +255,7 @@ Detects a supported spectrum language from a shebang line. Supports direct inter
 ### `getLanguageGrammar`
 
 ```typescript
-import { getLanguageGrammar } from '@celestial/spectrum';
+import { getLanguageGrammar } from '@celestial-tui/spectrum';
 
 const grammar: LanguageGrammar | undefined = getLanguageGrammar('typescript');
 const byAlias = getLanguageGrammar('py');
@@ -266,7 +266,7 @@ Case-insensitive lookup by canonical name or alias. Returns `undefined` for unre
 ### `registerLanguage`
 
 ```typescript
-import { registerLanguage, keywords, lineComment, stringLiteral } from '@celestial/spectrum';
+import { registerLanguage, keywords, lineComment, stringLiteral } from '@celestial-tui/spectrum';
 
 registerLanguage({
   name: 'mylang',
@@ -285,7 +285,7 @@ Registers a custom language grammar at runtime.
 ### `registerGrammar`
 
 ```typescript
-import { registerGrammar } from '@celestial/spectrum';
+import { registerGrammar } from '@celestial-tui/spectrum';
 
 registerGrammar('mylang', {
   aliases: ['ml'],
@@ -301,7 +301,7 @@ Alias-friendly custom grammar registration API. Accepts either `(name, rules)` o
 ### `listLanguages`
 
 ```typescript
-import { listLanguages } from '@celestial/spectrum';
+import { listLanguages } from '@celestial-tui/spectrum';
 
 const languages: string[] = listLanguages();
 ```
@@ -311,7 +311,7 @@ Returns sorted array of canonical language names (no aliases).
 ### TextMate Import
 
 ```typescript
-import { importTextMateGrammar, parseTextMateGrammar } from '@celestial/spectrum';
+import { importTextMateGrammar, parseTextMateGrammar } from '@celestial-tui/spectrum';
 
 const parsed = parseTextMateGrammar(rawTmLanguage);
 const grammar = importTextMateGrammar(rawTmLanguage, { name: 'custom-textmate' });
@@ -378,7 +378,7 @@ import {
   operators,
   whitespace,
   punctuation,
-} from '@celestial/spectrum';
+} from '@celestial-tui/spectrum';
 ```
 
 | Helper | Signature | Description |
@@ -513,8 +513,8 @@ interface FoldingRange {
 
 ## Related Packages
 
-- **@celestial/corona** - ANSI styling and color primitives used by themes
-- **@celestial/pulsar** - Markdown parser and terminal renderer
+- **@celestial-tui/corona** - ANSI styling and color primitives used by themes
+- **@celestial-tui/pulsar** - Markdown parser and terminal renderer
 
 ## License
 

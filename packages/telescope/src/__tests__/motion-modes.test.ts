@@ -1,4 +1,4 @@
-import { type AppConfig, Cmd, Sub, text } from '@celestial/core/nebula';
+import { type AppConfig, Cmd, Sub, text } from '@celestial-tui/core/nebula';
 import { describe, expect, it, vi } from 'vitest';
 import { MockTerminal } from '../mock-terminal.js';
 import { assertFinalFramesMatchAcrossMotionModes, renderInBothMotionModes } from '../motion-modes.js';

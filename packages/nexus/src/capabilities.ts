@@ -5,7 +5,7 @@
  * interaction-centric projection and helper APIs for compatibility.
  */
 
-import { detectCapabilities as detectAtlasCapabilities } from '@celestial/atlas';
+import { detectCapabilities as detectAtlasCapabilities } from '@celestial-tui/atlas';
 
 export interface TerminalCapabilities {
   color: 'none' | '16' | '256' | 'truecolor';

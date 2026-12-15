@@ -1,4 +1,4 @@
-import { createScreen, createTestApp } from '@celestial/test';
+import { createScreen, createTestApp } from '@celestial-tui/test';
 import { afterEach, describe, expect, it } from 'vitest';
 import { createTaskConsoleApp, type TaskConsoleModel, type TaskConsoleMsg } from '../app.js';
 import type { TaskId, TaskRuntime, TaskWorkerEvent } from '../runtime.js';

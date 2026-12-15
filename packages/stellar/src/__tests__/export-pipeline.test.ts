@@ -1,4 +1,4 @@
-import { color } from '@celestial/corona';
+import { color } from '@celestial-tui/corona';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { type BrailleCanvas, canvas } from '../canvas.js';
 import { exportChartAsHtml, exportChartAsPlainText, toAnsi, toHtml, toPixelData, toPlainText, toSvg } from '../export-pipeline.js';

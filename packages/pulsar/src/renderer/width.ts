@@ -1,7 +1,7 @@
 /**
  * Visual-width estimation for terminal text.
  *
- * Delegates to `@celestial/rosetta`'s grapheme-cluster-aware width API
+ * Delegates to `@celestial-tui/rosetta`'s grapheme-cluster-aware width API
  * so combining marks (e.g. `é`), ZWJ emoji families (`👨‍👩‍👧`) and
  * regional-indicator flag pairs are measured as a single cell each.
  *
@@ -10,7 +10,7 @@
  * it is not exported.
  */
 
-import { measureTextWidth } from '@celestial/rosetta';
+import { measureTextWidth } from '@celestial-tui/rosetta';
 import { stripAnsi } from './ansi.js';
 
 /**

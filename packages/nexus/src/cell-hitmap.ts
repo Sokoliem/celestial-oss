@@ -1,5 +1,5 @@
 /**
- * Event handler tags matching the EventHandlers interface from @celestial/nebula.
+ * Event handler tags matching the EventHandlers interface from @celestial-tui/nebula.
  * Defined locally to avoid build-order dependency on nebula's dist.
  */
 export interface EventHandlers {

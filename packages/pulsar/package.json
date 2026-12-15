@@ -1,5 +1,5 @@
 {
-  "name": "@celestial/pulsar",
+  "name": "@celestial-tui/pulsar",
   "version": "0.1.0-preview.2",
   "description": "Unicode-aware terminal Markdown parser and renderer for Celestial applications",
   "keywords": [
@@ -57,13 +57,13 @@
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
   },
   "dependencies": {
-    "@celestial/aurora": "workspace:*",
-    "@celestial/corona": "workspace:*",
-    "@celestial/nebula": "workspace:*",
-    "@celestial/nexus": "workspace:*",
-    "@celestial/rosetta": "workspace:*",
-    "@celestial/spectrum": "workspace:*",
-    "@celestial/stellar": "workspace:*"
+    "@celestial-tui/aurora": "workspace:*",
+    "@celestial-tui/corona": "workspace:*",
+    "@celestial-tui/nebula": "workspace:*",
+    "@celestial-tui/nexus": "workspace:*",
+    "@celestial-tui/rosetta": "workspace:*",
+    "@celestial-tui/spectrum": "workspace:*",
+    "@celestial-tui/stellar": "workspace:*"
   },
   "devDependencies": {
     "tsup": "^8.3.0",

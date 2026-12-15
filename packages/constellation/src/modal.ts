@@ -1,7 +1,7 @@
-import type { Color, SemanticTheme, StateToken, ThemeInput, TokenContract, TypographyToken } from '@celestial/core/corona';
-import { resolveElevationBorder, style } from '@celestial/core/corona';
-import type { Msg, ThemeContext, VNode } from '@celestial/core/nebula';
-import { box, Cmd, column, divider, event, flex, focus, row, Sub, setVNodeMeta, text } from '@celestial/core/nebula';
+import type { Color, SemanticTheme, StateToken, ThemeInput, TokenContract, TypographyToken } from '@celestial-tui/core/corona';
+import { resolveElevationBorder, style } from '@celestial-tui/core/corona';
+import type { Msg, ThemeContext, VNode } from '@celestial-tui/core/nebula';
+import { box, Cmd, column, divider, event, flex, focus, row, Sub, setVNodeMeta, text } from '@celestial-tui/core/nebula';
 import { assignFocusGroup, generateFocusGroupId } from './focus-group.js';
 import { nonNegativeInteger, positiveInteger } from './internal.js';
 import { broadcastSurfacePanic, surfaceContractSubs } from './surface-container.js';

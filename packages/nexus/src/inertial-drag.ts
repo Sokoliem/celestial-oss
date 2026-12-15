@@ -1,5 +1,5 @@
-import { type DecayAnimation, decay } from '@celestial/aurora';
-import { type SnapPoint, snapToNearest } from '@celestial/nebula';
+import { type DecayAnimation, decay } from '@celestial-tui/aurora';
+import { type SnapPoint, snapToNearest } from '@celestial-tui/nebula';
 import { createDragState, type DragMsg, type DragState, type DropTarget, dragUpdate } from './drag.js';
 
 const DEFAULT_DECELERATION = 0.92;

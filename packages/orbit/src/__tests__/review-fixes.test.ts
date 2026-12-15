@@ -1,4 +1,4 @@
-import { Cmd, text, type VNode } from '@celestial/nebula';
+import { Cmd, text, type VNode } from '@celestial-tui/nebula';
 import { describe, expect, it, vi } from 'vitest';
 import { form } from '../engine.js';
 import { buildFieldContextMenu, runFieldAction } from '../field-actions.js';

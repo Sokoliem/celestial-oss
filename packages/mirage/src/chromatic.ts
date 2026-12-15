@@ -1,4 +1,4 @@
-import { type Color, color as coronaColor } from '@celestial/corona';
+import { type Color, color as coronaColor } from '@celestial-tui/corona';
 import { type MotionEffectOpts, motionTick } from './motion.js';
 import { positionedGraphemes, RESET, stripAnsi, visualWidth } from './utils.js';
 import { clamp, finiteNumber, positiveInteger } from './validation.js';

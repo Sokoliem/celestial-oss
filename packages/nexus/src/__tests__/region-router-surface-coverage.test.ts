@@ -25,7 +25,7 @@
  * the surface count matches the 69 `WrapperPointerSurface` union members.
  */
 
-import type { EventHandlers, HitRegionInfo, RegionMetadata } from '@celestial/nebula';
+import type { EventHandlers, HitRegionInfo, RegionMetadata } from '@celestial-tui/nebula';
 import { describe, expect, it } from 'vitest';
 import { createRegionRouter, resolveRegionHandler } from '../region-router.js';
 

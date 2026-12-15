@@ -2,7 +2,7 @@
  * Extracted from ../vdom.ts. Behavior-preserving split.
  */
 
-import type { Responsive, StyleEffects } from '@celestial/corona';
+import type { Responsive, StyleEffects } from '@celestial-tui/corona';
 
 /** StyleEffects with tint resolved to an ANSI escape string (not a Color object). */
 export type ResolvedStyleEffects = Omit<StyleEffects, 'tint'> & { tint?: string };

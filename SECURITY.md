@@ -1,6 +1,6 @@
 # Security policy
 
-Celestial is in public preview. Security fixes are supported for the latest published preview versions of `@celestial/core`, its six implementation packages, `@celestial/ui`, `@celestial/test`, and the latest Horizon beta.
+Celestial is in public preview. Security fixes are supported for the latest published preview versions of `@celestial-tui/core`, its six implementation packages, `@celestial-tui/ui`, `@celestial-tui/test`, and the latest Horizon beta.
 
 Do not open a public issue for a suspected vulnerability or exposed credential. Use GitHub's private vulnerability reporting for this repository and include:
 

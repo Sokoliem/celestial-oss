@@ -1,5 +1,5 @@
 {
-  "name": "@celestial/nexus",
+  "name": "@celestial-tui/nexus",
   "version": "0.1.0-preview.2",
   "description": "Terminal mouse intelligence and hyperlinks",
   "keywords": [
@@ -59,10 +59,10 @@
     "clean": "rm -rf dist"
   },
   "dependencies": {
-    "@celestial/atlas": "workspace:*",
-    "@celestial/aurora": "workspace:*",
-    "@celestial/nebula": "workspace:*",
-    "@celestial/corona": "workspace:*"
+    "@celestial-tui/atlas": "workspace:*",
+    "@celestial-tui/aurora": "workspace:*",
+    "@celestial-tui/nebula": "workspace:*",
+    "@celestial-tui/corona": "workspace:*"
   },
   "devDependencies": {
     "tsup": "^8.3.0",

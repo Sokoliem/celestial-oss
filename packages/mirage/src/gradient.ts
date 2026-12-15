@@ -1,5 +1,5 @@
-import type { Color } from '@celestial/corona';
-import { gradient as coronaGradient } from '@celestial/corona';
+import type { Color } from '@celestial-tui/corona';
+import { gradient as coronaGradient } from '@celestial-tui/corona';
 import { graphemeCellWidth, RESET, stripAnsi, tokenize, visualWidth } from './utils.js';
 
 function cellRatio(column: number, glyphWidth: number, totalWidth: number): number {

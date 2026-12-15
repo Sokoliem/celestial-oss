@@ -15,9 +15,9 @@
  * Phase 3 of the constellation primitive-hardening PRD (N2).
  */
 
-import type { Color, SemanticTheme, ThemeInput, TokenContract } from '@celestial/corona';
-import { ensureReadableColor, style } from '@celestial/corona';
-import { Cmd, column, event, type Msg, row, Sub, setVNodeMeta, type ThemeContext, text, type VNode } from '@celestial/nebula';
+import type { Color, SemanticTheme, ThemeInput, TokenContract } from '@celestial-tui/corona';
+import { ensureReadableColor, style } from '@celestial-tui/corona';
+import { Cmd, column, event, type Msg, row, Sub, setVNodeMeta, type ThemeContext, text, type VNode } from '@celestial-tui/nebula';
 import { generateFocusGroupId } from './focus-group.js';
 import { boundedInteger, MAX_RENDER_CELLS, positiveInteger, wheelDirection } from './internal.js';
 import { resolveTheme, useTokens } from './theme.js';

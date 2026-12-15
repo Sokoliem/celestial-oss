@@ -1,5 +1,5 @@
-import { column, stackedLayers, text, type VNode } from '@celestial/core/nebula';
-import { renderToLines } from '@celestial/test';
+import { column, stackedLayers, text, type VNode } from '@celestial-tui/core/nebula';
+import { renderToLines } from '@celestial-tui/test';
 import { describe, expect, it } from 'vitest';
 import { commandPalette, confirmDialog, modal } from '../index.js';
 

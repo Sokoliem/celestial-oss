@@ -1,4 +1,4 @@
-import { cellWidth, stripAnsi as stripTerminalFormatting } from '@celestial/corona';
+import { cellWidth, stripAnsi as stripTerminalFormatting } from '@celestial-tui/corona';
 import { describe, expect, it } from 'vitest';
 import { createTransition } from '../builders.js';
 import { parseStyledChars } from '../fade.js';
