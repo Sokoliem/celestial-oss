@@ -19,7 +19,8 @@ export function installInput<Model, M>(ctx: RuntimeContext<Model, M>): void {
     const nextGrid = applyFastEchoPatches(ctx.prevGrid, patches);
     const updates = diff(ctx.prevGrid, nextGrid);
     if (updates.length === 0) return;
-    ctx.terminal.write(renderUpdates(updates));
+    // Inline mode positions relative to the region's saved top-left cell (DECRC).
+    ctx.terminal.write(ctx.inlineMode ? `\x1b8${renderUpdates(updates, { origin: 'relative' })}` : renderUpdates(updates));
     ctx.prevGrid = nextGrid;
   }
 

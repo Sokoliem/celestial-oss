@@ -2,9 +2,9 @@ import type { AccessibilitySink } from '../a11y.js';
 import type { CompositorOptions } from '../compositor.js';
 import type { HitRegionInfo } from '../hit-regions.js';
 import type { RenderCause } from '../message-priority.js';
+import type { PointerCursor } from '../pointer-cursor.js';
 import type { RenderTracer } from '../profiler.js';
 import type { Priority } from '../scheduler.js';
-import type { PointerCursor } from '../pointer-cursor.js';
 import type { CellShader } from '../shader.js';
 import type { TerminalBackend } from '../terminal.js';
 import type { Cmd, Sub } from '../types.js';
@@ -61,6 +61,15 @@ export interface AppOptions {
    * - `{ height: N }` — inline mode with custom height
    */
   inline?: boolean | { height: number };
+
+  /**
+   * Route `console.log`, `info`, `warn`, `error` and `debug` through `print` while
+   * the app runs, so stray logging cannot corrupt the frame. In inline mode the
+   * output appears above the live region as it happens; in fullscreen mode it is
+   * kept and written to the normal screen when the app suspends or exits. The
+   * original console methods come back on shutdown. Default `false`.
+   */
+  patchConsole?: boolean;
 
   /** Registry of custom command executors. Key = command tag, value = async executor function. */
   commandHandlers?: Record<string, (payload: unknown) => Promise<unknown>>;
@@ -193,6 +202,12 @@ export interface AppHandle<M = unknown> {
   resume(): void;
   /** Swap the app's config in-place, preserving model state. Triggers a full re-render. */
   replaceConfig(newConfig: AppConfig<any, any>, options?: ReplaceConfigOptions): void;
+  /**
+   * Print text above the app (the imperative form of `Cmd.print`). Inline mode
+   * writes it straight away above the live region; fullscreen mode keeps it and
+   * writes it to the normal screen when the app suspends or exits.
+   */
+  print(text: string): void;
   /** Force a full re-render, discarding the diff cache. Useful for programmatic screenshots and Lens agent captures. */
   requestRedraw(): void;
   /** The layout plan committed by the most recent completed render, if any. Read-only inspection surface for tooling. */

@@ -11,6 +11,7 @@ import { installElementMouse } from './element-mouse.js';
 import { installInput } from './input.js';
 import { installLifecycle } from './lifecycle.js';
 import { installPointerCursor } from './pointer-cursor.js';
+import { installPrint } from './print.js';
 import { installRender } from './render.js';
 import { createRuntimeContext } from './runtime-context.js';
 import { installScheduling } from './scheduling.js';
@@ -23,6 +24,7 @@ function installRuntime<Model, M>(ctx: ReturnType<typeof createRuntimeContext<Mo
   installCombinators(ctx);
   installCommands(ctx);
   installRender(ctx);
+  installPrint(ctx);
   installSubscriptions(ctx);
   installElementMouse(ctx);
   installPointerCursor(ctx);
@@ -38,6 +40,7 @@ export function app<Model, M>(initialConfig: AppConfig<Model, M>, options?: AppO
 
   try {
     ctx.enterTerminalSession(true);
+    if (options?.patchConsole) ctx.patchConsole();
 
     if (!options?.disableCrashRecovery) {
       ctx.crashGuard = installCrashRecovery({
@@ -93,6 +96,7 @@ export function app<Model, M>(initialConfig: AppConfig<Model, M>, options?: AppO
     suspend: ctx.suspend,
     resume: ctx.resume,
     replaceConfig: ctx.replaceConfig,
+    print: (text: string) => ctx.print(text),
     requestRedraw() {
       if (!ctx.running || ctx.suspended) return;
       ctx.cancelScheduledRender();

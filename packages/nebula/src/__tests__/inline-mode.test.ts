@@ -141,7 +141,7 @@ describe('inline mode', () => {
     handle.stop();
   });
 
-  it('clips render output to the specified inline height', async () => {
+  it('clips render output to the specified inline height and positions relative to the region', async () => {
     const { state, app, Cmd, Sub } = await loadRuntime();
     const inlineHeight = 3;
 
@@ -155,19 +155,22 @@ describe('inline mode', () => {
       { inline: { height: inlineHeight } },
     );
 
-    // The render should use the inline height, not the full terminal height.
-    // We verify by checking that planLayout was called with inlineHeight rows.
-    // The output should not contain cursor positions beyond inlineHeight.
     const allOutput = state.writes.join('');
 
-    // In inline mode, cursor-to positions (1-based) should never exceed inlineHeight
-    const cursorToPattern = /\x1b\[(\d+);(\d+)H/g;
-    let match = cursorToPattern.exec(allOutput);
-    while (match !== null) {
-      const row = parseInt(match[1]!, 10);
-      expect(row).toBeLessThanOrEqual(inlineHeight);
-      match = cursorToPattern.exec(allOutput);
+    // Inline mode must never use absolute cursor positioning: the region sits
+    // below existing terminal output, not at the top of the screen.
+    expect(allOutput).not.toMatch(/\x1b\[\d+;\d+H/);
+    // Each frame starts at the region's saved top-left cell and moves down from it.
+    const frame = allOutput.slice(allOutput.lastIndexOf('\x1b8'));
+    let row = 0;
+    let maxRow = 0;
+    for (const match of frame.matchAll(/\x1b\[(\d+)([AB])/g)) {
+      row += match[2] === 'B' ? Number(match[1]) : -Number(match[1]);
+      maxRow = Math.max(maxRow, row);
     }
+    expect(maxRow).toBeLessThan(inlineHeight);
+    expect(frame).toContain('\x1b[1G');
+    expect(frame).toContain('h');
 
     handle.stop();
   });
@@ -192,8 +195,8 @@ describe('inline mode', () => {
 
     const shutdownOutput = state.writes.join('');
 
-    // Should move cursor down to below the inline region
-    expect(shutdownOutput).toContain(`\x1b[${inlineHeight}B`);
+    // Should restore to the region's top, move to its last row and step onto the next line
+    expect(shutdownOutput).toContain(`\x1b8\x1b[${inlineHeight - 1}B\r\n`);
     // Should show cursor
     expect(shutdownOutput).toContain(CURSOR_SHOW);
     // Should print a trailing newline to separate from future output
